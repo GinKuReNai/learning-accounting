@@ -1,0 +1,106 @@
+---
+interface Props { lessonId: string; progressUrl: string }
+const { lessonId, progressUrl } = Astro.props;
+---
+<section class="reading-tools" id="reading-tools" data-reading-lesson={lessonId} data-pagefind-ignore aria-labelledby="reading-tools-title" hidden>
+  <h2 id="reading-tools-title">読書記録と付箋</h2>
+  <label><input type="checkbox" data-complete /> この教材を読了にする</label>
+  <a href={progressUrl}>学習進捗を見る</a>
+  <a data-resume hidden>前回読んだ位置へ</a>
+  <details>
+    <summary>付箋を書く・見直す</summary>
+    <form data-note-form>
+      <label for="note-anchor">付箋を付ける場所</label>
+      <select id="note-anchor" name="section"></select>
+      <a data-note-link>この箇所へ移動</a>
+      <label for="reading-note">付箋</label>
+      <textarea id="reading-note" name="note" rows="3" maxlength="2000" placeholder="復習したい点や、自分の言葉で理解を書き留める"></textarea>
+      <button type="submit">付箋を保存</button>
+      <button type="button" data-delete disabled>付箋を削除</button>
+    </form>
+  </details>
+  <p role="status" data-reading-status></p>
+</section>
+
+<script>
+  import { readLesson, saveLesson, type ReadingRecord } from '../lib/reading-state';
+
+  const tools = document.querySelector<HTMLElement>('[data-reading-lesson]');
+  if (tools) {
+    const id = tools.dataset.readingLesson!;
+    const content = document.querySelector('[data-reading-content]');
+    const headings = Array.from(content?.querySelectorAll<HTMLElement>('h2[id], h3[id]') ?? []);
+    const previous = readLesson(id);
+    const initial: ReadingRecord = { anchor: '', heading: 'ページ先頭', visitedAt: Date.now(), completed: false, notes: {} };
+    const checkbox = tools.querySelector<HTMLInputElement>('[data-complete]')!;
+    const status = tools.querySelector<HTMLElement>('[data-reading-status]')!;
+    const resume = tools.querySelector<HTMLAnchorElement>('[data-resume]')!;
+    const form = tools.querySelector<HTMLFormElement>('form')!;
+    const select = form.querySelector<HTMLSelectElement>('select')!;
+    const memo = form.querySelector<HTMLTextAreaElement>('textarea')!;
+    const noteLink = form.querySelector<HTMLAnchorElement>('[data-note-link]')!;
+    const deleteButton = form.querySelector<HTMLButtonElement>('[data-delete]')!;
+    const anchorUrl = (anchor: string) => anchor ? `#${encodeURIComponent(anchor)}` : '#top';
+
+    const commit = (change: Partial<ReadingRecord> = {}) =>
+      saveLesson(id, { ...initial, ...readLesson(id), ...change });
+    const initialSaved = commit({ visitedAt: Date.now() });
+    tools.hidden = false;
+    checkbox.checked = previous?.completed ?? false;
+    status.textContent = initialSaved ? '記録はこのブラウザに保存されます。' : 'このブラウザには学習記録を保存できません。';
+    if (previous?.anchor && headings.some((heading) => heading.id === previous.anchor)) {
+      resume.href = anchorUrl(previous.anchor);
+      resume.textContent = `前回 · ${previous.heading}`;
+      resume.hidden = false;
+    }
+
+    const areas = [['', 'ページ全体'], ...headings.map((heading) => [heading.id, heading.textContent?.trim() || heading.id])];
+    const refreshNotes = () => {
+      const notes = readLesson(id)?.notes ?? {};
+      for (const [anchor, label] of areas) {
+        const option = Array.from(select.options).find((item) => item.value === anchor);
+        if (option) option.textContent = notes[anchor] ? `${label}（付箋あり）` : label;
+      }
+      memo.value = notes[select.value] ?? '';
+      noteLink.href = anchorUrl(select.value);
+      deleteButton.disabled = !memo.value;
+    };
+    for (const [anchor, label] of areas) select.add(new Option(label, anchor));
+    select.addEventListener('change', refreshNotes);
+    refreshNotes();
+
+    checkbox.addEventListener('change', () => {
+      const saved = commit({ completed: checkbox.checked });
+      if (!saved) checkbox.checked = readLesson(id)?.completed ?? false;
+      status.textContent = saved
+        ? (checkbox.checked ? '読了を記録しました。' : '読了の記録を取り消しました。')
+        : '読了を保存できませんでした。';
+    });
+
+    const saveNote = (text: string) => {
+      const notes = Object.assign(Object.create(null) as Record<string, string>, readLesson(id)?.notes);
+      if (text) notes[select.value] = text;
+      else delete notes[select.value];
+      const saved = commit({ notes });
+      if (saved) refreshNotes();
+      status.textContent = saved ? (text ? '付箋を保存しました。' : '付箋を削除しました。') : '付箋を保存できませんでした。';
+    };
+    form.addEventListener('submit', (event) => { event.preventDefault(); saveNote(memo.value.trim()); });
+    deleteButton.addEventListener('click', () => saveNote(''));
+
+    let scrollTimer: ReturnType<typeof setTimeout> | undefined;
+    let moved = false;
+    const savePosition = () => {
+      if (!moved) return;
+      const current = headings.findLast((heading) => heading.getBoundingClientRect().top < 180);
+      commit({ anchor: current?.id ?? '', heading: current?.textContent?.trim() || 'ページ先頭' });
+      moved = false;
+    };
+    window.addEventListener('scroll', () => {
+      moved = true;
+      clearTimeout(scrollTimer);
+      scrollTimer = setTimeout(savePosition, 160);
+    }, { passive: true });
+    window.addEventListener('pagehide', savePosition);
+  }
+</script>

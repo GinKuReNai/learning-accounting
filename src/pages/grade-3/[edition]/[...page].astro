@@ -1,0 +1,199 @@
+---
+import { render, type CollectionEntry } from 'astro:content';
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import EditionNavigation from '../../../components/EditionNavigation.astro';
+import EditionSearch from '../../../components/EditionSearch.astro';
+import LearningObjectives from '../../../components/LearningObjectives.astro';
+import ReadingTools from '../../../components/ReadingTools.astro';
+import StudyDashboard from '../../../components/StudyDashboard.astro';
+import MockExam from '../../../components/MockExam.astro';
+import { mocks } from '../../../lib/mocks';
+import Prerequisites from '../../../components/Prerequisites.astro';
+import {
+  appliesTo, chapters, editions, editionPath, getCoverage, getLesson,
+  getLessonBodies, lessons, parts, type MockQuestionLink,
+} from '../../../lib/curriculum';
+
+export async function getStaticPaths() {
+  const bodies = await getLessonBodies();
+  return editions.flatMap((edition) => {
+    const available = bodies
+      .filter((entry) => appliesTo(getLesson(entry.id).applicableYears, edition.id))
+      .sort((a, b) => getLesson(a.id).order - getLesson(b.id).order);
+    return [
+      ...[undefined, 'coverage', 'search', 'progress', 'mock'].map((page) => ({
+        params: { edition: edition.id, page },
+        props: { edition, available },
+      })),
+      ...mocks.filter((exam) => String(exam.year) === edition.id).map((exam) => ({
+        params: { edition: edition.id, page: exam.id },
+        props: { edition, available },
+      })),
+      ...available.map((body) => ({
+        params: { edition: edition.id, page: body.id },
+        props: { edition, available, body },
+      })),
+    ];
+  });
+}
+
+interface Props {
+  edition: (typeof editions)[number];
+  available: CollectionEntry<'lessons'>[];
+  body?: CollectionEntry<'lessons'>;
+}
+const { edition, available, body } = Astro.props;
+const { page } = Astro.params;
+const lesson = body && getLesson(body.id);
+const rendered = body && await render(body);
+const Content = rendered?.Content;
+const index = body ? available.findIndex((entry) => entry.id === body.id) : -1;
+const path = (suffix = '') => editionPath(edition.id, suffix);
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+// Starlight adds the base to sidebar links. Pagination expects a full site path.
+const sidebarPath = (suffix = '') => path(suffix).slice(base.length);
+const navLink = (entry: CollectionEntry<'lessons'>) => ({ label: entry.data.title, link: path(entry.id) });
+const availableIds = available.map(({ id }) => id);
+const rows = page === 'coverage' ? getCoverage(edition.id) : [];
+const mock = mocks.find((exam) => exam.id === page && String(exam.year) === edition.id);
+const mockList = mocks.filter((exam) => edition.id === 'common' || String(exam.year) === edition.id);
+const title = (mock && `模試 第${mock.id.at(-1)}回「${mock.title}」`) ?? lesson?.title ?? ({ coverage: '出題範囲との対応', search: '教材検索', progress: '学習進捗', mock: '60分模試' }[page ?? ''] || edition.label);
+const pageByEdition = Object.fromEntries(editions.map(({ id }) => [
+  id,
+  lesson ? (appliesTo(lesson.applicableYears, id) ? lesson.id : '') : mock ? 'mock' : (page ?? ''),
+]));
+const sidebar = [
+  { label: 'ホーム', slug: '' },
+  { label: '第0章 はじめに', slug: 'introduction' },
+  { label: '90日ロードマップ', slug: 'roadmap' },
+  { label: edition.label, link: sidebarPath() },
+  { label: '出題範囲との対応', link: sidebarPath('coverage') },
+  { label: '学習進捗', link: sidebarPath('progress') },
+  { label: '60分模試', link: sidebarPath('mock') },
+  ...parts.flatMap((part) => {
+    const entries = available.filter((entry) => getLesson(entry.id).partId === part.id);
+    return entries.length ? [{ label: part.title, items: entries.map((entry) => ({ label: entry.data.title, link: sidebarPath(entry.id) })) }] : [];
+  }),
+];
+---
+<StarlightPage sidebar={sidebar} frontmatter={{
+  title,
+  description: body?.data.description,
+  pagefind: page !== 'search' && page !== 'progress' && !mock,
+  prev: lesson && index > 0 ? navLink(available[index - 1]) : false,
+  next: lesson && index + 1 < available.length ? navLink(available[index + 1])
+    : lesson?.id === 'g3-l-mock' ? { label: '受験年度の模試を選ぶ', link: path('mock') } : false,
+}}>
+  <span data-pagefind-filter={`edition:${edition.id}`} hidden></span>
+  <div data-pagefind-ignore>
+    <EditionNavigation edition={edition.id} pageByEdition={pageByEdition} />
+  </div>
+  {lesson && Content ? (
+    <>
+      <p class="course-position"><a href={path()}>{edition.label}</a> › {parts.find(({ id }) => id === lesson.partId)?.title} › {chapters.find(({ id }) => id === lesson.chapterId)?.title}</p>
+      {body?.data.prototype && <p>試作教材です。教材としての内容レビューは今後行います。</p>}
+      <LearningObjectives lessonId={lesson.id} />
+      <Prerequisites lessonId={lesson.id} edition={edition.id} availableLessonIds={availableIds} />
+      <ReadingTools lessonId={lesson.id} progressUrl={path('progress')} />
+      <div data-reading-content><Content /></div>
+      {lesson.scopeIds.length > 0 && (
+        <section data-pagefind-ignore aria-labelledby="lesson-scope">
+          <h2 id="lesson-scope">公式出題範囲との対応</h2>
+          <ul>
+            {getCoverage(edition.id).filter((item) => lesson.scopeIds.includes(item.id)).map((item) => (
+              <li><a href={`${path('coverage')}#${item.id}`}>{item.title}</a></li>
+            ))}
+          </ul>
+        </section>
+      )}
+    </>
+  ) : mock ? (
+    <>
+      <p>{edition.label}（{edition.period}） ／ <a href={path('mock')}>模試の一覧</a></p>
+      <MockExam exam={mock} />
+    </>
+  ) : page === 'mock' ? (
+    <>
+      <p>受験日が含まれる年度の模試を選んでください。全回60分・100点で、採点後に解説と復習教材を確認できます。</p>
+      {editions.filter((entry) => entry.id !== 'common' && (edition.id === 'common' || edition.id === entry.id)).map((entry) => (
+        <section>
+          <h2>{entry.label}</h2>
+          <p>{entry.period}</p>
+          <ul>{mockList.filter((exam) => String(exam.year) === entry.id).map((exam) => (
+            <li><a href={editionPath(entry.id, exam.id)}>第{exam.id.at(-1)}回　{exam.title}</a></li>
+          ))}</ul>
+        </section>
+      ))}
+    </>
+  ) : page === 'progress' ? (
+    <>
+      <p>読了と付箋はこのブラウザに保存します。共通教材の記録は年度を切り替えても引き継がれます。</p>
+      <StudyDashboard plannedCount={lessons.filter((item) => appliesTo(item.applicableYears, edition.id)).length}
+        lessons={available.map((entry) => ({ id: entry.id, title: entry.data.title, href: path(entry.id) }))} />
+    </>
+  ) : page === 'search' ? (
+    <EditionSearch edition={edition.id} />
+  ) : page === 'coverage' ? (
+    <>
+      <p>このルートの出題項目は{rows.length}件です。項目ごとに公開済みの教材・演習と、出題された模試を確認できます。</p>
+      <div class="table-scroll coverage-table" role="region" aria-label="出題範囲対応表" tabindex="0">
+        <table>
+          <caption>{edition.label}の出題範囲対応表</caption>
+          <thead><tr><th scope="col">出題項目</th><th scope="col">対応教材</th><th scope="col">演習・模試・出典</th></tr></thead>
+          <tbody>
+            {rows.map((item) => (
+              <tr id={item.id}>
+                <th scope="row">{item.title}</th>
+                <td><ul>{item.lessonIds.map((id) => (
+                  <li>{availableIds.includes(id) ? <a href={path(id)}>{getLesson(id).title}</a> : getLesson(id).title}</li>
+                ))}</ul></td>
+                <td>
+                  <details>
+                    <summary>演習・模試・出典</summary>
+                    {item.citations.map((citation: ReturnType<typeof getCoverage>[number]['citations'][number]) => (
+                      <div data-coverage-year={citation.year}>
+                        <p><a href={citation.url}>{citation.year}年度 p.{citation.page}／{citation.section}{citation.simplified ? ' ※' : ''}</a>
+                          <br /><span data-exercise-count={citation.exerciseCount}>公開演習 {citation.exerciseCount}問</span>
+                          ・<span data-mock-count={citation.mockQuestions.length}>模試 {citation.mockQuestions.length}問</span></p>
+                        {citation.mockQuestions.length > 0 ? (
+                          <ul>{citation.mockQuestions.map(({ examId, title, questionId, label }: MockQuestionLink) => (
+                            <li><a data-mock-question href={`${editionPath(citation.year, examId)}#${questionId}`}>第{examId.at(-1)}回 {title} ／ {label}</a></li>
+                          ))}</ul>
+                        ) : <p>この項目は対応教材の演習で確認できます。</p>}
+                      </div>
+                    ))}
+                  </details>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </>
+  ) : (
+    <>
+      <p>{edition.period}。受験予定日が決まったら、試験日に当てはまる年度を選んでください。</p>
+      <p>初めて学ぶ方は、<a href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/introduction/`}>第0章「はじめに」</a>で全体の流れを確認できます。</p>
+      <ul>
+        <li><a href={path('g3-l-business')}>第1章から学習を始める</a></li>
+        <li><a href={path('coverage')}>このルートの出題範囲を見る</a></li>
+        <li><a href={path('mock')}>60分模試を選ぶ</a></li>
+      </ul>
+      {parts.map((part) => (
+        <section>
+          <h2>{part.title}</h2>
+          {chapters.filter(({ partId }) => partId === part.id).map((chapter) => (
+            <details open={lessons.some((item) => item.chapterId === chapter.id && availableIds.includes(item.id))}>
+              <summary>{chapter.title}</summary>
+              <ul>
+                {lessons.filter((item) => item.chapterId === chapter.id && appliesTo(item.applicableYears, edition.id)).map((item) => (
+                  <li>{availableIds.includes(item.id) ? <a href={path(item.id)}>{item.title}</a> : item.title}</li>
+                ))}
+              </ul>
+            </details>
+          ))}
+        </section>
+      ))}
+    </>
+  )}
+</StarlightPage>

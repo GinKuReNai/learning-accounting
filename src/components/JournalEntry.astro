@@ -1,0 +1,44 @@
+---
+import { journalEntry } from '../lib/schemas';
+
+interface Props {
+  caption: string;
+  lines: unknown;
+}
+const { caption } = Astro.props;
+const lines = journalEntry.parse(Astro.props.lines);
+const debit = lines.filter((line) => line.side === 'debit');
+const credit = lines.filter((line) => line.side === 'credit');
+const format = new Intl.NumberFormat('ja-JP');
+---
+<div class="table-scroll" role="region" aria-label={caption} tabindex="0">
+  <table>
+    <caption>{caption}</caption>
+    <thead>
+      <tr>
+        <th scope="col">借方科目</th><th scope="col">金額</th>
+        <th scope="col">貸方科目</th><th scope="col">金額</th>
+      </tr>
+    </thead>
+    <tbody>
+      {Array.from({ length: Math.max(debit.length, credit.length) }, (_, index) => (
+        <tr>
+          <td>{debit[index]?.account}</td>
+          <td class="amount">{debit[index] && format.format(debit[index].amountYen)}</td>
+          <td>{credit[index]?.account}</td>
+          <td class="amount">{credit[index] && format.format(credit[index].amountYen)}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>
+<style>
+  .amount { text-align: end; font-variant-numeric: tabular-nums; }
+  th, td {
+    white-space: nowrap;
+    padding-inline: 0.45rem;
+  }
+  @media (max-width: 30rem) {
+    th, td { font-size: var(--sl-text-sm); }
+  }
+</style>

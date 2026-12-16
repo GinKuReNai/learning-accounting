@@ -1,0 +1,4297 @@
+{
+  "parts": [
+    {
+      "id": "g3-part-1",
+      "title": "企業活動と会計"
+    },
+    {
+      "id": "g3-part-2",
+      "title": "複式簿記の原理"
+    },
+    {
+      "id": "g3-part-3",
+      "title": "日常取引"
+    },
+    {
+      "id": "g3-part-4",
+      "title": "帳簿と取引の集計"
+    },
+    {
+      "id": "g3-part-5",
+      "title": "決算整理"
+    },
+    {
+      "id": "g3-part-6",
+      "title": "財務諸表と帳簿締切"
+    },
+    {
+      "id": "g3-part-7",
+      "title": "本番形式と総合演習"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "g3-ch-01",
+      "partId": "g3-part-1",
+      "title": "商売の流れ",
+      "exitCriterion": "章末で各ページの到達目標を自力で実演し、未達項目を翌日の再演習で確認する。"
+    },
+    {
+      "id": "g3-ch-02",
+      "partId": "g3-part-1",
+      "title": "財産の見取り図",
+      "exitCriterion": "章末で各ページの到達目標を自力で実演し、未達項目を翌日の再演習で確認する。"
+    },
+    {
+      "id": "g3-ch-03",
+      "partId": "g3-part-1",
+      "title": "利益と二つの決算書",
+      "exitCriterion": "章末で各ページの到達目標を自力で実演し、未達項目を翌日の再演習で確認する。"
+    },
+    {
+      "id": "g3-ch-04",
+      "partId": "g3-part-2",
+      "title": "会計等式と取引",
+      "exitCriterion": "章末で各ページの到達目標を自力で実演し、未達項目を翌日の再演習で確認する。"
+    },
+    {
+      "id": "g3-ch-05",
+      "partId": "g3-part-2",
+      "title": "勘定と記入法則",
+      "exitCriterion": "章末で各ページの到達目標を自力で実演し、未達項目を翌日の再演習で確認する。"
+    },
+    {
+      "id": "g3-ch-06",
+      "partId": "g3-part-2",
+      "title": "仕訳から帳簿へ",
+      "exitCriterion": "章末で各ページの到達目標を自力で実演し、未達項目を翌日の再演習で確認する。"
+    },
+    {
+      "id": "g3-ch-07",
+      "partId": "g3-part-3",
+      "title": "現金を管理する",
+      "exitCriterion": "章末で各ページの到達目標を自力で実演し、未達項目を翌日の再演習で確認する。"
+    },
+    {
+      "id": "g3-ch-08",
+      "partId": "g3-part-3",
+      "title": "預金と資金調達",
+      "exitCriterion": "章末で各ページの到達目標を自力で実演し、未達項目を翌日の再演習で確認する。"
+    },
+    {
+      "id": "g3-ch-09",
+      "partId": "g3-part-3",
+      "title": "商品の取引",
+      "exitCriterion": "章末で各ページの到達目標を自力で実演し、未達項目を翌日の再演習で確認する。"
+    },
+    {
+      "id": "g3-ch-10",
+      "partId": "g3-part-3",
+      "title": "掛取引と決済",
+      "exitCriterion": "章末で各ページの到達目標を自力で実演し、未達項目を翌日の再演習で確認する。"
+    },
+    {
+      "id": "g3-ch-11",
+      "partId": "g3-part-3",
+      "title": "営業外の債権・債務",
+      "exitCriterion": "章末で各ページの到達目標を自力で実演し、未達項目を翌日の再演習で確認する。"
+    },
+    {
+      "id": "g3-ch-12",
+      "partId": "g3-part-3",
+      "title": "固定資産を取得・処分する",
+      "exitCriterion": "章末で各ページの到達目標を自力で実演し、未達項目を翌日の再演習で確認する。"
+    },
+    {
+      "id": "g3-ch-13",
+      "partId": "g3-part-3",
+      "title": "日常の収益と費用",
+      "exitCriterion": "章末で各ページの到達目標を自力で実演し、未達項目を翌日の再演習で確認する。"
+    },
+    {
+      "id": "g3-ch-14",
+      "partId": "g3-part-3",
+      "title": "株式会社と税金",
+      "exitCriterion": "章末で各ページの到達目標を自力で実演し、未達項目を翌日の再演習で確認する。"
+    },
+    {
+      "id": "g3-ch-15",
+      "partId": "g3-part-4",
+      "title": "現金・預金の補助簿",
+      "exitCriterion": "章末で各ページの到達目標を自力で実演し、未達項目を翌日の再演習で確認する。"
+    },
+    {
+      "id": "g3-ch-16",
+      "partId": "g3-part-4",
+      "title": "取引先と商品売買の補助簿",
+      "exitCriterion": "章末で各ページの到達目標を自力で実演し、未達項目を翌日の再演習で確認する。"
+    },
+    {
+      "id": "g3-ch-17",
+      "partId": "g3-part-4",
+      "title": "商品の数量と原価",
+      "exitCriterion": "章末で各ページの到達目標を自力で実演し、未達項目を翌日の再演習で確認する。"
+    },
+    {
+      "id": "g3-ch-18",
+      "partId": "g3-part-4",
+      "title": "証ひょうと伝票",
+      "exitCriterion": "章末で各ページの到達目標を自力で実演し、未達項目を翌日の再演習で確認する。"
+    },
+    {
+      "id": "g3-ch-19",
+      "partId": "g3-part-4",
+      "title": "試算表",
+      "exitCriterion": "章末で各ページの到達目標を自力で実演し、未達項目を翌日の再演習で確認する。"
+    },
+    {
+      "id": "g3-ch-20",
+      "partId": "g3-part-5",
+      "title": "会計期間と決算の関係",
+      "exitCriterion": "章末で各ページの到達目標を自力で実演し、未達項目を翌日の再演習で確認する。"
+    },
+    {
+      "id": "g3-ch-21",
+      "partId": "g3-part-5",
+      "title": "棚卸と売上原価",
+      "exitCriterion": "章末で各ページの到達目標を自力で実演し、未達項目を翌日の再演習で確認する。"
+    },
+    {
+      "id": "g3-ch-22",
+      "partId": "g3-part-5",
+      "title": "債権の回収と見積り",
+      "exitCriterion": "章末で各ページの到達目標を自力で実演し、未達項目を翌日の再演習で確認する。"
+    },
+    {
+      "id": "g3-ch-23",
+      "partId": "g3-part-5",
+      "title": "期間の調整",
+      "exitCriterion": "章末で各ページの到達目標を自力で実演し、未達項目を翌日の再演習で確認する。"
+    },
+    {
+      "id": "g3-ch-24",
+      "partId": "g3-part-5",
+      "title": "決算整理の統合",
+      "exitCriterion": "章末で各ページの到達目標を自力で実演し、未達項目を翌日の再演習で確認する。"
+    },
+    {
+      "id": "g3-ch-25",
+      "partId": "g3-part-6",
+      "title": "精算表から整理後残高へ",
+      "exitCriterion": "章末で各ページの到達目標を自力で実演し、未達項目を翌日の再演習で確認する。"
+    },
+    {
+      "id": "g3-ch-26",
+      "partId": "g3-part-6",
+      "title": "二つの財務諸表を作る",
+      "exitCriterion": "章末で各ページの到達目標を自力で実演し、未達項目を翌日の再演習で確認する。"
+    },
+    {
+      "id": "g3-ch-27",
+      "partId": "g3-part-6",
+      "title": "帳簿を締めて翌期へ",
+      "exitCriterion": "章末で各ページの到達目標を自力で実演し、未達項目を翌日の再演習で確認する。"
+    },
+    {
+      "id": "g3-ch-28",
+      "partId": "g3-part-7",
+      "title": "大問別演習",
+      "exitCriterion": "章末で各ページの到達目標を自力で実演し、未達項目を翌日の再演習で確認する。"
+    },
+    {
+      "id": "g3-ch-29",
+      "partId": "g3-part-7",
+      "title": "通期ケースと模擬試験",
+      "exitCriterion": "章末で各ページの到達目標を自力で実演し、未達項目を翌日の再演習で確認する。"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "g3-l-business",
+      "grade": 3,
+      "chapterId": "g3-ch-01",
+      "partId": "g3-part-1",
+      "order": 1,
+      "title": "会社は何をして利益を得るのか",
+      "objectives": [
+        {
+          "id": "g3-o-business",
+          "text": "仕入れ・販売・代金回収を時系列に並べ、売価と仕入額の差を計算できます。"
+        }
+      ],
+      "minutes": 15,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [],
+      "introducesConceptIds": [
+        "g3-c-business"
+      ],
+      "scopeIds": [],
+      "exerciseIds": [
+        "g3-e-business-basic",
+        "g3-e-business-apply",
+        "g3-e-business-chapter-1"
+      ],
+      "sourceIds": [],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-funding",
+      "grade": 3,
+      "chapterId": "g3-ch-01",
+      "partId": "g3-part-1",
+      "order": 2,
+      "title": "出資と借入",
+      "objectives": [
+        {
+          "id": "g3-o-funding",
+          "text": "同額の出資と借入について、資金の流入と返済義務の有無を説明できます。"
+        }
+      ],
+      "minutes": 15,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-business"
+      ],
+      "introducesConceptIds": [
+        "g3-c-funding"
+      ],
+      "scopeIds": [],
+      "exerciseIds": [
+        "g3-e-funding-basic",
+        "g3-e-funding-apply",
+        "g3-e-funding-chapter-2",
+        "g3-e-funding-chapter-3"
+      ],
+      "sourceIds": [],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-records",
+      "grade": 3,
+      "chapterId": "g3-ch-01",
+      "partId": "g3-part-1",
+      "order": 3,
+      "title": "記録する理由",
+      "objectives": [
+        {
+          "id": "g3-o-records",
+          "text": "販売・回収の記録から、二重請求や未回収を調べる方法を説明できます。"
+        }
+      ],
+      "minutes": 15,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-business"
+      ],
+      "introducesConceptIds": [
+        "g3-c-records"
+      ],
+      "scopeIds": [],
+      "exerciseIds": [
+        "g3-e-records-basic",
+        "g3-e-records-apply",
+        "g3-e-records-chapter-4",
+        "g3-e-records-chapter-5"
+      ],
+      "sourceIds": [],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-assets",
+      "grade": 3,
+      "chapterId": "g3-ch-02",
+      "partId": "g3-part-1",
+      "order": 4,
+      "title": "資産",
+      "objectives": [
+        {
+          "id": "g3-o-assets",
+          "text": "店の現金・商品・未回収代金を資産として見分けられます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-funding"
+      ],
+      "introducesConceptIds": [
+        "g3-c-assets"
+      ],
+      "scopeIds": [
+        "g3-s-basics-finance"
+      ],
+      "exerciseIds": [
+        "g3-e-assets-basic",
+        "g3-e-assets-apply",
+        "g3-e-assets-chapter-1",
+        "g3-e-assets-chapter-2"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-liabilities",
+      "grade": 3,
+      "chapterId": "g3-ch-02",
+      "partId": "g3-part-1",
+      "order": 5,
+      "title": "負債",
+      "objectives": [
+        {
+          "id": "g3-o-liabilities",
+          "text": "借入と未払の代金を負債に分類し、支払期限の意味を説明できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-assets"
+      ],
+      "introducesConceptIds": [
+        "g3-c-liabilities"
+      ],
+      "scopeIds": [
+        "g3-s-basics-finance"
+      ],
+      "exerciseIds": [
+        "g3-e-liabilities-basic",
+        "g3-e-liabilities-apply",
+        "g3-e-liabilities-chapter-3",
+        "g3-e-liabilities-chapter-4"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-equity",
+      "grade": 3,
+      "chapterId": "g3-ch-02",
+      "partId": "g3-part-1",
+      "order": 6,
+      "title": "純資産と資本",
+      "objectives": [
+        {
+          "id": "g3-o-equity",
+          "text": "出資と借入の例から純資産を求め、純資産と資本金を区別できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-liabilities",
+        "g3-c-funding"
+      ],
+      "introducesConceptIds": [
+        "g3-c-equity"
+      ],
+      "scopeIds": [
+        "g3-s-basics-finance"
+      ],
+      "exerciseIds": [
+        "g3-e-equity-basic",
+        "g3-e-equity-apply",
+        "g3-e-equity-chapter-5"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-period",
+      "grade": 3,
+      "chapterId": "g3-ch-03",
+      "partId": "g3-part-1",
+      "order": 7,
+      "title": "会計期間",
+      "objectives": [
+        {
+          "id": "g3-o-period",
+          "text": "期首・期末と期間中に起こった取引を時間軸上で識別できます。"
+        }
+      ],
+      "minutes": 15,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-records"
+      ],
+      "introducesConceptIds": [
+        "g3-c-period"
+      ],
+      "scopeIds": [],
+      "exerciseIds": [
+        "g3-e-period-basic",
+        "g3-e-period-apply",
+        "g3-e-period-chapter-1"
+      ],
+      "sourceIds": [],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-income",
+      "grade": 3,
+      "chapterId": "g3-ch-03",
+      "partId": "g3-part-1",
+      "order": 8,
+      "title": "収益・費用と利益",
+      "objectives": [
+        {
+          "id": "g3-o-income",
+          "text": "出資・借入・販売・家賃から収益と費用を選び、期間の利益を求められます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-equity",
+        "g3-c-period"
+      ],
+      "introducesConceptIds": [
+        "g3-c-income"
+      ],
+      "scopeIds": [
+        "g3-s-basics-income"
+      ],
+      "exerciseIds": [
+        "g3-e-income-basic",
+        "g3-e-income-apply",
+        "g3-e-income-chapter-2",
+        "g3-e-income-chapter-3"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-statements",
+      "grade": 3,
+      "chapterId": "g3-ch-03",
+      "partId": "g3-part-1",
+      "order": 9,
+      "title": "貸借対照表と損益計算書",
+      "objectives": [
+        {
+          "id": "g3-o-statements",
+          "text": "二つの表の時間軸を区別し、利益が純資産に反映されることを説明できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-income"
+      ],
+      "introducesConceptIds": [
+        "g3-c-statements"
+      ],
+      "scopeIds": [
+        "g3-s-basics-statements"
+      ],
+      "exerciseIds": [
+        "g3-e-statements-basic",
+        "g3-e-statements-apply",
+        "g3-e-statements-chapter-4",
+        "g3-e-statements-chapter-5"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-equation",
+      "grade": 3,
+      "chapterId": "g3-ch-04",
+      "partId": "g3-part-2",
+      "order": 10,
+      "title": "会計等式",
+      "objectives": [
+        {
+          "id": "g3-o-equation",
+          "text": "取引の前後で会計等式が保たれることを金額で説明できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-statements"
+      ],
+      "introducesConceptIds": [
+        "g3-c-equation"
+      ],
+      "scopeIds": [
+        "g3-s-elements"
+      ],
+      "exerciseIds": [
+        "g3-e-equation-basic",
+        "g3-e-equation-apply",
+        "g3-e-equation-chapter-1"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-transaction",
+      "grade": 3,
+      "chapterId": "g3-ch-04",
+      "partId": "g3-part-2",
+      "order": 11,
+      "title": "簿記上の取引",
+      "objectives": [
+        {
+          "id": "g3-o-transaction",
+          "text": "見積り・契約・引渡し・支払いの例で、記録する出来事を判定できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-equation",
+        "g3-c-records"
+      ],
+      "introducesConceptIds": [
+        "g3-c-transaction"
+      ],
+      "scopeIds": [
+        "g3-s-transaction"
+      ],
+      "exerciseIds": [
+        "g3-e-transaction-basic",
+        "g3-e-transaction-apply",
+        "g3-e-transaction-chapter-2"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-elements",
+      "grade": 3,
+      "chapterId": "g3-ch-04",
+      "partId": "g3-part-2",
+      "order": 12,
+      "title": "取引の8要素",
+      "objectives": [
+        {
+          "id": "g3-o-elements",
+          "text": "取引を要素の組み合わせに分け、収益・費用の取消しも整理できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-transaction",
+        "g3-c-income"
+      ],
+      "introducesConceptIds": [
+        "g3-c-elements"
+      ],
+      "scopeIds": [
+        "g3-s-elements"
+      ],
+      "exerciseIds": [
+        "g3-e-elements-basic",
+        "g3-e-elements-apply",
+        "g3-e-elements-chapter-3",
+        "g3-e-elements-chapter-4",
+        "g3-e-elements-chapter-5"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-accounts",
+      "grade": 3,
+      "chapterId": "g3-ch-05",
+      "partId": "g3-part-2",
+      "order": 13,
+      "title": "勘定と科目",
+      "objectives": [
+        {
+          "id": "g3-o-accounts",
+          "text": "取引に含まれる増減を適切な種類の勘定に割り当てられます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-elements"
+      ],
+      "introducesConceptIds": [
+        "g3-c-accounts"
+      ],
+      "scopeIds": [
+        "g3-s-account"
+      ],
+      "exerciseIds": [
+        "g3-e-accounts-basic",
+        "g3-e-accounts-apply",
+        "g3-e-accounts-chapter-1"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-sides",
+      "grade": 3,
+      "chapterId": "g3-ch-05",
+      "partId": "g3-part-2",
+      "order": 14,
+      "title": "借方と貸方",
+      "objectives": [
+        {
+          "id": "g3-o-sides",
+          "text": "会計等式から各種類の勘定の増加を記入する側を導けます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-accounts"
+      ],
+      "introducesConceptIds": [
+        "g3-c-sides"
+      ],
+      "scopeIds": [
+        "g3-s-account-rule"
+      ],
+      "exerciseIds": [
+        "g3-e-sides-basic",
+        "g3-e-sides-apply",
+        "g3-e-sides-chapter-2",
+        "g3-e-sides-chapter-3"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-balance",
+      "grade": 3,
+      "chapterId": "g3-ch-05",
+      "partId": "g3-part-2",
+      "order": 15,
+      "title": "T勘定と残高",
+      "objectives": [
+        {
+          "id": "g3-o-balance",
+          "text": "T勘定に増減を書き、残高の側と金額を求められます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-sides"
+      ],
+      "introducesConceptIds": [
+        "g3-c-balance"
+      ],
+      "scopeIds": [
+        "g3-s-account-rule"
+      ],
+      "exerciseIds": [
+        "g3-e-balance-basic",
+        "g3-e-balance-apply",
+        "g3-e-balance-chapter-4",
+        "g3-e-balance-chapter-5"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-journal",
+      "grade": 3,
+      "chapterId": "g3-ch-06",
+      "partId": "g3-part-2",
+      "order": 16,
+      "title": "基本仕訳と貸借平均",
+      "objectives": [
+        {
+          "id": "g3-o-journal",
+          "text": "取引を分解して仕訳し、左右の合計を検算できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-balance",
+        "g3-c-transaction"
+      ],
+      "introducesConceptIds": [
+        "g3-c-journal"
+      ],
+      "scopeIds": [
+        "g3-s-journal",
+        "g3-s-journal-balance"
+      ],
+      "exerciseIds": [
+        "g3-e-journal-basic",
+        "g3-e-journal-apply",
+        "g3-e-journal-chapter-1"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-compound",
+      "grade": 3,
+      "chapterId": "g3-ch-06",
+      "partId": "g3-part-2",
+      "order": 17,
+      "title": "複合仕訳",
+      "objectives": [
+        {
+          "id": "g3-o-compound",
+          "text": "一部を即払いし残りを後払いする取引を一つの仕訳にできます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-journal"
+      ],
+      "introducesConceptIds": [
+        "g3-c-compound"
+      ],
+      "scopeIds": [
+        "g3-s-journal"
+      ],
+      "exerciseIds": [
+        "g3-e-compound-basic",
+        "g3-e-compound-apply",
+        "g3-e-compound-chapter-2",
+        "g3-e-compound-chapter-3"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-posting",
+      "grade": 3,
+      "chapterId": "g3-ch-06",
+      "partId": "g3-part-2",
+      "order": 18,
+      "title": "仕訳帳と総勘定元帳",
+      "objectives": [
+        {
+          "id": "g3-o-posting",
+          "text": "仕訳帳から元帳へ相手科目と金額を転記し、残高を再計算できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-compound"
+      ],
+      "introducesConceptIds": [
+        "g3-c-posting"
+      ],
+      "scopeIds": [
+        "g3-s-main-books"
+      ],
+      "exerciseIds": [
+        "g3-e-posting-basic",
+        "g3-e-posting-apply",
+        "g3-e-posting-chapter-4",
+        "g3-e-posting-chapter-5"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-cash",
+      "grade": 3,
+      "chapterId": "g3-ch-07",
+      "partId": "g3-part-3",
+      "order": 19,
+      "title": "現金として扱うもの",
+      "objectives": [
+        {
+          "id": "g3-o-cash",
+          "text": "手許資金を区分して現金取引を仕訳できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-journal"
+      ],
+      "introducesConceptIds": [
+        "g3-c-cash"
+      ],
+      "scopeIds": [
+        "g3-s-cash"
+      ],
+      "exerciseIds": [
+        "g3-e-cash-basic",
+        "g3-e-cash-apply",
+        "g3-e-cash-chapter-1"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027",
+        "revision-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed",
+      "editorialNote": "2026年度の他人振出小切手は小切手ページで導入します。2027年度は通貨・紙の小切手以外の対象を扱います。"
+    },
+    {
+      "id": "g3-l-shortage",
+      "grade": 3,
+      "chapterId": "g3-ch-07",
+      "partId": "g3-part-3",
+      "order": 20,
+      "title": "現金過不足",
+      "objectives": [
+        {
+          "id": "g3-o-shortage",
+          "text": "帳簿を実査額に合わせ、原因判明時と期末の処理を選べます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-cash"
+      ],
+      "introducesConceptIds": [
+        "g3-c-shortage"
+      ],
+      "scopeIds": [
+        "g3-s-cash-difference"
+      ],
+      "exerciseIds": [
+        "g3-e-shortage-basic",
+        "g3-e-shortage-apply",
+        "g3-e-shortage-chapter-2",
+        "g3-e-shortage-chapter-3"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-petty",
+      "grade": 3,
+      "chapterId": "g3-ch-07",
+      "partId": "g3-part-3",
+      "order": 21,
+      "title": "小口現金",
+      "objectives": [
+        {
+          "id": "g3-o-petty",
+          "text": "定額資金前渡の交付・報告・補給を仕訳できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-cash",
+        "g3-c-posting"
+      ],
+      "introducesConceptIds": [
+        "g3-c-petty"
+      ],
+      "scopeIds": [
+        "g3-s-petty"
+      ],
+      "exerciseIds": [
+        "g3-e-petty-basic",
+        "g3-e-petty-apply",
+        "g3-e-petty-chapter-4",
+        "g3-e-petty-chapter-5"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-deposits",
+      "grade": 3,
+      "chapterId": "g3-ch-08",
+      "partId": "g3-part-3",
+      "order": 22,
+      "title": "預金と複数口座",
+      "objectives": [
+        {
+          "id": "g3-o-deposits",
+          "text": "普通・当座・定期預金を区別し、口座間振替を仕訳できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-cash"
+      ],
+      "introducesConceptIds": [
+        "g3-c-deposits"
+      ],
+      "scopeIds": [
+        "g3-s-deposits"
+      ],
+      "exerciseIds": [
+        "g3-e-deposits-basic",
+        "g3-e-deposits-apply",
+        "g3-e-deposits-chapter-1"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027",
+        "revision-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed",
+      "editorialNote": "2027年度には普通預金が区分表に明記されます。小切手の例は2026年度の選択ページに置きます。"
+    },
+    {
+      "id": "g3-l-checks",
+      "grade": 3,
+      "chapterId": "g3-ch-08",
+      "partId": "g3-part-3",
+      "order": 23,
+      "title": "小切手による受取と支払",
+      "objectives": [
+        {
+          "id": "g3-o-checks",
+          "text": "自己振出と他人振出を区別し、受取・振出・預入を仕訳できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-deposits"
+      ],
+      "introducesConceptIds": [
+        "g3-c-checks"
+      ],
+      "scopeIds": [
+        "g3-s-paper-check"
+      ],
+      "exerciseIds": [
+        "g3-e-checks-basic",
+        "g3-e-checks-apply"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "revision-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-borrow",
+      "grade": 3,
+      "chapterId": "g3-ch-08",
+      "partId": "g3-part-3",
+      "order": 24,
+      "title": "借入・貸付と利息",
+      "objectives": [
+        {
+          "id": "g3-o-borrow",
+          "text": "元本と利息を分けて借入・貸付・返済・回収を仕訳できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-deposits",
+        "g3-c-income"
+      ],
+      "introducesConceptIds": [
+        "g3-c-borrow"
+      ],
+      "scopeIds": [
+        "g3-s-loan",
+        "g3-s-interest"
+      ],
+      "exerciseIds": [
+        "g3-e-borrow-basic",
+        "g3-e-borrow-apply",
+        "g3-e-borrow-chapter-2",
+        "g3-e-borrow-chapter-3"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-overdraft",
+      "grade": 3,
+      "chapterId": "g3-ch-08",
+      "partId": "g3-part-3",
+      "order": 25,
+      "title": "当座借越",
+      "objectives": [
+        {
+          "id": "g3-o-overdraft",
+          "text": "残高超過額を特定し、問題指定の方法で記録できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-deposits",
+        "g3-c-borrow"
+      ],
+      "introducesConceptIds": [
+        "g3-c-overdraft"
+      ],
+      "scopeIds": [
+        "g3-s-loan"
+      ],
+      "exerciseIds": [
+        "g3-e-overdraft-basic",
+        "g3-e-overdraft-apply",
+        "g3-e-overdraft-chapter-4",
+        "g3-e-overdraft-chapter-5"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027",
+        "revision-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-three",
+      "grade": 3,
+      "chapterId": "g3-ch-09",
+      "partId": "g3-part-3",
+      "order": 26,
+      "title": "仕入と売上の三分法",
+      "objectives": [
+        {
+          "id": "g3-o-three",
+          "text": "現金や預金で行う仕入と販売を記録し、売価と原価を区別できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-deposits",
+        "g3-c-journal"
+      ],
+      "introducesConceptIds": [
+        "g3-c-three"
+      ],
+      "scopeIds": [
+        "g3-s-three"
+      ],
+      "exerciseIds": [
+        "g3-e-three-basic",
+        "g3-e-three-apply",
+        "g3-e-three-chapter-1",
+        "g3-e-three-chapter-2"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-freight",
+      "grade": 3,
+      "chapterId": "g3-ch-09",
+      "partId": "g3-part-3",
+      "order": 27,
+      "title": "仕入・販売に伴う送料",
+      "objectives": [
+        {
+          "id": "g3-o-freight",
+          "text": "自己負担の仕入諸掛・販売費を仕訳し、商品原価への影響を説明できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-three"
+      ],
+      "introducesConceptIds": [
+        "g3-c-freight"
+      ],
+      "scopeIds": [
+        "g3-s-three"
+      ],
+      "exerciseIds": [
+        "g3-e-freight-basic",
+        "g3-e-freight-apply",
+        "g3-e-freight-chapter-3",
+        "g3-e-freight-chapter-4"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-returns",
+      "grade": 3,
+      "chapterId": "g3-ch-09",
+      "partId": "g3-part-3",
+      "order": 28,
+      "title": "仕入返品と売上返品",
+      "objectives": [
+        {
+          "id": "g3-o-returns",
+          "text": "元の取引と対応させ、返金を伴う返品を仕訳できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-three"
+      ],
+      "introducesConceptIds": [
+        "g3-c-returns"
+      ],
+      "scopeIds": [
+        "g3-s-returns"
+      ],
+      "exerciseIds": [
+        "g3-e-returns-basic",
+        "g3-e-returns-apply",
+        "g3-e-returns-chapter-5"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-trade",
+      "grade": 3,
+      "chapterId": "g3-ch-10",
+      "partId": "g3-part-3",
+      "order": 29,
+      "title": "売掛金と買掛金",
+      "objectives": [
+        {
+          "id": "g3-o-trade",
+          "text": "掛での仕入・売上・返品・決済を仕訳できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-three"
+      ],
+      "introducesConceptIds": [
+        "g3-c-trade"
+      ],
+      "scopeIds": [
+        "g3-s-trade",
+        "g3-s-returns"
+      ],
+      "exerciseIds": [
+        "g3-e-trade-basic",
+        "g3-e-trade-apply",
+        "g3-e-trade-chapter-1",
+        "g3-e-trade-chapter-2"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-card",
+      "grade": 3,
+      "chapterId": "g3-ch-10",
+      "partId": "g3-part-3",
+      "order": 30,
+      "title": "クレジット売掛金",
+      "objectives": [
+        {
+          "id": "g3-o-card",
+          "text": "手数料の計上時点に従って販売と入金を仕訳できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-trade",
+        "g3-c-compound"
+      ],
+      "introducesConceptIds": [
+        "g3-c-card"
+      ],
+      "scopeIds": [
+        "g3-s-card"
+      ],
+      "exerciseIds": [
+        "g3-e-card-basic",
+        "g3-e-card-apply",
+        "g3-e-card-chapter-3"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027",
+        "revision-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed",
+      "editorialNote": "2027年度はキャッシュレス決済を含む旨を明示します。"
+    },
+    {
+      "id": "g3-l-electronic",
+      "grade": 3,
+      "chapterId": "g3-ch-10",
+      "partId": "g3-part-3",
+      "order": 31,
+      "title": "電子記録債権・債務",
+      "objectives": [
+        {
+          "id": "g3-o-electronic",
+          "text": "掛代金からの切替えと期日の決済を当事者ごとに仕訳できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-trade",
+        "g3-c-deposits"
+      ],
+      "introducesConceptIds": [
+        "g3-c-electronic"
+      ],
+      "scopeIds": [
+        "g3-s-electronic"
+      ],
+      "exerciseIds": [
+        "g3-e-electronic-basic",
+        "g3-e-electronic-apply",
+        "g3-e-electronic-chapter-4",
+        "g3-e-electronic-chapter-5"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-notes",
+      "grade": 3,
+      "chapterId": "g3-ch-10",
+      "partId": "g3-part-3",
+      "order": 32,
+      "title": "約束手形",
+      "objectives": [
+        {
+          "id": "g3-o-notes",
+          "text": "振出側・受取側で手形への切替えと満期決済を仕訳できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-trade",
+        "g3-c-deposits"
+      ],
+      "introducesConceptIds": [
+        "g3-c-notes"
+      ],
+      "scopeIds": [
+        "g3-s-paper-note"
+      ],
+      "exerciseIds": [
+        "g3-e-notes-basic",
+        "g3-e-notes-apply"
+      ],
+      "sourceIds": [
+        "syllabus-2026"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-note-loan",
+      "grade": 3,
+      "chapterId": "g3-ch-10",
+      "partId": "g3-part-3",
+      "order": 33,
+      "title": "手形貸付金と手形借入金",
+      "objectives": [
+        {
+          "id": "g3-o-note-loan",
+          "text": "商品代金の手形と区別し、貸付・借入と期日決済を仕訳できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-borrow",
+        "g3-c-notes"
+      ],
+      "introducesConceptIds": [
+        "g3-c-note-loan"
+      ],
+      "scopeIds": [
+        "g3-s-note-loan"
+      ],
+      "exerciseIds": [
+        "g3-e-note-loan-basic",
+        "g3-e-note-loan-apply"
+      ],
+      "sourceIds": [
+        "syllabus-2026"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-other",
+      "grade": 3,
+      "chapterId": "g3-ch-11",
+      "partId": "g3-part-3",
+      "order": 34,
+      "title": "未収入金と未払金",
+      "objectives": [
+        {
+          "id": "g3-o-other",
+          "text": "商品以外の物品の購入・売却で掛代金と区別して記録できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-trade"
+      ],
+      "introducesConceptIds": [
+        "g3-c-other"
+      ],
+      "scopeIds": [
+        "g3-s-other"
+      ],
+      "exerciseIds": [
+        "g3-e-other-basic",
+        "g3-e-other-apply",
+        "g3-e-other-chapter-1"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-advances",
+      "grade": 3,
+      "chapterId": "g3-ch-11",
+      "partId": "g3-part-3",
+      "order": 35,
+      "title": "前払金と前受金",
+      "objectives": [
+        {
+          "id": "g3-o-advances",
+          "text": "手付け時と引渡し時に分け、残額を計算して仕訳できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-trade"
+      ],
+      "introducesConceptIds": [
+        "g3-c-advances"
+      ],
+      "scopeIds": [
+        "g3-s-advances"
+      ],
+      "exerciseIds": [
+        "g3-e-advances-basic",
+        "g3-e-advances-apply",
+        "g3-e-advances-chapter-2"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-agency",
+      "grade": 3,
+      "chapterId": "g3-ch-11",
+      "partId": "g3-part-3",
+      "order": 36,
+      "title": "立替金と預り金",
+      "objectives": [
+        {
+          "id": "g3-o-agency",
+          "text": "送料の立替と一時預りを当事者の視点で仕訳できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-other"
+      ],
+      "introducesConceptIds": [
+        "g3-c-agency"
+      ],
+      "scopeIds": [
+        "g3-s-agency"
+      ],
+      "exerciseIds": [
+        "g3-e-agency-basic",
+        "g3-e-agency-apply",
+        "g3-e-agency-chapter-3"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-unknown",
+      "grade": 3,
+      "chapterId": "g3-ch-11",
+      "partId": "g3-part-3",
+      "order": 37,
+      "title": "仮払金と仮受金",
+      "objectives": [
+        {
+          "id": "g3-o-unknown",
+          "text": "出張仮払いや原因不明の入金を処理し、確定時に振り替えられます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-other"
+      ],
+      "introducesConceptIds": [
+        "g3-c-unknown"
+      ],
+      "scopeIds": [
+        "g3-s-suspense"
+      ],
+      "exerciseIds": [
+        "g3-e-unknown-basic",
+        "g3-e-unknown-apply",
+        "g3-e-unknown-chapter-4"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-voucher",
+      "grade": 3,
+      "chapterId": "g3-ch-11",
+      "partId": "g3-part-3",
+      "order": 38,
+      "title": "受取商品券と差入保証金",
+      "objectives": [
+        {
+          "id": "g3-o-voucher",
+          "text": "商品券の受取・精算と保証金の差入・返還を仕訳できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-trade",
+        "g3-c-other"
+      ],
+      "introducesConceptIds": [
+        "g3-c-voucher"
+      ],
+      "scopeIds": [
+        "g3-s-voucher",
+        "g3-s-deposit-bond"
+      ],
+      "exerciseIds": [
+        "g3-e-voucher-basic",
+        "g3-e-voucher-apply",
+        "g3-e-voucher-chapter-5"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-fixed",
+      "grade": 3,
+      "chapterId": "g3-ch-12",
+      "partId": "g3-part-3",
+      "order": 39,
+      "title": "有形固定資産と取得原価",
+      "objectives": [
+        {
+          "id": "g3-o-fixed",
+          "text": "備品・建物・土地を区別し、付随費用を含む取得原価を求められます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-other",
+        "g3-c-freight"
+      ],
+      "introducesConceptIds": [
+        "g3-c-fixed"
+      ],
+      "scopeIds": [
+        "g3-s-fixed"
+      ],
+      "exerciseIds": [
+        "g3-e-fixed-basic",
+        "g3-e-fixed-apply",
+        "g3-e-fixed-chapter-1",
+        "g3-e-fixed-chapter-2",
+        "g3-e-fixed-chapter-3",
+        "g3-e-fixed-chapter-4",
+        "g3-e-fixed-chapter-5"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-depreciation",
+      "grade": 3,
+      "chapterId": "g3-ch-12",
+      "partId": "g3-part-3",
+      "order": 40,
+      "title": "定額法と間接法",
+      "objectives": [
+        {
+          "id": "g3-o-depreciation",
+          "text": "残存価額・耐用年数・月割りから償却費を計算し間接法で仕訳できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-fixed",
+        "g3-c-period"
+      ],
+      "introducesConceptIds": [
+        "g3-c-depreciation"
+      ],
+      "scopeIds": [
+        "g3-s-straight"
+      ],
+      "exerciseIds": [
+        "g3-e-depreciation-basic",
+        "g3-e-depreciation-apply"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-sale-fixed",
+      "grade": 3,
+      "chapterId": "g3-ch-12",
+      "partId": "g3-part-3",
+      "order": 41,
+      "title": "固定資産の売却",
+      "objectives": [
+        {
+          "id": "g3-o-sale-fixed",
+          "text": "売却日までの償却を反映し、帳簿価額と売却損益を求められます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-depreciation",
+        "g3-c-other"
+      ],
+      "introducesConceptIds": [
+        "g3-c-sale-fixed"
+      ],
+      "scopeIds": [
+        "g3-s-sale-fixed"
+      ],
+      "exerciseIds": [
+        "g3-e-sale-fixed-basic",
+        "g3-e-sale-fixed-apply"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-declining",
+      "grade": 3,
+      "chapterId": "g3-ch-12",
+      "partId": "g3-part-3",
+      "order": 42,
+      "title": "定率法の基本",
+      "objectives": [
+        {
+          "id": "g3-o-declining",
+          "text": "取得原価・累計額・償却率から基本的な定率法の仕訳を作れます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-depreciation"
+      ],
+      "introducesConceptIds": [
+        "g3-c-declining"
+      ],
+      "scopeIds": [
+        "g3-s-declining"
+      ],
+      "exerciseIds": [
+        "g3-e-declining-basic",
+        "g3-e-declining-apply"
+      ],
+      "sourceIds": [
+        "syllabus-2027",
+        "revision-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-discard",
+      "grade": 3,
+      "chapterId": "g3-ch-12",
+      "partId": "g3-part-3",
+      "order": 43,
+      "title": "固定資産の除却と廃棄",
+      "objectives": [
+        {
+          "id": "g3-o-discard",
+          "text": "処分条件を読み、帳簿価額の除去と関連する損益を仕訳できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-sale-fixed"
+      ],
+      "introducesConceptIds": [
+        "g3-c-discard"
+      ],
+      "scopeIds": [
+        "g3-s-discard"
+      ],
+      "exerciseIds": [
+        "g3-e-discard-basic",
+        "g3-e-discard-apply"
+      ],
+      "sourceIds": [
+        "syllabus-2027",
+        "revision-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-service",
+      "grade": 3,
+      "chapterId": "g3-ch-13",
+      "partId": "g3-part-3",
+      "order": 44,
+      "title": "手数料・家賃・地代",
+      "objectives": [
+        {
+          "id": "g3-o-service",
+          "text": "受取手数料・受払家賃・受払地代を取引条件から記録できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-journal",
+        "g3-c-income"
+      ],
+      "introducesConceptIds": [
+        "g3-c-service"
+      ],
+      "scopeIds": [
+        "g3-s-service-income",
+        "g3-s-rent-expense"
+      ],
+      "exerciseIds": [
+        "g3-e-service-basic",
+        "g3-e-service-apply",
+        "g3-e-service-chapter-1",
+        "g3-e-service-chapter-4"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027",
+        "revision-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed",
+      "editorialNote": "2027年度も3級では賃貸借処理を扱います。使用権資産の計上を扱いません。"
+    },
+    {
+      "id": "g3-l-payroll",
+      "grade": 3,
+      "chapterId": "g3-ch-13",
+      "partId": "g3-part-3",
+      "order": 45,
+      "title": "給料と法定福利費",
+      "objectives": [
+        {
+          "id": "g3-o-payroll",
+          "text": "控除額と会社負担額を分け、給料支払いと納付を仕訳できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-agency"
+      ],
+      "introducesConceptIds": [
+        "g3-c-payroll"
+      ],
+      "scopeIds": [
+        "g3-s-agency",
+        "g3-s-payroll"
+      ],
+      "exerciseIds": [
+        "g3-e-payroll-basic",
+        "g3-e-payroll-apply",
+        "g3-e-payroll-chapter-2"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-operating",
+      "grade": 3,
+      "chapterId": "g3-ch-13",
+      "partId": "g3-part-3",
+      "order": 46,
+      "title": "営業活動に伴う支出",
+      "objectives": [
+        {
+          "id": "g3-o-operating",
+          "text": "広告宣伝費、旅費交通費、通信費、消耗品費、水道光熱費、雑費を使い分けられます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-journal"
+      ],
+      "introducesConceptIds": [
+        "g3-c-operating"
+      ],
+      "scopeIds": [
+        "g3-s-ordinary-expense"
+      ],
+      "exerciseIds": [
+        "g3-e-operating-basic",
+        "g3-e-operating-apply",
+        "g3-e-operating-chapter-3",
+        "g3-e-operating-chapter-5"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-capital",
+      "grade": 3,
+      "chapterId": "g3-ch-14",
+      "partId": "g3-part-3",
+      "order": 47,
+      "title": "設立時の資本金",
+      "objectives": [
+        {
+          "id": "g3-o-capital",
+          "text": "設立時の出資を仕訳し、収益や借入との違いを説明できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-journal",
+        "g3-c-funding",
+        "g3-c-deposits"
+      ],
+      "introducesConceptIds": [
+        "g3-c-capital"
+      ],
+      "scopeIds": [
+        "g3-s-capital"
+      ],
+      "exerciseIds": [
+        "g3-e-capital-basic",
+        "g3-e-capital-apply",
+        "g3-e-capital-chapter-1"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-capital-increase",
+      "grade": 3,
+      "chapterId": "g3-ch-14",
+      "partId": "g3-part-3",
+      "order": 48,
+      "title": "現金払込による増資",
+      "objectives": [
+        {
+          "id": "g3-o-capital-increase",
+          "text": "会社の預金と資本金の増加を、設立後の取引として記録できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-capital"
+      ],
+      "introducesConceptIds": [
+        "g3-c-capital-increase"
+      ],
+      "scopeIds": [
+        "g3-s-capital-increase"
+      ],
+      "exerciseIds": [
+        "g3-e-capital-increase-basic",
+        "g3-e-capital-increase-apply",
+        "g3-e-capital-increase-chapter-2"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-tax-property",
+      "grade": 3,
+      "chapterId": "g3-ch-14",
+      "partId": "g3-part-3",
+      "order": 49,
+      "title": "固定資産税など",
+      "objectives": [
+        {
+          "id": "g3-o-tax-property",
+          "text": "固定資産税などを問題指定に沿って租税公課に記録できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-operating",
+        "g3-c-fixed"
+      ],
+      "introducesConceptIds": [
+        "g3-c-tax-property"
+      ],
+      "scopeIds": [
+        "g3-s-property-tax"
+      ],
+      "exerciseIds": [
+        "g3-e-tax-property-basic",
+        "g3-e-tax-property-apply",
+        "g3-e-tax-property-chapter-3"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-tax-sales",
+      "grade": 3,
+      "chapterId": "g3-ch-14",
+      "partId": "g3-part-3",
+      "order": 50,
+      "title": "消費税の税抜方式",
+      "objectives": [
+        {
+          "id": "g3-o-tax-sales",
+          "text": "仕入・売上・決算・納付を仮払額と仮受額から処理できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-trade",
+        "g3-c-compound"
+      ],
+      "introducesConceptIds": [
+        "g3-c-tax-sales"
+      ],
+      "scopeIds": [
+        "g3-s-consumption-tax"
+      ],
+      "exerciseIds": [
+        "g3-e-tax-sales-basic",
+        "g3-e-tax-sales-apply",
+        "g3-e-tax-sales-chapter-4"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-tax-profit",
+      "grade": 3,
+      "chapterId": "g3-ch-14",
+      "partId": "g3-part-3",
+      "order": 51,
+      "title": "法人税・住民税・事業税",
+      "objectives": [
+        {
+          "id": "g3-o-tax-profit",
+          "text": "税額を所与として中間納付・確定・納付を仕訳できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-income",
+        "g3-c-tax-property"
+      ],
+      "introducesConceptIds": [
+        "g3-c-tax-profit"
+      ],
+      "scopeIds": [
+        "g3-s-income-tax"
+      ],
+      "exerciseIds": [
+        "g3-e-tax-profit-basic",
+        "g3-e-tax-profit-apply",
+        "g3-e-tax-profit-chapter-5"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-books",
+      "grade": 3,
+      "chapterId": "g3-ch-15",
+      "partId": "g3-part-4",
+      "order": 52,
+      "title": "主要簿と補助簿の役割",
+      "objectives": [
+        {
+          "id": "g3-o-books",
+          "text": "取引について確認したいことから適切な帳簿を選べます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-posting"
+      ],
+      "introducesConceptIds": [
+        "g3-c-books"
+      ],
+      "scopeIds": [
+        "g3-s-sub-books"
+      ],
+      "exerciseIds": [
+        "g3-e-books-basic",
+        "g3-e-books-apply",
+        "g3-e-books-chapter-1",
+        "g3-e-books-chapter-4"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-cash-book",
+      "grade": 3,
+      "chapterId": "g3-ch-15",
+      "partId": "g3-part-4",
+      "order": 53,
+      "title": "現金出納帳と当座預金出納帳",
+      "objectives": [
+        {
+          "id": "g3-o-cash-book",
+          "text": "入出金を記入し、残高を元帳と突き合わせられます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-books",
+        "g3-c-cash",
+        "g3-c-deposits"
+      ],
+      "introducesConceptIds": [
+        "g3-c-cash-book"
+      ],
+      "scopeIds": [
+        "g3-s-sub-books",
+        "g3-s-cash-book",
+        "g3-s-bank-book"
+      ],
+      "exerciseIds": [
+        "g3-e-cash-book-basic",
+        "g3-e-cash-book-apply",
+        "g3-e-cash-book-chapter-2",
+        "g3-e-cash-book-chapter-5"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-petty-book",
+      "grade": 3,
+      "chapterId": "g3-ch-15",
+      "partId": "g3-part-4",
+      "order": 54,
+      "title": "小口現金出納帳",
+      "objectives": [
+        {
+          "id": "g3-o-petty-book",
+          "text": "小口支払を記入し、費目別合計と手許残高を計算できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-books",
+        "g3-c-petty"
+      ],
+      "introducesConceptIds": [
+        "g3-c-petty-book"
+      ],
+      "scopeIds": [
+        "g3-s-sub-books",
+        "g3-s-petty-book"
+      ],
+      "exerciseIds": [
+        "g3-e-petty-book-basic",
+        "g3-e-petty-book-apply",
+        "g3-e-petty-book-chapter-3"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-trade-book",
+      "grade": 3,
+      "chapterId": "g3-ch-16",
+      "partId": "g3-part-4",
+      "order": 55,
+      "title": "売掛金元帳と買掛金元帳",
+      "objectives": [
+        {
+          "id": "g3-o-trade-book",
+          "text": "取引先別残高を求め、総勘定元帳との一致を確かめられます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-books",
+        "g3-c-trade"
+      ],
+      "introducesConceptIds": [
+        "g3-c-trade-book"
+      ],
+      "scopeIds": [
+        "g3-s-sub-books",
+        "g3-s-trade-book"
+      ],
+      "exerciseIds": [
+        "g3-e-trade-book-basic",
+        "g3-e-trade-book-apply",
+        "g3-e-trade-book-chapter-1",
+        "g3-e-trade-book-chapter-4"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-sales-book",
+      "grade": 3,
+      "chapterId": "g3-ch-16",
+      "partId": "g3-part-4",
+      "order": 56,
+      "title": "仕入帳と売上帳",
+      "objectives": [
+        {
+          "id": "g3-o-sales-book",
+          "text": "掛・現金を問わず商品売買を記入し、純仕入高・純売上高を求められます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-books",
+        "g3-c-returns",
+        "g3-c-trade"
+      ],
+      "introducesConceptIds": [
+        "g3-c-sales-book"
+      ],
+      "scopeIds": [
+        "g3-s-sub-books",
+        "g3-s-sales-book"
+      ],
+      "exerciseIds": [
+        "g3-e-sales-book-basic",
+        "g3-e-sales-book-apply",
+        "g3-e-sales-book-chapter-2",
+        "g3-e-sales-book-chapter-5"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-note-book",
+      "grade": 3,
+      "chapterId": "g3-ch-16",
+      "partId": "g3-part-4",
+      "order": 57,
+      "title": "受取・支払手形記入帳",
+      "objectives": [
+        {
+          "id": "g3-o-note-book",
+          "text": "手形の受取・振出・決済を記入し、未決済額を照合できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-books",
+        "g3-c-notes"
+      ],
+      "introducesConceptIds": [
+        "g3-c-note-book"
+      ],
+      "scopeIds": [
+        "g3-s-note-book"
+      ],
+      "exerciseIds": [
+        "g3-e-note-book-basic",
+        "g3-e-note-book-apply"
+      ],
+      "sourceIds": [
+        "syllabus-2026"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-asset-book",
+      "grade": 3,
+      "chapterId": "g3-ch-16",
+      "partId": "g3-part-4",
+      "order": 58,
+      "title": "固定資産台帳",
+      "objectives": [
+        {
+          "id": "g3-o-asset-book",
+          "text": "個別資産の記録から取得原価と未償却残高を照合できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-books",
+        "g3-c-sale-fixed"
+      ],
+      "introducesConceptIds": [
+        "g3-c-asset-book"
+      ],
+      "scopeIds": [
+        "g3-s-sub-books",
+        "g3-s-asset-book"
+      ],
+      "exerciseIds": [
+        "g3-e-asset-book-basic",
+        "g3-e-asset-book-apply",
+        "g3-e-asset-book-chapter-3"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed",
+      "editorialNote": "2027年度の台帳には除却・廃棄を記録する補足例を含めます。処理原理は固定資産の除却と廃棄で先に学びます。"
+    },
+    {
+      "id": "g3-l-inventory",
+      "grade": 3,
+      "chapterId": "g3-ch-17",
+      "partId": "g3-part-4",
+      "order": 59,
+      "title": "商品有高帳",
+      "objectives": [
+        {
+          "id": "g3-o-inventory",
+          "text": "商品の数量増減を記入し、売価と払出原価を区別できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-sales-book",
+        "g3-c-freight"
+      ],
+      "introducesConceptIds": [
+        "g3-c-inventory"
+      ],
+      "scopeIds": [
+        "g3-s-fifo",
+        "g3-s-moving"
+      ],
+      "exerciseIds": [
+        "g3-e-inventory-basic",
+        "g3-e-inventory-apply",
+        "g3-e-inventory-chapter-1",
+        "g3-e-inventory-chapter-4"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-fifo",
+      "grade": 3,
+      "chapterId": "g3-ch-17",
+      "partId": "g3-part-4",
+      "order": 60,
+      "title": "先入先出法",
+      "objectives": [
+        {
+          "id": "g3-o-fifo",
+          "text": "入庫層を追い、払出原価と在庫金額を計算できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-inventory"
+      ],
+      "introducesConceptIds": [
+        "g3-c-fifo"
+      ],
+      "scopeIds": [
+        "g3-s-fifo"
+      ],
+      "exerciseIds": [
+        "g3-e-fifo-basic",
+        "g3-e-fifo-apply",
+        "g3-e-fifo-chapter-2",
+        "g3-e-fifo-chapter-5"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-moving",
+      "grade": 3,
+      "chapterId": "g3-ch-17",
+      "partId": "g3-part-4",
+      "order": 61,
+      "title": "移動平均法",
+      "objectives": [
+        {
+          "id": "g3-o-moving",
+          "text": "平均単価を更新し、問題指定の端数処理で払出額を求められます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-inventory"
+      ],
+      "introducesConceptIds": [
+        "g3-c-moving"
+      ],
+      "scopeIds": [
+        "g3-s-moving"
+      ],
+      "exerciseIds": [
+        "g3-e-moving-basic",
+        "g3-e-moving-apply",
+        "g3-e-moving-chapter-3"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-perpetual",
+      "grade": 3,
+      "chapterId": "g3-ch-17",
+      "partId": "g3-part-4",
+      "order": 62,
+      "title": "販売の都度に売上原価を振り替える方法",
+      "objectives": [
+        {
+          "id": "g3-o-perpetual",
+          "text": "販売時の売上と原価を別々に記録し、三分法と帳簿の違いを説明できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-fifo",
+        "g3-c-three",
+        "g3-c-returns"
+      ],
+      "introducesConceptIds": [
+        "g3-c-perpetual"
+      ],
+      "scopeIds": [
+        "g3-s-perpetual"
+      ],
+      "exerciseIds": [
+        "g3-e-perpetual-basic",
+        "g3-e-perpetual-apply"
+      ],
+      "sourceIds": [
+        "syllabus-2027",
+        "revision-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-evidence",
+      "grade": 3,
+      "chapterId": "g3-ch-18",
+      "partId": "g3-part-4",
+      "order": 63,
+      "title": "証ひょうから取引を読む",
+      "objectives": [
+        {
+          "id": "g3-o-evidence",
+          "text": "日付・相手先・取引内容・税額を抽出して仕訳を作れます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-posting",
+        "g3-c-trade",
+        "g3-c-tax-sales"
+      ],
+      "introducesConceptIds": [
+        "g3-c-evidence"
+      ],
+      "scopeIds": [
+        "g3-s-evidence"
+      ],
+      "exerciseIds": [
+        "g3-e-evidence-basic",
+        "g3-e-evidence-apply"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-slips",
+      "grade": 3,
+      "chapterId": "g3-ch-18",
+      "partId": "g3-part-4",
+      "order": 64,
+      "title": "入金・出金・振替伝票",
+      "objectives": [
+        {
+          "id": "g3-o-slips",
+          "text": "三伝票制で一部現金取引を指定の起票方法で記録できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-evidence",
+        "g3-c-compound"
+      ],
+      "introducesConceptIds": [
+        "g3-c-slips"
+      ],
+      "scopeIds": [
+        "g3-s-slips"
+      ],
+      "exerciseIds": [
+        "g3-e-slips-basic",
+        "g3-e-slips-apply"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-slip-total",
+      "grade": 3,
+      "chapterId": "g3-ch-18",
+      "partId": "g3-part-4",
+      "order": 65,
+      "title": "伝票の集計と管理",
+      "objectives": [
+        {
+          "id": "g3-o-slip-total",
+          "text": "仕訳日計表を作り、個別取引へさかのぼって照合できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-slips",
+        "g3-c-posting"
+      ],
+      "introducesConceptIds": [
+        "g3-c-slip-total"
+      ],
+      "scopeIds": [
+        "g3-s-slip-total"
+      ],
+      "exerciseIds": [
+        "g3-e-slip-total-basic",
+        "g3-e-slip-total-apply",
+        "g3-e-slip-total-chapter-1",
+        "g3-e-slip-total-chapter-2",
+        "g3-e-slip-total-chapter-3",
+        "g3-e-slip-total-chapter-4",
+        "g3-e-slip-total-chapter-5"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-trial-total",
+      "grade": 3,
+      "chapterId": "g3-ch-19",
+      "partId": "g3-part-4",
+      "order": 66,
+      "title": "合計試算表",
+      "objectives": [
+        {
+          "id": "g3-o-trial-total",
+          "text": "元帳から合計試算表を作り、両側の合計を検算できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-posting",
+        "g3-c-slip-total"
+      ],
+      "introducesConceptIds": [
+        "g3-c-trial-total"
+      ],
+      "scopeIds": [
+        "g3-s-trial"
+      ],
+      "exerciseIds": [
+        "g3-e-trial-total-basic",
+        "g3-e-trial-total-apply"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-trial-balance",
+      "grade": 3,
+      "chapterId": "g3-ch-19",
+      "partId": "g3-part-4",
+      "order": 67,
+      "title": "残高試算表と合計残高試算表",
+      "objectives": [
+        {
+          "id": "g3-o-trial-balance",
+          "text": "両形式を作成し、貸借一致だけでは発見できない誤りを説明できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-trial-total",
+        "g3-c-balance"
+      ],
+      "introducesConceptIds": [
+        "g3-c-trial-balance"
+      ],
+      "scopeIds": [
+        "g3-s-trial"
+      ],
+      "exerciseIds": [
+        "g3-e-trial-balance-basic",
+        "g3-e-trial-balance-apply"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-trial-change",
+      "grade": 3,
+      "chapterId": "g3-ch-19",
+      "partId": "g3-part-4",
+      "order": 68,
+      "title": "取引資料から試算表を更新",
+      "objectives": [
+        {
+          "id": "g3-o-trial-change",
+          "text": "開始残高と当月の取引から残高を求め、重複記録を避けられます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-trial-balance",
+        "g3-c-evidence"
+      ],
+      "introducesConceptIds": [
+        "g3-c-trial-change"
+      ],
+      "scopeIds": [
+        "g3-s-trial"
+      ],
+      "exerciseIds": [
+        "g3-e-trial-change-basic",
+        "g3-e-trial-change-apply"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-trial-audit",
+      "grade": 3,
+      "chapterId": "g3-ch-19",
+      "partId": "g3-part-4",
+      "order": 69,
+      "title": "試算表の不一致を調べる",
+      "objectives": [
+        {
+          "id": "g3-o-trial-audit",
+          "text": "試算表と元帳を突き合わせ、差額が出た場合の訂正箇所を特定できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-trial-change"
+      ],
+      "introducesConceptIds": [
+        "g3-c-trial-audit"
+      ],
+      "scopeIds": [
+        "g3-s-trial"
+      ],
+      "exerciseIds": [
+        "g3-e-trial-audit-basic",
+        "g3-e-trial-audit-apply",
+        "g3-e-trial-audit-chapter-1",
+        "g3-e-trial-audit-chapter-2",
+        "g3-e-trial-audit-chapter-3",
+        "g3-e-trial-audit-chapter-4",
+        "g3-e-trial-audit-chapter-5"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-closing",
+      "grade": 3,
+      "chapterId": "g3-ch-20",
+      "partId": "g3-part-5",
+      "order": 70,
+      "title": "決算の全体像",
+      "objectives": [
+        {
+          "id": "g3-o-closing",
+          "text": "試算表・決算整理・財務諸表・帳簿締切の役割を説明できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-trial-audit",
+        "g3-c-period",
+        "g3-c-statements"
+      ],
+      "introducesConceptIds": [
+        "g3-c-closing"
+      ],
+      "scopeIds": [],
+      "exerciseIds": [
+        "g3-e-closing-basic",
+        "g3-e-closing-apply"
+      ],
+      "sourceIds": [],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-accrual",
+      "grade": 3,
+      "chapterId": "g3-ch-20",
+      "partId": "g3-part-5",
+      "order": 71,
+      "title": "発生主義と現金の時間差",
+      "objectives": [
+        {
+          "id": "g3-o-accrual",
+          "text": "サービス提供日・資金移動日・決算日を並べ、当期分を特定できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-closing",
+        "g3-c-income"
+      ],
+      "introducesConceptIds": [
+        "g3-c-accrual"
+      ],
+      "scopeIds": [],
+      "exerciseIds": [
+        "g3-e-accrual-basic",
+        "g3-e-accrual-apply"
+      ],
+      "sourceIds": [],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-monthly",
+      "grade": 3,
+      "chapterId": "g3-ch-20",
+      "partId": "g3-part-5",
+      "order": 72,
+      "title": "月次決算",
+      "objectives": [
+        {
+          "id": "g3-o-monthly",
+          "text": "月単位の調整と年度末の調整について、対象期間を判定できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-closing",
+        "g3-c-accrual"
+      ],
+      "introducesConceptIds": [
+        "g3-c-monthly"
+      ],
+      "scopeIds": [
+        "g3-s-close-monthly"
+      ],
+      "exerciseIds": [
+        "g3-e-monthly-basic",
+        "g3-e-monthly-apply",
+        "g3-e-monthly-chapter-1",
+        "g3-e-monthly-chapter-2",
+        "g3-e-monthly-chapter-3",
+        "g3-e-monthly-chapter-4",
+        "g3-e-monthly-chapter-5"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-stocktake",
+      "grade": 3,
+      "chapterId": "g3-ch-21",
+      "partId": "g3-part-5",
+      "order": 73,
+      "title": "商品棚卸と期末商品",
+      "objectives": [
+        {
+          "id": "g3-o-stocktake",
+          "text": "在庫資料から期末商品額を求め、売れた分の原価と区別できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-fifo",
+        "g3-c-moving",
+        "g3-c-closing"
+      ],
+      "introducesConceptIds": [
+        "g3-c-stocktake"
+      ],
+      "scopeIds": [
+        "g3-s-close-stock"
+      ],
+      "exerciseIds": [
+        "g3-e-stocktake-basic",
+        "g3-e-stocktake-apply",
+        "g3-e-stocktake-chapter-1"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-cost",
+      "grade": 3,
+      "chapterId": "g3-ch-21",
+      "partId": "g3-part-5",
+      "order": 74,
+      "title": "三分法の売上原価",
+      "objectives": [
+        {
+          "id": "g3-o-cost",
+          "text": "仕入勘定または売上原価勘定を使う指定に沿って整理できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-stocktake",
+        "g3-c-three"
+      ],
+      "introducesConceptIds": [
+        "g3-c-cost"
+      ],
+      "scopeIds": [
+        "g3-s-close-stock"
+      ],
+      "exerciseIds": [
+        "g3-e-cost-basic",
+        "g3-e-cost-apply",
+        "g3-e-cost-chapter-2",
+        "g3-e-cost-chapter-4"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-supplies",
+      "grade": 3,
+      "chapterId": "g3-ch-21",
+      "partId": "g3-part-5",
+      "order": 75,
+      "title": "消耗品と貯蔵品の棚卸",
+      "objectives": [
+        {
+          "id": "g3-o-supplies",
+          "text": "購入時の処理に応じて、消耗品と貯蔵品を期末に調整できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-stocktake",
+        "g3-c-operating"
+      ],
+      "introducesConceptIds": [
+        "g3-c-supplies"
+      ],
+      "scopeIds": [
+        "g3-s-close-supplies"
+      ],
+      "exerciseIds": [
+        "g3-e-supplies-basic",
+        "g3-e-supplies-apply",
+        "g3-e-supplies-chapter-3",
+        "g3-e-supplies-chapter-5"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-bad-debt",
+      "grade": 3,
+      "chapterId": "g3-ch-22",
+      "partId": "g3-part-5",
+      "order": 76,
+      "title": "貸倒損失と償却債権取立益",
+      "objectives": [
+        {
+          "id": "g3-o-bad-debt",
+          "text": "当期発生の貸倒れと過年度に償却した債権の回収を仕訳できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-trade",
+        "g3-c-income"
+      ],
+      "introducesConceptIds": [
+        "g3-c-bad-debt"
+      ],
+      "scopeIds": [
+        "g3-s-writeoff"
+      ],
+      "exerciseIds": [
+        "g3-e-bad-debt-basic",
+        "g3-e-bad-debt-apply",
+        "g3-e-bad-debt-chapter-1",
+        "g3-e-bad-debt-chapter-5"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-allowance",
+      "grade": 3,
+      "chapterId": "g3-ch-22",
+      "partId": "g3-part-5",
+      "order": 77,
+      "title": "貸倒引当金と差額補充法",
+      "objectives": [
+        {
+          "id": "g3-o-allowance",
+          "text": "対象残高と実績率から必要額を求め、繰入と戻入を区別できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-bad-debt",
+        "g3-c-closing"
+      ],
+      "introducesConceptIds": [
+        "g3-c-allowance"
+      ],
+      "scopeIds": [
+        "g3-s-allowance",
+        "g3-s-close-allowance"
+      ],
+      "exerciseIds": [
+        "g3-e-allowance-basic",
+        "g3-e-allowance-apply",
+        "g3-e-allowance-chapter-2",
+        "g3-e-allowance-chapter-4"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-allow-use",
+      "grade": 3,
+      "chapterId": "g3-ch-22",
+      "partId": "g3-part-5",
+      "order": 78,
+      "title": "貸倒引当金を使うとき",
+      "objectives": [
+        {
+          "id": "g3-o-allow-use",
+          "text": "発生年度と引当残高から引当充当額と貸倒損失を求められます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-allowance"
+      ],
+      "introducesConceptIds": [
+        "g3-c-allow-use"
+      ],
+      "scopeIds": [
+        "g3-s-allowance",
+        "g3-s-writeoff"
+      ],
+      "exerciseIds": [
+        "g3-e-allow-use-basic",
+        "g3-e-allow-use-apply",
+        "g3-e-allow-use-chapter-3"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-deferrals",
+      "grade": 3,
+      "chapterId": "g3-ch-23",
+      "partId": "g3-part-5",
+      "order": 79,
+      "title": "費用・収益の繰延べ",
+      "objectives": [
+        {
+          "id": "g3-o-deferrals",
+          "text": "前払費用と前受収益を月数で計算して期末仕訳を作れます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-accrual",
+        "g3-c-service"
+      ],
+      "introducesConceptIds": [
+        "g3-c-deferrals"
+      ],
+      "scopeIds": [
+        "g3-s-close-deferrals"
+      ],
+      "exerciseIds": [
+        "g3-e-deferrals-basic",
+        "g3-e-deferrals-apply",
+        "g3-e-deferrals-chapter-1",
+        "g3-e-deferrals-chapter-4"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-accrued",
+      "grade": 3,
+      "chapterId": "g3-ch-23",
+      "partId": "g3-part-5",
+      "order": 80,
+      "title": "費用・収益の見越し",
+      "objectives": [
+        {
+          "id": "g3-o-accrued",
+          "text": "未払費用と未収収益を月数で計算して期末仕訳を作れます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-accrual",
+        "g3-c-borrow"
+      ],
+      "introducesConceptIds": [
+        "g3-c-accrued"
+      ],
+      "scopeIds": [
+        "g3-s-close-accruals"
+      ],
+      "exerciseIds": [
+        "g3-e-accrued-basic",
+        "g3-e-accrued-apply",
+        "g3-e-accrued-chapter-2",
+        "g3-e-accrued-chapter-5"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-reversal",
+      "grade": 3,
+      "chapterId": "g3-ch-23",
+      "partId": "g3-part-5",
+      "order": 81,
+      "title": "翌期首の再振替",
+      "objectives": [
+        {
+          "id": "g3-o-reversal",
+          "text": "再振替後の入出金を処理し、翌期費用・収益の計上額を説明できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-deferrals",
+        "g3-c-accrued"
+      ],
+      "introducesConceptIds": [
+        "g3-c-reversal"
+      ],
+      "scopeIds": [
+        "g3-s-close-deferrals",
+        "g3-s-close-accruals"
+      ],
+      "exerciseIds": [
+        "g3-e-reversal-basic",
+        "g3-e-reversal-apply",
+        "g3-e-reversal-chapter-3"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-overdraft-close",
+      "grade": 3,
+      "chapterId": "g3-ch-24",
+      "partId": "g3-part-5",
+      "order": 82,
+      "title": "当座借越の決算振替",
+      "objectives": [
+        {
+          "id": "g3-o-overdraft-close",
+          "text": "決算日に負債として表示すべき金額を特定して仕訳できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-overdraft",
+        "g3-c-closing"
+      ],
+      "introducesConceptIds": [
+        "g3-c-overdraft-close"
+      ],
+      "scopeIds": [
+        "g3-s-close-overdraft"
+      ],
+      "exerciseIds": [
+        "g3-e-overdraft-close-basic",
+        "g3-e-overdraft-close-apply"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed",
+      "editorialNote": "2027年度にも区分表に当座借越の振替が残ります。小切手を使わない資料で扱います。"
+    },
+    {
+      "id": "g3-l-depr-close",
+      "grade": 3,
+      "chapterId": "g3-ch-24",
+      "partId": "g3-part-5",
+      "order": 83,
+      "title": "固定資産の期末調整",
+      "objectives": [
+        {
+          "id": "g3-o-depr-close",
+          "text": "期中取得・売却の資料から二重計上を避けて期末償却を求められます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-depreciation",
+        "g3-c-closing",
+        "g3-c-asset-book"
+      ],
+      "introducesConceptIds": [
+        "g3-c-depr-close"
+      ],
+      "scopeIds": [
+        "g3-s-straight",
+        "g3-s-close-depr"
+      ],
+      "exerciseIds": [
+        "g3-e-depr-close-basic",
+        "g3-e-depr-close-apply"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed",
+      "editorialNote": "両年度の共通例は定額法とし、2027年度の定率法は専用ページと決算演習で扱います。"
+    },
+    {
+      "id": "g3-l-adjustments",
+      "grade": 3,
+      "chapterId": "g3-ch-24",
+      "partId": "g3-part-5",
+      "order": 84,
+      "title": "複数の決算整理を検算",
+      "objectives": [
+        {
+          "id": "g3-o-adjustments",
+          "text": "棚卸・償却・引当金・期間配分を組み合わせ、調整額を照合できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-depr-close",
+        "g3-c-overdraft-close",
+        "g3-c-supplies",
+        "g3-c-cost",
+        "g3-c-allow-use",
+        "g3-c-reversal",
+        "g3-c-tax-sales",
+        "g3-c-tax-profit",
+        "g3-c-monthly",
+        "g3-c-shortage"
+      ],
+      "introducesConceptIds": [
+        "g3-c-adjustments"
+      ],
+      "scopeIds": [],
+      "exerciseIds": [
+        "g3-e-adjustments-basic",
+        "g3-e-adjustments-apply",
+        "g3-e-adjustments-chapter-1",
+        "g3-e-adjustments-chapter-2",
+        "g3-e-adjustments-chapter-3",
+        "g3-e-adjustments-chapter-4",
+        "g3-e-adjustments-chapter-5"
+      ],
+      "sourceIds": [],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-worksheet",
+      "grade": 3,
+      "chapterId": "g3-ch-25",
+      "partId": "g3-part-6",
+      "order": 85,
+      "title": "8桁精算表",
+      "objectives": [
+        {
+          "id": "g3-o-worksheet",
+          "text": "整理前残高から修正と各財務諸表の欄を埋め、利益を照合できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-adjustments"
+      ],
+      "introducesConceptIds": [
+        "g3-c-worksheet"
+      ],
+      "scopeIds": [
+        "g3-s-worksheet"
+      ],
+      "exerciseIds": [
+        "g3-e-worksheet-basic",
+        "g3-e-worksheet-apply"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-adjusted-trial",
+      "grade": 3,
+      "chapterId": "g3-ch-25",
+      "partId": "g3-part-6",
+      "order": 86,
+      "title": "決算整理後残高試算表",
+      "objectives": [
+        {
+          "id": "g3-o-adjusted-trial",
+          "text": "仕訳を転記して整理後の残高を求め、精算表の修正額と照合できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-adjustments",
+        "g3-c-trial-balance"
+      ],
+      "introducesConceptIds": [
+        "g3-c-adjusted-trial"
+      ],
+      "scopeIds": [
+        "g3-s-adjusted-trial"
+      ],
+      "exerciseIds": [
+        "g3-e-adjusted-trial-basic",
+        "g3-e-adjusted-trial-apply",
+        "g3-e-adjusted-trial-chapter-1",
+        "g3-e-adjusted-trial-chapter-2",
+        "g3-e-adjusted-trial-chapter-3",
+        "g3-e-adjusted-trial-chapter-4",
+        "g3-e-adjusted-trial-chapter-5"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-profit-loss",
+      "grade": 3,
+      "chapterId": "g3-ch-26",
+      "partId": "g3-part-6",
+      "order": 87,
+      "title": "勘定式損益計算書",
+      "objectives": [
+        {
+          "id": "g3-o-profit-loss",
+          "text": "指定科目へ集計して勘定式損益計算書を作り、当期純利益を算出できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-worksheet",
+        "g3-c-adjusted-trial"
+      ],
+      "introducesConceptIds": [
+        "g3-c-profit-loss"
+      ],
+      "scopeIds": [
+        "g3-s-pl"
+      ],
+      "exerciseIds": [
+        "g3-e-profit-loss-basic",
+        "g3-e-profit-loss-apply"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-retained",
+      "grade": 3,
+      "chapterId": "g3-ch-26",
+      "partId": "g3-part-6",
+      "order": 88,
+      "title": "繰越利益剰余金",
+      "objectives": [
+        {
+          "id": "g3-o-retained",
+          "text": "期首残高と当期純損益から期末残高への変化を説明できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-profit-loss",
+        "g3-c-capital"
+      ],
+      "introducesConceptIds": [
+        "g3-c-retained"
+      ],
+      "scopeIds": [
+        "g3-s-retained-transfer",
+        "g3-s-retained"
+      ],
+      "exerciseIds": [
+        "g3-e-retained-basic",
+        "g3-e-retained-apply"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-reserve",
+      "grade": 3,
+      "chapterId": "g3-ch-26",
+      "partId": "g3-part-6",
+      "order": 89,
+      "title": "利益準備金と繰越利益剰余金",
+      "objectives": [
+        {
+          "id": "g3-o-reserve",
+          "text": "二つの科目を区別し、所与の積立額を振り替えられます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-retained"
+      ],
+      "introducesConceptIds": [
+        "g3-c-reserve"
+      ],
+      "scopeIds": [
+        "g3-s-reserve",
+        "g3-s-retained"
+      ],
+      "exerciseIds": [
+        "g3-e-reserve-basic",
+        "g3-e-reserve-apply"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-dividends",
+      "grade": 3,
+      "chapterId": "g3-ch-26",
+      "partId": "g3-part-6",
+      "order": 90,
+      "title": "配当の決定と支払い",
+      "objectives": [
+        {
+          "id": "g3-o-dividends",
+          "text": "所与の積立額を用い、配当決定・支払を未払配当金で処理できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-reserve",
+        "g3-c-compound"
+      ],
+      "introducesConceptIds": [
+        "g3-c-dividends"
+      ],
+      "scopeIds": [
+        "g3-s-dividend"
+      ],
+      "exerciseIds": [
+        "g3-e-dividends-basic",
+        "g3-e-dividends-apply"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-balance-sheet",
+      "grade": 3,
+      "chapterId": "g3-ch-26",
+      "partId": "g3-part-6",
+      "order": 91,
+      "title": "勘定式貸借対照表",
+      "objectives": [
+        {
+          "id": "g3-o-balance-sheet",
+          "text": "指定の表で引当金・累計額を反映し、純資産と貸借の一致を照合できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-retained",
+        "g3-c-adjusted-trial"
+      ],
+      "introducesConceptIds": [
+        "g3-c-balance-sheet"
+      ],
+      "scopeIds": [
+        "g3-s-bs"
+      ],
+      "exerciseIds": [
+        "g3-e-balance-sheet-basic",
+        "g3-e-balance-sheet-apply"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-reading",
+      "grade": 3,
+      "chapterId": "g3-ch-26",
+      "partId": "g3-part-6",
+      "order": 92,
+      "title": "決算書から経営を読み解く",
+      "objectives": [
+        {
+          "id": "g3-o-reading",
+          "text": "同じ利益で現金が異なる会社を比較し、回収や在庫について追加で調べる点を示せます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-balance-sheet",
+        "g3-c-profit-loss"
+      ],
+      "introducesConceptIds": [
+        "g3-c-reading"
+      ],
+      "scopeIds": [],
+      "exerciseIds": [
+        "g3-e-reading-basic",
+        "g3-e-reading-apply",
+        "g3-e-reading-chapter-1",
+        "g3-e-reading-chapter-2",
+        "g3-e-reading-chapter-3",
+        "g3-e-reading-chapter-4",
+        "g3-e-reading-chapter-5"
+      ],
+      "sourceIds": [],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-income-close",
+      "grade": 3,
+      "chapterId": "g3-ch-27",
+      "partId": "g3-part-6",
+      "order": 93,
+      "title": "収益・費用の損益振替",
+      "objectives": [
+        {
+          "id": "g3-o-income-close",
+          "text": "元帳残高から損益振替仕訳を作り、損益勘定の残高を求められます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-profit-loss",
+        "g3-c-posting"
+      ],
+      "introducesConceptIds": [
+        "g3-c-income-close"
+      ],
+      "scopeIds": [
+        "g3-s-income-transfer"
+      ],
+      "exerciseIds": [
+        "g3-e-income-close-basic",
+        "g3-e-income-close-apply"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-retained-close",
+      "grade": 3,
+      "chapterId": "g3-ch-27",
+      "partId": "g3-part-6",
+      "order": 94,
+      "title": "当期純損益の振替",
+      "objectives": [
+        {
+          "id": "g3-o-retained-close",
+          "text": "利益・損失で仕訳の向きを判断し、振替後の残高を確かめられます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-income-close",
+        "g3-c-retained"
+      ],
+      "introducesConceptIds": [
+        "g3-c-retained-close"
+      ],
+      "scopeIds": [
+        "g3-s-retained-transfer"
+      ],
+      "exerciseIds": [
+        "g3-e-retained-close-basic",
+        "g3-e-retained-close-apply"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-ledger-close",
+      "grade": 3,
+      "chapterId": "g3-ch-27",
+      "partId": "g3-part-6",
+      "order": 95,
+      "title": "英米式決算法による主要簿締切",
+      "objectives": [
+        {
+          "id": "g3-o-ledger-close",
+          "text": "次期繰越・前期繰越と締切後の検算を記入できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-retained-close",
+        "g3-c-balance-sheet",
+        "g3-c-reversal"
+      ],
+      "introducesConceptIds": [
+        "g3-c-ledger-close"
+      ],
+      "scopeIds": [
+        "g3-s-main-close"
+      ],
+      "exerciseIds": [
+        "g3-e-ledger-close-basic",
+        "g3-e-ledger-close-apply"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-subsidiary-close",
+      "grade": 3,
+      "chapterId": "g3-ch-27",
+      "partId": "g3-part-6",
+      "order": 96,
+      "title": "補助簿の締切",
+      "objectives": [
+        {
+          "id": "g3-o-subsidiary-close",
+          "text": "出納帳・取引先元帳・売上帳を締め、繰越額を元帳と照合できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-ledger-close",
+        "g3-c-trade-book",
+        "g3-c-cash-book",
+        "g3-c-petty-book",
+        "g3-c-sales-book"
+      ],
+      "introducesConceptIds": [
+        "g3-c-subsidiary-close"
+      ],
+      "scopeIds": [
+        "g3-s-sub-close"
+      ],
+      "exerciseIds": [
+        "g3-e-subsidiary-close-basic",
+        "g3-e-subsidiary-close-apply",
+        "g3-e-subsidiary-close-chapter-1",
+        "g3-e-subsidiary-close-chapter-2",
+        "g3-e-subsidiary-close-chapter-3",
+        "g3-e-subsidiary-close-chapter-4",
+        "g3-e-subsidiary-close-chapter-5"
+      ],
+      "sourceIds": [
+        "syllabus-2026",
+        "syllabus-2027"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-q1",
+      "grade": 3,
+      "chapterId": "g3-ch-28",
+      "partId": "g3-part-7",
+      "order": 97,
+      "title": "第1問 仕訳を解く",
+      "objectives": [
+        {
+          "id": "g3-o-q1",
+          "text": "原始資料と指示語から条件を拾い、制限時間内に仕訳を検算できます。"
+        }
+      ],
+      "minutes": 35,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-adjustments",
+        "g3-c-capital",
+        "g3-c-payroll",
+        "g3-c-unknown",
+        "g3-c-advances",
+        "g3-c-voucher",
+        "g3-c-electronic",
+        "g3-c-card",
+        "g3-c-agency",
+        "g3-c-returns",
+        "g3-c-operating"
+      ],
+      "introducesConceptIds": [
+        "g3-c-q1"
+      ],
+      "scopeIds": [],
+      "exerciseIds": [
+        "g3-e-q1-basic",
+        "g3-e-q1-apply"
+      ],
+      "sourceIds": [
+        "sample-3",
+        "exam-3"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-q2",
+      "grade": 3,
+      "chapterId": "g3-ch-28",
+      "partId": "g3-part-7",
+      "order": 98,
+      "title": "第2問 帳簿・勘定を解く",
+      "objectives": [
+        {
+          "id": "g3-o-q2",
+          "text": "明細と合計の両方向から根拠をたどり、指定の表を埋められます。"
+        }
+      ],
+      "minutes": 35,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-subsidiary-close",
+        "g3-c-inventory",
+        "g3-c-slip-total",
+        "g3-c-trial-change"
+      ],
+      "introducesConceptIds": [
+        "g3-c-q2"
+      ],
+      "scopeIds": [],
+      "exerciseIds": [
+        "g3-e-q2-basic",
+        "g3-e-q2-apply"
+      ],
+      "sourceIds": [
+        "sample-3",
+        "exam-3"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-q3",
+      "grade": 3,
+      "chapterId": "g3-ch-28",
+      "partId": "g3-part-7",
+      "order": 99,
+      "title": "第3問 決算問題を解く",
+      "objectives": [
+        {
+          "id": "g3-o-q3",
+          "text": "整理事項の反映先を管理し、財務諸表・精算表・整理後残高を検算できます。"
+        }
+      ],
+      "minutes": 35,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-worksheet",
+        "g3-c-balance-sheet",
+        "g3-c-retained-close",
+        "g3-c-adjusted-trial"
+      ],
+      "introducesConceptIds": [
+        "g3-c-q3"
+      ],
+      "scopeIds": [],
+      "exerciseIds": [
+        "g3-e-q3-basic",
+        "g3-e-q3-apply"
+      ],
+      "sourceIds": [
+        "sample-3",
+        "exam-3"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-time",
+      "grade": 3,
+      "chapterId": "g3-ch-28",
+      "partId": "g3-part-7",
+      "order": 100,
+      "title": "60分の解答順と見直し",
+      "objectives": [
+        {
+          "id": "g3-o-time",
+          "text": "3題の時間配分を試し、見直しに使う時間を確保できます。"
+        }
+      ],
+      "minutes": 20,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-q1",
+        "g3-c-q2",
+        "g3-c-q3"
+      ],
+      "introducesConceptIds": [
+        "g3-c-time"
+      ],
+      "scopeIds": [],
+      "exerciseIds": [
+        "g3-e-time-basic",
+        "g3-e-time-apply",
+        "g3-e-time-chapter-1",
+        "g3-e-time-chapter-2",
+        "g3-e-time-chapter-3",
+        "g3-e-time-chapter-4",
+        "g3-e-time-chapter-5"
+      ],
+      "sourceIds": [
+        "sample-3",
+        "exam-3"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-case",
+      "grade": 3,
+      "chapterId": "g3-ch-29",
+      "partId": "g3-part-7",
+      "order": 101,
+      "title": "会社設立から翌期首まで",
+      "objectives": [
+        {
+          "id": "g3-o-case",
+          "text": "複数工程の数値を照合し、利益と現金の変化を経営者に説明できます。"
+        }
+      ],
+      "minutes": 55,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-time",
+        "g3-c-reading",
+        "g3-c-capital-increase",
+        "g3-c-reserve",
+        "g3-c-dividends"
+      ],
+      "introducesConceptIds": [
+        "g3-c-case"
+      ],
+      "scopeIds": [],
+      "exerciseIds": [
+        "g3-e-case-basic",
+        "g3-e-case-apply"
+      ],
+      "sourceIds": [],
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-l-mock",
+      "grade": 3,
+      "chapterId": "g3-ch-29",
+      "partId": "g3-part-7",
+      "order": 102,
+      "title": "60分模試と誤答分析",
+      "objectives": [
+        {
+          "id": "g3-o-mock",
+          "text": "受験年度に合う初見模試を解き、弱点を教材と演習へ戻せます。"
+        }
+      ],
+      "minutes": 30,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "prerequisiteConceptIds": [
+        "g3-c-case"
+      ],
+      "introducesConceptIds": [
+        "g3-c-mock"
+      ],
+      "scopeIds": [],
+      "exerciseIds": [
+        "g3-e-mock-basic",
+        "g3-e-mock-apply",
+        "g3-e-mock-chapter-1",
+        "g3-e-mock-chapter-2",
+        "g3-e-mock-chapter-3",
+        "g3-e-mock-chapter-4",
+        "g3-e-mock-chapter-5"
+      ],
+      "sourceIds": [
+        "sample-3",
+        "exam-3"
+      ],
+      "status": "written",
+      "verification": "reviewed"
+    }
+  ]
+}

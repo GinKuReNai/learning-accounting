@@ -1,0 +1,4 @@
+[
+  { "account": "普通預金", "side": "debit", "amountYen": 100000 },
+  { "account": "借入金", "side": "credit", "amountYen": 100000 }
+]

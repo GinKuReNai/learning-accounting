@@ -1,0 +1,3963 @@
+[
+  {
+    "scopeId": "g3-s-basics-finance",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-assets",
+          "g3-l-liabilities",
+          "g3-l-equity"
+        ],
+        "objectiveIds": [
+          "g3-o-assets",
+          "g3-o-liabilities",
+          "g3-o-equity"
+        ],
+        "exerciseIds": [
+          "g3-e-assets-basic",
+          "g3-e-assets-apply",
+          "g3-e-liabilities-basic",
+          "g3-e-liabilities-apply",
+          "g3-e-equity-basic",
+          "g3-e-equity-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-1",
+            "section": "q1",
+            "questionId": "g3-m-1-2026-q1-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-assets",
+          "g3-l-liabilities",
+          "g3-l-equity"
+        ],
+        "objectiveIds": [
+          "g3-o-assets",
+          "g3-o-liabilities",
+          "g3-o-equity"
+        ],
+        "exerciseIds": [
+          "g3-e-assets-basic",
+          "g3-e-assets-apply",
+          "g3-e-liabilities-basic",
+          "g3-e-liabilities-apply",
+          "g3-e-equity-basic",
+          "g3-e-equity-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-1",
+            "section": "q1",
+            "questionId": "g3-m-1-2027-q1-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-basics-income",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-income"
+        ],
+        "objectiveIds": [
+          "g3-o-income"
+        ],
+        "exerciseIds": [
+          "g3-e-income-basic",
+          "g3-e-income-apply",
+          "g3-e-income-chapter-2",
+          "g3-e-income-chapter-3"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-2",
+            "section": "q1",
+            "questionId": "g3-m-2-2026-q1-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-income"
+        ],
+        "objectiveIds": [
+          "g3-o-income"
+        ],
+        "exerciseIds": [
+          "g3-e-income-basic",
+          "g3-e-income-apply",
+          "g3-e-income-chapter-2",
+          "g3-e-income-chapter-3"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-2",
+            "section": "q1",
+            "questionId": "g3-m-2-2027-q1-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-basics-statements",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-statements"
+        ],
+        "objectiveIds": [
+          "g3-o-statements"
+        ],
+        "exerciseIds": [
+          "g3-e-statements-basic",
+          "g3-e-statements-apply",
+          "g3-e-statements-chapter-4",
+          "g3-e-statements-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-3",
+            "section": "q1",
+            "questionId": "g3-m-3-2026-q1-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-statements"
+        ],
+        "objectiveIds": [
+          "g3-o-statements"
+        ],
+        "exerciseIds": [
+          "g3-e-statements-basic",
+          "g3-e-statements-apply",
+          "g3-e-statements-chapter-4",
+          "g3-e-statements-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-3",
+            "section": "q1",
+            "questionId": "g3-m-3-2027-q1-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-transaction",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-transaction"
+        ],
+        "objectiveIds": [
+          "g3-o-transaction"
+        ],
+        "exerciseIds": [
+          "g3-e-transaction-basic",
+          "g3-e-transaction-apply",
+          "g3-e-transaction-chapter-2"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-4",
+            "section": "q1",
+            "questionId": "g3-m-4-2026-q1-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-transaction"
+        ],
+        "objectiveIds": [
+          "g3-o-transaction"
+        ],
+        "exerciseIds": [
+          "g3-e-transaction-basic",
+          "g3-e-transaction-apply",
+          "g3-e-transaction-chapter-2"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-4",
+            "section": "q1",
+            "questionId": "g3-m-4-2027-q1-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-elements",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-elements",
+          "g3-l-equation"
+        ],
+        "objectiveIds": [
+          "g3-o-elements",
+          "g3-o-equation"
+        ],
+        "exerciseIds": [
+          "g3-e-equation-basic",
+          "g3-e-equation-apply",
+          "g3-e-elements-basic",
+          "g3-e-elements-apply",
+          "g3-e-equation-chapter-1",
+          "g3-e-elements-chapter-3",
+          "g3-e-elements-chapter-4",
+          "g3-e-elements-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-5",
+            "section": "q1",
+            "questionId": "g3-m-5-2026-q1-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-elements",
+          "g3-l-equation"
+        ],
+        "objectiveIds": [
+          "g3-o-elements",
+          "g3-o-equation"
+        ],
+        "exerciseIds": [
+          "g3-e-equation-basic",
+          "g3-e-equation-apply",
+          "g3-e-elements-basic",
+          "g3-e-elements-apply",
+          "g3-e-equation-chapter-1",
+          "g3-e-elements-chapter-3",
+          "g3-e-elements-chapter-4",
+          "g3-e-elements-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-5",
+            "section": "q1",
+            "questionId": "g3-m-5-2027-q1-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-account",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-accounts"
+        ],
+        "objectiveIds": [
+          "g3-o-accounts"
+        ],
+        "exerciseIds": [
+          "g3-e-accounts-basic",
+          "g3-e-accounts-apply",
+          "g3-e-accounts-chapter-1"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-6",
+            "section": "q1",
+            "questionId": "g3-m-6-2026-q1-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-accounts"
+        ],
+        "objectiveIds": [
+          "g3-o-accounts"
+        ],
+        "exerciseIds": [
+          "g3-e-accounts-basic",
+          "g3-e-accounts-apply",
+          "g3-e-accounts-chapter-1"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-6",
+            "section": "q1",
+            "questionId": "g3-m-6-2027-q1-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-account-rule",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-sides",
+          "g3-l-balance"
+        ],
+        "objectiveIds": [
+          "g3-o-sides",
+          "g3-o-balance"
+        ],
+        "exerciseIds": [
+          "g3-e-sides-basic",
+          "g3-e-sides-apply",
+          "g3-e-balance-basic",
+          "g3-e-balance-apply",
+          "g3-e-sides-chapter-2",
+          "g3-e-sides-chapter-3",
+          "g3-e-balance-chapter-4",
+          "g3-e-balance-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-1",
+            "section": "q1",
+            "questionId": "g3-m-1-2026-q1-02"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-sides",
+          "g3-l-balance"
+        ],
+        "objectiveIds": [
+          "g3-o-sides",
+          "g3-o-balance"
+        ],
+        "exerciseIds": [
+          "g3-e-sides-basic",
+          "g3-e-sides-apply",
+          "g3-e-balance-basic",
+          "g3-e-balance-apply",
+          "g3-e-sides-chapter-2",
+          "g3-e-sides-chapter-3",
+          "g3-e-balance-chapter-4",
+          "g3-e-balance-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-1",
+            "section": "q1",
+            "questionId": "g3-m-1-2027-q1-02"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-journal",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-journal",
+          "g3-l-compound"
+        ],
+        "objectiveIds": [
+          "g3-o-journal",
+          "g3-o-compound"
+        ],
+        "exerciseIds": [
+          "g3-e-journal-basic",
+          "g3-e-journal-apply",
+          "g3-e-compound-basic",
+          "g3-e-compound-apply",
+          "g3-e-journal-chapter-1",
+          "g3-e-compound-chapter-2",
+          "g3-e-compound-chapter-3"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-2",
+            "section": "q1",
+            "questionId": "g3-m-2-2026-q1-02"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-journal",
+          "g3-l-compound"
+        ],
+        "objectiveIds": [
+          "g3-o-journal",
+          "g3-o-compound"
+        ],
+        "exerciseIds": [
+          "g3-e-journal-basic",
+          "g3-e-journal-apply",
+          "g3-e-compound-basic",
+          "g3-e-compound-apply",
+          "g3-e-journal-chapter-1",
+          "g3-e-compound-chapter-2",
+          "g3-e-compound-chapter-3"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-2",
+            "section": "q1",
+            "questionId": "g3-m-2-2027-q1-02"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-journal-balance",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-journal"
+        ],
+        "objectiveIds": [
+          "g3-o-journal"
+        ],
+        "exerciseIds": [
+          "g3-e-journal-basic",
+          "g3-e-journal-apply",
+          "g3-e-journal-chapter-1"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-3",
+            "section": "q1",
+            "questionId": "g3-m-3-2026-q1-02"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-journal"
+        ],
+        "objectiveIds": [
+          "g3-o-journal"
+        ],
+        "exerciseIds": [
+          "g3-e-journal-basic",
+          "g3-e-journal-apply",
+          "g3-e-journal-chapter-1"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-3",
+            "section": "q1",
+            "questionId": "g3-m-3-2027-q1-02"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-main-books",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-posting"
+        ],
+        "objectiveIds": [
+          "g3-o-posting"
+        ],
+        "exerciseIds": [
+          "g3-e-posting-basic",
+          "g3-e-posting-apply",
+          "g3-e-posting-chapter-4",
+          "g3-e-posting-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-1",
+            "section": "q2a",
+            "questionId": "g3-m-1-2026-q2a-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-posting"
+        ],
+        "objectiveIds": [
+          "g3-o-posting"
+        ],
+        "exerciseIds": [
+          "g3-e-posting-basic",
+          "g3-e-posting-apply",
+          "g3-e-posting-chapter-4",
+          "g3-e-posting-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-1",
+            "section": "q2a",
+            "questionId": "g3-m-1-2027-q2a-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-sub-books",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-books",
+          "g3-l-trade-book",
+          "g3-l-sales-book",
+          "g3-l-cash-book",
+          "g3-l-petty-book",
+          "g3-l-asset-book"
+        ],
+        "objectiveIds": [
+          "g3-o-books",
+          "g3-o-trade-book",
+          "g3-o-sales-book",
+          "g3-o-cash-book",
+          "g3-o-petty-book",
+          "g3-o-asset-book"
+        ],
+        "exerciseIds": [
+          "g3-e-books-basic",
+          "g3-e-books-apply",
+          "g3-e-cash-book-basic",
+          "g3-e-cash-book-apply",
+          "g3-e-petty-book-basic",
+          "g3-e-petty-book-apply",
+          "g3-e-trade-book-basic",
+          "g3-e-trade-book-apply",
+          "g3-e-sales-book-basic",
+          "g3-e-sales-book-apply",
+          "g3-e-asset-book-basic",
+          "g3-e-asset-book-apply",
+          "g3-e-books-chapter-1",
+          "g3-e-cash-book-chapter-2",
+          "g3-e-petty-book-chapter-3",
+          "g3-e-books-chapter-4",
+          "g3-e-cash-book-chapter-5",
+          "g3-e-trade-book-chapter-1",
+          "g3-e-sales-book-chapter-2",
+          "g3-e-asset-book-chapter-3",
+          "g3-e-trade-book-chapter-4",
+          "g3-e-sales-book-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-2",
+            "section": "q2a",
+            "questionId": "g3-m-2-2026-q2a-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-books",
+          "g3-l-trade-book",
+          "g3-l-sales-book",
+          "g3-l-cash-book",
+          "g3-l-petty-book",
+          "g3-l-asset-book"
+        ],
+        "objectiveIds": [
+          "g3-o-books",
+          "g3-o-trade-book",
+          "g3-o-sales-book",
+          "g3-o-cash-book",
+          "g3-o-petty-book",
+          "g3-o-asset-book"
+        ],
+        "exerciseIds": [
+          "g3-e-books-basic",
+          "g3-e-books-apply",
+          "g3-e-cash-book-basic",
+          "g3-e-cash-book-apply",
+          "g3-e-petty-book-basic",
+          "g3-e-petty-book-apply",
+          "g3-e-trade-book-basic",
+          "g3-e-trade-book-apply",
+          "g3-e-sales-book-basic",
+          "g3-e-sales-book-apply",
+          "g3-e-asset-book-basic",
+          "g3-e-asset-book-apply",
+          "g3-e-books-chapter-1",
+          "g3-e-cash-book-chapter-2",
+          "g3-e-petty-book-chapter-3",
+          "g3-e-books-chapter-4",
+          "g3-e-cash-book-chapter-5",
+          "g3-e-trade-book-chapter-1",
+          "g3-e-sales-book-chapter-2",
+          "g3-e-asset-book-chapter-3",
+          "g3-e-trade-book-chapter-4",
+          "g3-e-sales-book-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-2",
+            "section": "q2a",
+            "questionId": "g3-m-2-2027-q2a-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-evidence",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-evidence"
+        ],
+        "objectiveIds": [
+          "g3-o-evidence"
+        ],
+        "exerciseIds": [
+          "g3-e-evidence-basic",
+          "g3-e-evidence-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-3",
+            "section": "q2a",
+            "questionId": "g3-m-3-2026-q2a-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-evidence"
+        ],
+        "objectiveIds": [
+          "g3-o-evidence"
+        ],
+        "exerciseIds": [
+          "g3-e-evidence-basic",
+          "g3-e-evidence-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-3",
+            "section": "q2a",
+            "questionId": "g3-m-3-2027-q2a-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-slips",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-slips"
+        ],
+        "objectiveIds": [
+          "g3-o-slips"
+        ],
+        "exerciseIds": [
+          "g3-e-slips-basic",
+          "g3-e-slips-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-4",
+            "section": "q2a",
+            "questionId": "g3-m-4-2026-q2a-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-slips"
+        ],
+        "objectiveIds": [
+          "g3-o-slips"
+        ],
+        "exerciseIds": [
+          "g3-e-slips-basic",
+          "g3-e-slips-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-4",
+            "section": "q2a",
+            "questionId": "g3-m-4-2027-q2a-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-slip-total",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-slip-total"
+        ],
+        "objectiveIds": [
+          "g3-o-slip-total"
+        ],
+        "exerciseIds": [
+          "g3-e-slip-total-basic",
+          "g3-e-slip-total-apply",
+          "g3-e-slip-total-chapter-1",
+          "g3-e-slip-total-chapter-2",
+          "g3-e-slip-total-chapter-3",
+          "g3-e-slip-total-chapter-4",
+          "g3-e-slip-total-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-5",
+            "section": "q2a",
+            "questionId": "g3-m-5-2026-q2a-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-slip-total"
+        ],
+        "objectiveIds": [
+          "g3-o-slip-total"
+        ],
+        "exerciseIds": [
+          "g3-e-slip-total-basic",
+          "g3-e-slip-total-apply",
+          "g3-e-slip-total-chapter-1",
+          "g3-e-slip-total-chapter-2",
+          "g3-e-slip-total-chapter-3",
+          "g3-e-slip-total-chapter-4",
+          "g3-e-slip-total-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-5",
+            "section": "q2a",
+            "questionId": "g3-m-5-2027-q2a-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-cash",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-cash"
+        ],
+        "objectiveIds": [
+          "g3-o-cash"
+        ],
+        "exerciseIds": [
+          "g3-e-cash-basic",
+          "g3-e-cash-apply",
+          "g3-e-cash-chapter-1"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-4",
+            "section": "q1",
+            "questionId": "g3-m-4-2026-q1-02"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-cash"
+        ],
+        "objectiveIds": [
+          "g3-o-cash"
+        ],
+        "exerciseIds": [
+          "g3-e-cash-basic",
+          "g3-e-cash-apply",
+          "g3-e-cash-chapter-1"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-4",
+            "section": "q1",
+            "questionId": "g3-m-4-2027-q1-02"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-cash-book",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-cash-book"
+        ],
+        "objectiveIds": [
+          "g3-o-cash-book"
+        ],
+        "exerciseIds": [
+          "g3-e-cash-book-basic",
+          "g3-e-cash-book-apply",
+          "g3-e-cash-book-chapter-2",
+          "g3-e-cash-book-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-6",
+            "section": "q2a",
+            "questionId": "g3-m-6-2026-q2a-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-cash-book"
+        ],
+        "objectiveIds": [
+          "g3-o-cash-book"
+        ],
+        "exerciseIds": [
+          "g3-e-cash-book-basic",
+          "g3-e-cash-book-apply",
+          "g3-e-cash-book-chapter-2",
+          "g3-e-cash-book-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-6",
+            "section": "q2a",
+            "questionId": "g3-m-6-2027-q2a-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-cash-difference",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-shortage"
+        ],
+        "objectiveIds": [
+          "g3-o-shortage"
+        ],
+        "exerciseIds": [
+          "g3-e-shortage-basic",
+          "g3-e-shortage-apply",
+          "g3-e-shortage-chapter-2",
+          "g3-e-shortage-chapter-3"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-5",
+            "section": "q1",
+            "questionId": "g3-m-5-2026-q1-02"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-shortage"
+        ],
+        "objectiveIds": [
+          "g3-o-shortage"
+        ],
+        "exerciseIds": [
+          "g3-e-shortage-basic",
+          "g3-e-shortage-apply",
+          "g3-e-shortage-chapter-2",
+          "g3-e-shortage-chapter-3"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-5",
+            "section": "q1",
+            "questionId": "g3-m-5-2027-q1-02"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-deposits",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-deposits"
+        ],
+        "objectiveIds": [
+          "g3-o-deposits"
+        ],
+        "exerciseIds": [
+          "g3-e-deposits-basic",
+          "g3-e-deposits-apply",
+          "g3-e-deposits-chapter-1"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-6",
+            "section": "q1",
+            "questionId": "g3-m-6-2026-q1-02"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-deposits"
+        ],
+        "objectiveIds": [
+          "g3-o-deposits"
+        ],
+        "exerciseIds": [
+          "g3-e-deposits-basic",
+          "g3-e-deposits-apply",
+          "g3-e-deposits-chapter-1"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-6",
+            "section": "q1",
+            "questionId": "g3-m-6-2027-q1-02"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-paper-check",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-checks"
+        ],
+        "objectiveIds": [
+          "g3-o-checks"
+        ],
+        "exerciseIds": [
+          "g3-e-checks-basic",
+          "g3-e-checks-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-1",
+            "section": "q1",
+            "questionId": "g3-m-1-2026-q1-03"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-bank-book",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-cash-book"
+        ],
+        "objectiveIds": [
+          "g3-o-cash-book"
+        ],
+        "exerciseIds": [
+          "g3-e-cash-book-basic",
+          "g3-e-cash-book-apply",
+          "g3-e-cash-book-chapter-2",
+          "g3-e-cash-book-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-1",
+            "section": "q2b",
+            "questionId": "g3-m-1-2026-q2b-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-cash-book"
+        ],
+        "objectiveIds": [
+          "g3-o-cash-book"
+        ],
+        "exerciseIds": [
+          "g3-e-cash-book-basic",
+          "g3-e-cash-book-apply",
+          "g3-e-cash-book-chapter-2",
+          "g3-e-cash-book-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-1",
+            "section": "q2b",
+            "questionId": "g3-m-1-2027-q2b-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-petty",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-petty"
+        ],
+        "objectiveIds": [
+          "g3-o-petty"
+        ],
+        "exerciseIds": [
+          "g3-e-petty-basic",
+          "g3-e-petty-apply",
+          "g3-e-petty-chapter-4",
+          "g3-e-petty-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-2",
+            "section": "q1",
+            "questionId": "g3-m-2-2026-q1-03"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-petty"
+        ],
+        "objectiveIds": [
+          "g3-o-petty"
+        ],
+        "exerciseIds": [
+          "g3-e-petty-basic",
+          "g3-e-petty-apply",
+          "g3-e-petty-chapter-4",
+          "g3-e-petty-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-1",
+            "section": "q1",
+            "questionId": "g3-m-1-2027-q1-03"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-petty-book",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-petty-book"
+        ],
+        "objectiveIds": [
+          "g3-o-petty-book"
+        ],
+        "exerciseIds": [
+          "g3-e-petty-book-basic",
+          "g3-e-petty-book-apply",
+          "g3-e-petty-book-chapter-3"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-2",
+            "section": "q2b",
+            "questionId": "g3-m-2-2026-q2b-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-petty-book"
+        ],
+        "objectiveIds": [
+          "g3-o-petty-book"
+        ],
+        "exerciseIds": [
+          "g3-e-petty-book-basic",
+          "g3-e-petty-book-apply",
+          "g3-e-petty-book-chapter-3"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-2",
+            "section": "q2b",
+            "questionId": "g3-m-2-2027-q2b-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-trade",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-trade"
+        ],
+        "objectiveIds": [
+          "g3-o-trade"
+        ],
+        "exerciseIds": [
+          "g3-e-trade-basic",
+          "g3-e-trade-apply",
+          "g3-e-trade-chapter-1",
+          "g3-e-trade-chapter-2"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-3",
+            "section": "q1",
+            "questionId": "g3-m-3-2026-q1-03"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-trade"
+        ],
+        "objectiveIds": [
+          "g3-o-trade"
+        ],
+        "exerciseIds": [
+          "g3-e-trade-basic",
+          "g3-e-trade-apply",
+          "g3-e-trade-chapter-1",
+          "g3-e-trade-chapter-2"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-2",
+            "section": "q1",
+            "questionId": "g3-m-2-2027-q1-03"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-trade-book",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-trade-book"
+        ],
+        "objectiveIds": [
+          "g3-o-trade-book"
+        ],
+        "exerciseIds": [
+          "g3-e-trade-book-basic",
+          "g3-e-trade-book-apply",
+          "g3-e-trade-book-chapter-1",
+          "g3-e-trade-book-chapter-4"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-3",
+            "section": "q2b",
+            "questionId": "g3-m-3-2026-q2b-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-trade-book"
+        ],
+        "objectiveIds": [
+          "g3-o-trade-book"
+        ],
+        "exerciseIds": [
+          "g3-e-trade-book-basic",
+          "g3-e-trade-book-apply",
+          "g3-e-trade-book-chapter-1",
+          "g3-e-trade-book-chapter-4"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-3",
+            "section": "q2b",
+            "questionId": "g3-m-3-2027-q2b-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-loan",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-borrow",
+          "g3-l-overdraft"
+        ],
+        "objectiveIds": [
+          "g3-o-borrow",
+          "g3-o-overdraft"
+        ],
+        "exerciseIds": [
+          "g3-e-borrow-basic",
+          "g3-e-borrow-apply",
+          "g3-e-overdraft-basic",
+          "g3-e-overdraft-apply",
+          "g3-e-borrow-chapter-2",
+          "g3-e-borrow-chapter-3",
+          "g3-e-overdraft-chapter-4",
+          "g3-e-overdraft-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-4",
+            "section": "q1",
+            "questionId": "g3-m-4-2026-q1-03"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-borrow",
+          "g3-l-overdraft"
+        ],
+        "objectiveIds": [
+          "g3-o-borrow",
+          "g3-o-overdraft"
+        ],
+        "exerciseIds": [
+          "g3-e-borrow-basic",
+          "g3-e-borrow-apply",
+          "g3-e-overdraft-basic",
+          "g3-e-overdraft-apply",
+          "g3-e-borrow-chapter-2",
+          "g3-e-borrow-chapter-3",
+          "g3-e-overdraft-chapter-4",
+          "g3-e-overdraft-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-3",
+            "section": "q1",
+            "questionId": "g3-m-3-2027-q1-03"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-other",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-other"
+        ],
+        "objectiveIds": [
+          "g3-o-other"
+        ],
+        "exerciseIds": [
+          "g3-e-other-basic",
+          "g3-e-other-apply",
+          "g3-e-other-chapter-1"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-5",
+            "section": "q1",
+            "questionId": "g3-m-5-2026-q1-03"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-other"
+        ],
+        "objectiveIds": [
+          "g3-o-other"
+        ],
+        "exerciseIds": [
+          "g3-e-other-basic",
+          "g3-e-other-apply",
+          "g3-e-other-chapter-1"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-4",
+            "section": "q1",
+            "questionId": "g3-m-4-2027-q1-03"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-advances",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-advances"
+        ],
+        "objectiveIds": [
+          "g3-o-advances"
+        ],
+        "exerciseIds": [
+          "g3-e-advances-basic",
+          "g3-e-advances-apply",
+          "g3-e-advances-chapter-2"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-6",
+            "section": "q1",
+            "questionId": "g3-m-6-2026-q1-03"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-advances"
+        ],
+        "objectiveIds": [
+          "g3-o-advances"
+        ],
+        "exerciseIds": [
+          "g3-e-advances-basic",
+          "g3-e-advances-apply",
+          "g3-e-advances-chapter-2"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-5",
+            "section": "q1",
+            "questionId": "g3-m-5-2027-q1-03"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-agency",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-agency",
+          "g3-l-payroll"
+        ],
+        "objectiveIds": [
+          "g3-o-agency",
+          "g3-o-payroll"
+        ],
+        "exerciseIds": [
+          "g3-e-agency-basic",
+          "g3-e-agency-apply",
+          "g3-e-payroll-basic",
+          "g3-e-payroll-apply",
+          "g3-e-agency-chapter-3",
+          "g3-e-payroll-chapter-2"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-1",
+            "section": "q1",
+            "questionId": "g3-m-1-2026-q1-04"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-agency",
+          "g3-l-payroll"
+        ],
+        "objectiveIds": [
+          "g3-o-agency",
+          "g3-o-payroll"
+        ],
+        "exerciseIds": [
+          "g3-e-agency-basic",
+          "g3-e-agency-apply",
+          "g3-e-payroll-basic",
+          "g3-e-payroll-apply",
+          "g3-e-agency-chapter-3",
+          "g3-e-payroll-chapter-2"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-6",
+            "section": "q1",
+            "questionId": "g3-m-6-2027-q1-03"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-suspense",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-unknown"
+        ],
+        "objectiveIds": [
+          "g3-o-unknown"
+        ],
+        "exerciseIds": [
+          "g3-e-unknown-basic",
+          "g3-e-unknown-apply",
+          "g3-e-unknown-chapter-4"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-2",
+            "section": "q1",
+            "questionId": "g3-m-2-2026-q1-04"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-unknown"
+        ],
+        "objectiveIds": [
+          "g3-o-unknown"
+        ],
+        "exerciseIds": [
+          "g3-e-unknown-basic",
+          "g3-e-unknown-apply",
+          "g3-e-unknown-chapter-4"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-1",
+            "section": "q1",
+            "questionId": "g3-m-1-2027-q1-04"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-voucher",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-voucher"
+        ],
+        "objectiveIds": [
+          "g3-o-voucher"
+        ],
+        "exerciseIds": [
+          "g3-e-voucher-basic",
+          "g3-e-voucher-apply",
+          "g3-e-voucher-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-3",
+            "section": "q1",
+            "questionId": "g3-m-3-2026-q1-04"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-voucher"
+        ],
+        "objectiveIds": [
+          "g3-o-voucher"
+        ],
+        "exerciseIds": [
+          "g3-e-voucher-basic",
+          "g3-e-voucher-apply",
+          "g3-e-voucher-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-2",
+            "section": "q1",
+            "questionId": "g3-m-2-2027-q1-04"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-deposit-bond",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-voucher"
+        ],
+        "objectiveIds": [
+          "g3-o-voucher"
+        ],
+        "exerciseIds": [
+          "g3-e-voucher-basic",
+          "g3-e-voucher-apply",
+          "g3-e-voucher-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-4",
+            "section": "q1",
+            "questionId": "g3-m-4-2026-q1-04"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-voucher"
+        ],
+        "objectiveIds": [
+          "g3-o-voucher"
+        ],
+        "exerciseIds": [
+          "g3-e-voucher-basic",
+          "g3-e-voucher-apply",
+          "g3-e-voucher-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-3",
+            "section": "q1",
+            "questionId": "g3-m-3-2027-q1-04"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-paper-note",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-notes"
+        ],
+        "objectiveIds": [
+          "g3-o-notes"
+        ],
+        "exerciseIds": [
+          "g3-e-notes-basic",
+          "g3-e-notes-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-5",
+            "section": "q1",
+            "questionId": "g3-m-5-2026-q1-04"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-electronic",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-electronic"
+        ],
+        "objectiveIds": [
+          "g3-o-electronic"
+        ],
+        "exerciseIds": [
+          "g3-e-electronic-basic",
+          "g3-e-electronic-apply",
+          "g3-e-electronic-chapter-4",
+          "g3-e-electronic-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-6",
+            "section": "q1",
+            "questionId": "g3-m-6-2026-q1-04"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-electronic"
+        ],
+        "objectiveIds": [
+          "g3-o-electronic"
+        ],
+        "exerciseIds": [
+          "g3-e-electronic-basic",
+          "g3-e-electronic-apply",
+          "g3-e-electronic-chapter-4",
+          "g3-e-electronic-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-4",
+            "section": "q1",
+            "questionId": "g3-m-4-2027-q1-04"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-note-book",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-note-book"
+        ],
+        "objectiveIds": [
+          "g3-o-note-book"
+        ],
+        "exerciseIds": [
+          "g3-e-note-book-basic",
+          "g3-e-note-book-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-4",
+            "section": "q2b",
+            "questionId": "g3-m-4-2026-q2b-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-note-loan",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-note-loan"
+        ],
+        "objectiveIds": [
+          "g3-o-note-loan"
+        ],
+        "exerciseIds": [
+          "g3-e-note-loan-basic",
+          "g3-e-note-loan-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-1",
+            "section": "q1",
+            "questionId": "g3-m-1-2026-q1-05"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-card",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-card"
+        ],
+        "objectiveIds": [
+          "g3-o-card"
+        ],
+        "exerciseIds": [
+          "g3-e-card-basic",
+          "g3-e-card-apply",
+          "g3-e-card-chapter-3"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-2",
+            "section": "q1",
+            "questionId": "g3-m-2-2026-q1-05"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-card"
+        ],
+        "objectiveIds": [
+          "g3-o-card"
+        ],
+        "exerciseIds": [
+          "g3-e-card-basic",
+          "g3-e-card-apply",
+          "g3-e-card-chapter-3"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-5",
+            "section": "q1",
+            "questionId": "g3-m-5-2027-q1-04"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-allowance",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-allowance",
+          "g3-l-allow-use"
+        ],
+        "objectiveIds": [
+          "g3-o-allowance",
+          "g3-o-allow-use"
+        ],
+        "exerciseIds": [
+          "g3-e-allowance-basic",
+          "g3-e-allowance-apply",
+          "g3-e-allow-use-basic",
+          "g3-e-allow-use-apply",
+          "g3-e-allowance-chapter-2",
+          "g3-e-allow-use-chapter-3",
+          "g3-e-allowance-chapter-4"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-3",
+            "section": "q1",
+            "questionId": "g3-m-3-2026-q1-05"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-allowance",
+          "g3-l-allow-use"
+        ],
+        "objectiveIds": [
+          "g3-o-allowance",
+          "g3-o-allow-use"
+        ],
+        "exerciseIds": [
+          "g3-e-allowance-basic",
+          "g3-e-allowance-apply",
+          "g3-e-allow-use-basic",
+          "g3-e-allow-use-apply",
+          "g3-e-allowance-chapter-2",
+          "g3-e-allow-use-chapter-3",
+          "g3-e-allowance-chapter-4"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-6",
+            "section": "q1",
+            "questionId": "g3-m-6-2027-q1-04"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-three",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-three",
+          "g3-l-freight"
+        ],
+        "objectiveIds": [
+          "g3-o-three",
+          "g3-o-freight"
+        ],
+        "exerciseIds": [
+          "g3-e-three-basic",
+          "g3-e-three-apply",
+          "g3-e-freight-basic",
+          "g3-e-freight-apply",
+          "g3-e-three-chapter-1",
+          "g3-e-three-chapter-2",
+          "g3-e-freight-chapter-3",
+          "g3-e-freight-chapter-4"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-4",
+            "section": "q1",
+            "questionId": "g3-m-4-2026-q1-05"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-three",
+          "g3-l-freight"
+        ],
+        "objectiveIds": [
+          "g3-o-three",
+          "g3-o-freight"
+        ],
+        "exerciseIds": [
+          "g3-e-three-basic",
+          "g3-e-three-apply",
+          "g3-e-freight-basic",
+          "g3-e-freight-apply",
+          "g3-e-three-chapter-1",
+          "g3-e-three-chapter-2",
+          "g3-e-freight-chapter-3",
+          "g3-e-freight-chapter-4"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-1",
+            "section": "q1",
+            "questionId": "g3-m-1-2027-q1-05"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-perpetual",
+    "years": {
+      "2027": {
+        "lessonIds": [
+          "g3-l-perpetual"
+        ],
+        "objectiveIds": [
+          "g3-o-perpetual"
+        ],
+        "exerciseIds": [
+          "g3-e-perpetual-basic",
+          "g3-e-perpetual-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-2",
+            "section": "q1",
+            "questionId": "g3-m-2-2027-q1-05"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-returns",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-returns",
+          "g3-l-trade"
+        ],
+        "objectiveIds": [
+          "g3-o-returns",
+          "g3-o-trade"
+        ],
+        "exerciseIds": [
+          "g3-e-returns-basic",
+          "g3-e-returns-apply",
+          "g3-e-trade-basic",
+          "g3-e-trade-apply",
+          "g3-e-returns-chapter-5",
+          "g3-e-trade-chapter-1",
+          "g3-e-trade-chapter-2"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-5",
+            "section": "q1",
+            "questionId": "g3-m-5-2026-q1-05"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-returns",
+          "g3-l-trade"
+        ],
+        "objectiveIds": [
+          "g3-o-returns",
+          "g3-o-trade"
+        ],
+        "exerciseIds": [
+          "g3-e-returns-basic",
+          "g3-e-returns-apply",
+          "g3-e-trade-basic",
+          "g3-e-trade-apply",
+          "g3-e-returns-chapter-5",
+          "g3-e-trade-chapter-1",
+          "g3-e-trade-chapter-2"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-3",
+            "section": "q1",
+            "questionId": "g3-m-3-2027-q1-05"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-sales-book",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-sales-book"
+        ],
+        "objectiveIds": [
+          "g3-o-sales-book"
+        ],
+        "exerciseIds": [
+          "g3-e-sales-book-basic",
+          "g3-e-sales-book-apply",
+          "g3-e-sales-book-chapter-2",
+          "g3-e-sales-book-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-5",
+            "section": "q2b",
+            "questionId": "g3-m-5-2026-q2b-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-sales-book"
+        ],
+        "objectiveIds": [
+          "g3-o-sales-book"
+        ],
+        "exerciseIds": [
+          "g3-e-sales-book-basic",
+          "g3-e-sales-book-apply",
+          "g3-e-sales-book-chapter-2",
+          "g3-e-sales-book-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-4",
+            "section": "q2b",
+            "questionId": "g3-m-4-2027-q2b-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-fifo",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-inventory",
+          "g3-l-fifo"
+        ],
+        "objectiveIds": [
+          "g3-o-inventory",
+          "g3-o-fifo"
+        ],
+        "exerciseIds": [
+          "g3-e-inventory-basic",
+          "g3-e-inventory-apply",
+          "g3-e-fifo-basic",
+          "g3-e-fifo-apply",
+          "g3-e-inventory-chapter-1",
+          "g3-e-fifo-chapter-2",
+          "g3-e-inventory-chapter-4",
+          "g3-e-fifo-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-6",
+            "section": "q2b",
+            "questionId": "g3-m-6-2026-q2b-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-inventory",
+          "g3-l-fifo"
+        ],
+        "objectiveIds": [
+          "g3-o-inventory",
+          "g3-o-fifo"
+        ],
+        "exerciseIds": [
+          "g3-e-inventory-basic",
+          "g3-e-inventory-apply",
+          "g3-e-fifo-basic",
+          "g3-e-fifo-apply",
+          "g3-e-inventory-chapter-1",
+          "g3-e-fifo-chapter-2",
+          "g3-e-inventory-chapter-4",
+          "g3-e-fifo-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-5",
+            "section": "q2b",
+            "questionId": "g3-m-5-2027-q2b-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-moving",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-inventory",
+          "g3-l-moving"
+        ],
+        "objectiveIds": [
+          "g3-o-inventory",
+          "g3-o-moving"
+        ],
+        "exerciseIds": [
+          "g3-e-inventory-basic",
+          "g3-e-inventory-apply",
+          "g3-e-moving-basic",
+          "g3-e-moving-apply",
+          "g3-e-inventory-chapter-1",
+          "g3-e-moving-chapter-3",
+          "g3-e-inventory-chapter-4"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-1",
+            "section": "q2a",
+            "questionId": "g3-m-1-2026-q2a-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-inventory",
+          "g3-l-moving"
+        ],
+        "objectiveIds": [
+          "g3-o-inventory",
+          "g3-o-moving"
+        ],
+        "exerciseIds": [
+          "g3-e-inventory-basic",
+          "g3-e-inventory-apply",
+          "g3-e-moving-basic",
+          "g3-e-moving-apply",
+          "g3-e-inventory-chapter-1",
+          "g3-e-moving-chapter-3",
+          "g3-e-inventory-chapter-4"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-6",
+            "section": "q2b",
+            "questionId": "g3-m-6-2027-q2b-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-fixed",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-fixed"
+        ],
+        "objectiveIds": [
+          "g3-o-fixed"
+        ],
+        "exerciseIds": [
+          "g3-e-fixed-basic",
+          "g3-e-fixed-apply",
+          "g3-e-fixed-chapter-1",
+          "g3-e-fixed-chapter-2",
+          "g3-e-fixed-chapter-3",
+          "g3-e-fixed-chapter-4",
+          "g3-e-fixed-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-6",
+            "section": "q1",
+            "questionId": "g3-m-6-2026-q1-05"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-fixed"
+        ],
+        "objectiveIds": [
+          "g3-o-fixed"
+        ],
+        "exerciseIds": [
+          "g3-e-fixed-basic",
+          "g3-e-fixed-apply",
+          "g3-e-fixed-chapter-1",
+          "g3-e-fixed-chapter-2",
+          "g3-e-fixed-chapter-3",
+          "g3-e-fixed-chapter-4",
+          "g3-e-fixed-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-4",
+            "section": "q1",
+            "questionId": "g3-m-4-2027-q1-05"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-sale-fixed",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-sale-fixed"
+        ],
+        "objectiveIds": [
+          "g3-o-sale-fixed"
+        ],
+        "exerciseIds": [
+          "g3-e-sale-fixed-basic",
+          "g3-e-sale-fixed-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-1",
+            "section": "q1",
+            "questionId": "g3-m-1-2026-q1-06"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-sale-fixed"
+        ],
+        "objectiveIds": [
+          "g3-o-sale-fixed"
+        ],
+        "exerciseIds": [
+          "g3-e-sale-fixed-basic",
+          "g3-e-sale-fixed-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-5",
+            "section": "q1",
+            "questionId": "g3-m-5-2027-q1-05"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-discard",
+    "years": {
+      "2027": {
+        "lessonIds": [
+          "g3-l-discard"
+        ],
+        "objectiveIds": [
+          "g3-o-discard"
+        ],
+        "exerciseIds": [
+          "g3-e-discard-basic",
+          "g3-e-discard-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-6",
+            "section": "q1",
+            "questionId": "g3-m-6-2027-q1-05"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-straight",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-depreciation",
+          "g3-l-depr-close"
+        ],
+        "objectiveIds": [
+          "g3-o-depreciation",
+          "g3-o-depr-close"
+        ],
+        "exerciseIds": [
+          "g3-e-depreciation-basic",
+          "g3-e-depreciation-apply",
+          "g3-e-depr-close-basic",
+          "g3-e-depr-close-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-2",
+            "section": "q1",
+            "questionId": "g3-m-2-2026-q1-06"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-depreciation",
+          "g3-l-depr-close"
+        ],
+        "objectiveIds": [
+          "g3-o-depreciation",
+          "g3-o-depr-close"
+        ],
+        "exerciseIds": [
+          "g3-e-depreciation-basic",
+          "g3-e-depreciation-apply",
+          "g3-e-depr-close-basic",
+          "g3-e-depr-close-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-1",
+            "section": "q1",
+            "questionId": "g3-m-1-2027-q1-06"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-declining",
+    "years": {
+      "2027": {
+        "lessonIds": [
+          "g3-l-declining"
+        ],
+        "objectiveIds": [
+          "g3-o-declining"
+        ],
+        "exerciseIds": [
+          "g3-e-declining-basic",
+          "g3-e-declining-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-2",
+            "section": "q1",
+            "questionId": "g3-m-2-2027-q1-06"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-asset-book",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-asset-book"
+        ],
+        "objectiveIds": [
+          "g3-o-asset-book"
+        ],
+        "exerciseIds": [
+          "g3-e-asset-book-basic",
+          "g3-e-asset-book-apply",
+          "g3-e-asset-book-chapter-3"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-2",
+            "section": "q2a",
+            "questionId": "g3-m-2-2026-q2a-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-asset-book"
+        ],
+        "objectiveIds": [
+          "g3-o-asset-book"
+        ],
+        "exerciseIds": [
+          "g3-e-asset-book-basic",
+          "g3-e-asset-book-apply",
+          "g3-e-asset-book-chapter-3"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-1",
+            "section": "q2a",
+            "questionId": "g3-m-1-2027-q2a-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-service-income",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-service"
+        ],
+        "objectiveIds": [
+          "g3-o-service"
+        ],
+        "exerciseIds": [
+          "g3-e-service-basic",
+          "g3-e-service-apply",
+          "g3-e-service-chapter-1",
+          "g3-e-service-chapter-4"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-3",
+            "section": "q1",
+            "questionId": "g3-m-3-2026-q1-06"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-service"
+        ],
+        "objectiveIds": [
+          "g3-o-service"
+        ],
+        "exerciseIds": [
+          "g3-e-service-basic",
+          "g3-e-service-apply",
+          "g3-e-service-chapter-1",
+          "g3-e-service-chapter-4"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-3",
+            "section": "q1",
+            "questionId": "g3-m-3-2027-q1-06"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-rent-expense",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-service"
+        ],
+        "objectiveIds": [
+          "g3-o-service"
+        ],
+        "exerciseIds": [
+          "g3-e-service-basic",
+          "g3-e-service-apply",
+          "g3-e-service-chapter-1",
+          "g3-e-service-chapter-4"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-4",
+            "section": "q1",
+            "questionId": "g3-m-4-2026-q1-06"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-service"
+        ],
+        "objectiveIds": [
+          "g3-o-service"
+        ],
+        "exerciseIds": [
+          "g3-e-service-basic",
+          "g3-e-service-apply",
+          "g3-e-service-chapter-1",
+          "g3-e-service-chapter-4"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-4",
+            "section": "q1",
+            "questionId": "g3-m-4-2027-q1-06"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-payroll",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-payroll"
+        ],
+        "objectiveIds": [
+          "g3-o-payroll"
+        ],
+        "exerciseIds": [
+          "g3-e-payroll-basic",
+          "g3-e-payroll-apply",
+          "g3-e-payroll-chapter-2"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-5",
+            "section": "q1",
+            "questionId": "g3-m-5-2026-q1-06"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-payroll"
+        ],
+        "objectiveIds": [
+          "g3-o-payroll"
+        ],
+        "exerciseIds": [
+          "g3-e-payroll-basic",
+          "g3-e-payroll-apply",
+          "g3-e-payroll-chapter-2"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-5",
+            "section": "q1",
+            "questionId": "g3-m-5-2027-q1-06"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-ordinary-expense",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-operating"
+        ],
+        "objectiveIds": [
+          "g3-o-operating"
+        ],
+        "exerciseIds": [
+          "g3-e-operating-basic",
+          "g3-e-operating-apply",
+          "g3-e-operating-chapter-3",
+          "g3-e-operating-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-6",
+            "section": "q1",
+            "questionId": "g3-m-6-2026-q1-06"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-operating"
+        ],
+        "objectiveIds": [
+          "g3-o-operating"
+        ],
+        "exerciseIds": [
+          "g3-e-operating-basic",
+          "g3-e-operating-apply",
+          "g3-e-operating-chapter-3",
+          "g3-e-operating-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-6",
+            "section": "q1",
+            "questionId": "g3-m-6-2027-q1-06"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-interest",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-borrow"
+        ],
+        "objectiveIds": [
+          "g3-o-borrow"
+        ],
+        "exerciseIds": [
+          "g3-e-borrow-basic",
+          "g3-e-borrow-apply",
+          "g3-e-borrow-chapter-2",
+          "g3-e-borrow-chapter-3"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-1",
+            "section": "q1",
+            "questionId": "g3-m-1-2026-q1-07"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-borrow"
+        ],
+        "objectiveIds": [
+          "g3-o-borrow"
+        ],
+        "exerciseIds": [
+          "g3-e-borrow-basic",
+          "g3-e-borrow-apply",
+          "g3-e-borrow-chapter-2",
+          "g3-e-borrow-chapter-3"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-1",
+            "section": "q1",
+            "questionId": "g3-m-1-2027-q1-07"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-writeoff",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-bad-debt",
+          "g3-l-allow-use"
+        ],
+        "objectiveIds": [
+          "g3-o-bad-debt",
+          "g3-o-allow-use"
+        ],
+        "exerciseIds": [
+          "g3-e-bad-debt-basic",
+          "g3-e-bad-debt-apply",
+          "g3-e-allow-use-basic",
+          "g3-e-allow-use-apply",
+          "g3-e-bad-debt-chapter-1",
+          "g3-e-allow-use-chapter-3",
+          "g3-e-bad-debt-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-2",
+            "section": "q1",
+            "questionId": "g3-m-2-2026-q1-07"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-bad-debt",
+          "g3-l-allow-use"
+        ],
+        "objectiveIds": [
+          "g3-o-bad-debt",
+          "g3-o-allow-use"
+        ],
+        "exerciseIds": [
+          "g3-e-bad-debt-basic",
+          "g3-e-bad-debt-apply",
+          "g3-e-allow-use-basic",
+          "g3-e-allow-use-apply",
+          "g3-e-bad-debt-chapter-1",
+          "g3-e-allow-use-chapter-3",
+          "g3-e-bad-debt-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-2",
+            "section": "q1",
+            "questionId": "g3-m-2-2027-q1-07"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-property-tax",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-tax-property"
+        ],
+        "objectiveIds": [
+          "g3-o-tax-property"
+        ],
+        "exerciseIds": [
+          "g3-e-tax-property-basic",
+          "g3-e-tax-property-apply",
+          "g3-e-tax-property-chapter-3"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-3",
+            "section": "q1",
+            "questionId": "g3-m-3-2026-q1-07"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-tax-property"
+        ],
+        "objectiveIds": [
+          "g3-o-tax-property"
+        ],
+        "exerciseIds": [
+          "g3-e-tax-property-basic",
+          "g3-e-tax-property-apply",
+          "g3-e-tax-property-chapter-3"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-3",
+            "section": "q1",
+            "questionId": "g3-m-3-2027-q1-07"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-income-tax",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-tax-profit"
+        ],
+        "objectiveIds": [
+          "g3-o-tax-profit"
+        ],
+        "exerciseIds": [
+          "g3-e-tax-profit-basic",
+          "g3-e-tax-profit-apply",
+          "g3-e-tax-profit-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-4",
+            "section": "q1",
+            "questionId": "g3-m-4-2026-q1-07"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-tax-profit"
+        ],
+        "objectiveIds": [
+          "g3-o-tax-profit"
+        ],
+        "exerciseIds": [
+          "g3-e-tax-profit-basic",
+          "g3-e-tax-profit-apply",
+          "g3-e-tax-profit-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-4",
+            "section": "q1",
+            "questionId": "g3-m-4-2027-q1-07"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-consumption-tax",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-tax-sales"
+        ],
+        "objectiveIds": [
+          "g3-o-tax-sales"
+        ],
+        "exerciseIds": [
+          "g3-e-tax-sales-basic",
+          "g3-e-tax-sales-apply",
+          "g3-e-tax-sales-chapter-4"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-5",
+            "section": "q1",
+            "questionId": "g3-m-5-2026-q1-07"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-tax-sales"
+        ],
+        "objectiveIds": [
+          "g3-o-tax-sales"
+        ],
+        "exerciseIds": [
+          "g3-e-tax-sales-basic",
+          "g3-e-tax-sales-apply",
+          "g3-e-tax-sales-chapter-4"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-5",
+            "section": "q1",
+            "questionId": "g3-m-5-2027-q1-07"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-trial",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-trial-total",
+          "g3-l-trial-balance",
+          "g3-l-trial-change",
+          "g3-l-trial-audit"
+        ],
+        "objectiveIds": [
+          "g3-o-trial-total",
+          "g3-o-trial-balance",
+          "g3-o-trial-change",
+          "g3-o-trial-audit"
+        ],
+        "exerciseIds": [
+          "g3-e-trial-total-basic",
+          "g3-e-trial-total-apply",
+          "g3-e-trial-balance-basic",
+          "g3-e-trial-balance-apply",
+          "g3-e-trial-change-basic",
+          "g3-e-trial-change-apply",
+          "g3-e-trial-audit-basic",
+          "g3-e-trial-audit-apply",
+          "g3-e-trial-audit-chapter-1",
+          "g3-e-trial-audit-chapter-2",
+          "g3-e-trial-audit-chapter-3",
+          "g3-e-trial-audit-chapter-4",
+          "g3-e-trial-audit-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-3",
+            "section": "q2a",
+            "questionId": "g3-m-3-2026-q2a-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-trial-total",
+          "g3-l-trial-balance",
+          "g3-l-trial-change",
+          "g3-l-trial-audit"
+        ],
+        "objectiveIds": [
+          "g3-o-trial-total",
+          "g3-o-trial-balance",
+          "g3-o-trial-change",
+          "g3-o-trial-audit"
+        ],
+        "exerciseIds": [
+          "g3-e-trial-total-basic",
+          "g3-e-trial-total-apply",
+          "g3-e-trial-balance-basic",
+          "g3-e-trial-balance-apply",
+          "g3-e-trial-change-basic",
+          "g3-e-trial-change-apply",
+          "g3-e-trial-audit-basic",
+          "g3-e-trial-audit-apply",
+          "g3-e-trial-audit-chapter-1",
+          "g3-e-trial-audit-chapter-2",
+          "g3-e-trial-audit-chapter-3",
+          "g3-e-trial-audit-chapter-4",
+          "g3-e-trial-audit-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-2",
+            "section": "q2a",
+            "questionId": "g3-m-2-2027-q2a-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-worksheet",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-worksheet"
+        ],
+        "objectiveIds": [
+          "g3-o-worksheet"
+        ],
+        "exerciseIds": [
+          "g3-e-worksheet-basic",
+          "g3-e-worksheet-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-1",
+            "section": "q3",
+            "questionId": "g3-m-1-2026-q3-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-worksheet"
+        ],
+        "objectiveIds": [
+          "g3-o-worksheet"
+        ],
+        "exerciseIds": [
+          "g3-e-worksheet-basic",
+          "g3-e-worksheet-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-1",
+            "section": "q3",
+            "questionId": "g3-m-1-2027-q3-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-close-overdraft",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-overdraft-close"
+        ],
+        "objectiveIds": [
+          "g3-o-overdraft-close"
+        ],
+        "exerciseIds": [
+          "g3-e-overdraft-close-basic",
+          "g3-e-overdraft-close-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-2",
+            "section": "q3",
+            "questionId": "g3-m-2-2026-q3-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-overdraft-close"
+        ],
+        "objectiveIds": [
+          "g3-o-overdraft-close"
+        ],
+        "exerciseIds": [
+          "g3-e-overdraft-close-basic",
+          "g3-e-overdraft-close-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-2",
+            "section": "q3",
+            "questionId": "g3-m-2-2027-q3-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-close-stock",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-stocktake",
+          "g3-l-cost"
+        ],
+        "objectiveIds": [
+          "g3-o-stocktake",
+          "g3-o-cost"
+        ],
+        "exerciseIds": [
+          "g3-e-stocktake-basic",
+          "g3-e-stocktake-apply",
+          "g3-e-cost-basic",
+          "g3-e-cost-apply",
+          "g3-e-stocktake-chapter-1",
+          "g3-e-cost-chapter-2",
+          "g3-e-cost-chapter-4"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-3",
+            "section": "q3",
+            "questionId": "g3-m-3-2026-q3-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-stocktake",
+          "g3-l-cost"
+        ],
+        "objectiveIds": [
+          "g3-o-stocktake",
+          "g3-o-cost"
+        ],
+        "exerciseIds": [
+          "g3-e-stocktake-basic",
+          "g3-e-stocktake-apply",
+          "g3-e-cost-basic",
+          "g3-e-cost-apply",
+          "g3-e-stocktake-chapter-1",
+          "g3-e-cost-chapter-2",
+          "g3-e-cost-chapter-4"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-3",
+            "section": "q3",
+            "questionId": "g3-m-3-2027-q3-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-close-allowance",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-allowance"
+        ],
+        "objectiveIds": [
+          "g3-o-allowance"
+        ],
+        "exerciseIds": [
+          "g3-e-allowance-basic",
+          "g3-e-allowance-apply",
+          "g3-e-allowance-chapter-2",
+          "g3-e-allowance-chapter-4"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-4",
+            "section": "q3",
+            "questionId": "g3-m-4-2026-q3-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-allowance"
+        ],
+        "objectiveIds": [
+          "g3-o-allowance"
+        ],
+        "exerciseIds": [
+          "g3-e-allowance-basic",
+          "g3-e-allowance-apply",
+          "g3-e-allowance-chapter-2",
+          "g3-e-allowance-chapter-4"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-4",
+            "section": "q3",
+            "questionId": "g3-m-4-2027-q3-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-close-depr",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-depr-close"
+        ],
+        "objectiveIds": [
+          "g3-o-depr-close"
+        ],
+        "exerciseIds": [
+          "g3-e-depr-close-basic",
+          "g3-e-depr-close-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-5",
+            "section": "q3",
+            "questionId": "g3-m-5-2026-q3-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-depr-close"
+        ],
+        "objectiveIds": [
+          "g3-o-depr-close"
+        ],
+        "exerciseIds": [
+          "g3-e-depr-close-basic",
+          "g3-e-depr-close-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-5",
+            "section": "q3",
+            "questionId": "g3-m-5-2027-q3-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-close-supplies",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-supplies"
+        ],
+        "objectiveIds": [
+          "g3-o-supplies"
+        ],
+        "exerciseIds": [
+          "g3-e-supplies-basic",
+          "g3-e-supplies-apply",
+          "g3-e-supplies-chapter-3",
+          "g3-e-supplies-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-6",
+            "section": "q3",
+            "questionId": "g3-m-6-2026-q3-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-supplies"
+        ],
+        "objectiveIds": [
+          "g3-o-supplies"
+        ],
+        "exerciseIds": [
+          "g3-e-supplies-basic",
+          "g3-e-supplies-apply",
+          "g3-e-supplies-chapter-3",
+          "g3-e-supplies-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-6",
+            "section": "q3",
+            "questionId": "g3-m-6-2027-q3-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-close-deferrals",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-deferrals",
+          "g3-l-reversal"
+        ],
+        "objectiveIds": [
+          "g3-o-deferrals",
+          "g3-o-reversal"
+        ],
+        "exerciseIds": [
+          "g3-e-deferrals-basic",
+          "g3-e-deferrals-apply",
+          "g3-e-reversal-basic",
+          "g3-e-reversal-apply",
+          "g3-e-deferrals-chapter-1",
+          "g3-e-reversal-chapter-3",
+          "g3-e-deferrals-chapter-4"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-1",
+            "section": "q3",
+            "questionId": "g3-m-1-2026-q3-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-deferrals",
+          "g3-l-reversal"
+        ],
+        "objectiveIds": [
+          "g3-o-deferrals",
+          "g3-o-reversal"
+        ],
+        "exerciseIds": [
+          "g3-e-deferrals-basic",
+          "g3-e-deferrals-apply",
+          "g3-e-reversal-basic",
+          "g3-e-reversal-apply",
+          "g3-e-deferrals-chapter-1",
+          "g3-e-reversal-chapter-3",
+          "g3-e-deferrals-chapter-4"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-1",
+            "section": "q3",
+            "questionId": "g3-m-1-2027-q3-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-close-accruals",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-accrued",
+          "g3-l-reversal"
+        ],
+        "objectiveIds": [
+          "g3-o-accrued",
+          "g3-o-reversal"
+        ],
+        "exerciseIds": [
+          "g3-e-accrued-basic",
+          "g3-e-accrued-apply",
+          "g3-e-reversal-basic",
+          "g3-e-reversal-apply",
+          "g3-e-accrued-chapter-2",
+          "g3-e-reversal-chapter-3",
+          "g3-e-accrued-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-2",
+            "section": "q3",
+            "questionId": "g3-m-2-2026-q3-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-accrued",
+          "g3-l-reversal"
+        ],
+        "objectiveIds": [
+          "g3-o-accrued",
+          "g3-o-reversal"
+        ],
+        "exerciseIds": [
+          "g3-e-accrued-basic",
+          "g3-e-accrued-apply",
+          "g3-e-reversal-basic",
+          "g3-e-reversal-apply",
+          "g3-e-accrued-chapter-2",
+          "g3-e-reversal-chapter-3",
+          "g3-e-accrued-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-2",
+            "section": "q3",
+            "questionId": "g3-m-2-2027-q3-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-close-monthly",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-monthly"
+        ],
+        "objectiveIds": [
+          "g3-o-monthly"
+        ],
+        "exerciseIds": [
+          "g3-e-monthly-basic",
+          "g3-e-monthly-apply",
+          "g3-e-monthly-chapter-1",
+          "g3-e-monthly-chapter-2",
+          "g3-e-monthly-chapter-3",
+          "g3-e-monthly-chapter-4",
+          "g3-e-monthly-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-3",
+            "section": "q3",
+            "questionId": "g3-m-3-2026-q3-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-monthly"
+        ],
+        "objectiveIds": [
+          "g3-o-monthly"
+        ],
+        "exerciseIds": [
+          "g3-e-monthly-basic",
+          "g3-e-monthly-apply",
+          "g3-e-monthly-chapter-1",
+          "g3-e-monthly-chapter-2",
+          "g3-e-monthly-chapter-3",
+          "g3-e-monthly-chapter-4",
+          "g3-e-monthly-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-3",
+            "section": "q3",
+            "questionId": "g3-m-3-2027-q3-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-adjusted-trial",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-adjusted-trial"
+        ],
+        "objectiveIds": [
+          "g3-o-adjusted-trial"
+        ],
+        "exerciseIds": [
+          "g3-e-adjusted-trial-basic",
+          "g3-e-adjusted-trial-apply",
+          "g3-e-adjusted-trial-chapter-1",
+          "g3-e-adjusted-trial-chapter-2",
+          "g3-e-adjusted-trial-chapter-3",
+          "g3-e-adjusted-trial-chapter-4",
+          "g3-e-adjusted-trial-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-4",
+            "section": "q3",
+            "questionId": "g3-m-4-2026-q3-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-adjusted-trial"
+        ],
+        "objectiveIds": [
+          "g3-o-adjusted-trial"
+        ],
+        "exerciseIds": [
+          "g3-e-adjusted-trial-basic",
+          "g3-e-adjusted-trial-apply",
+          "g3-e-adjusted-trial-chapter-1",
+          "g3-e-adjusted-trial-chapter-2",
+          "g3-e-adjusted-trial-chapter-3",
+          "g3-e-adjusted-trial-chapter-4",
+          "g3-e-adjusted-trial-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-4",
+            "section": "q3",
+            "questionId": "g3-m-4-2027-q3-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-income-transfer",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-income-close"
+        ],
+        "objectiveIds": [
+          "g3-o-income-close"
+        ],
+        "exerciseIds": [
+          "g3-e-income-close-basic",
+          "g3-e-income-close-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-5",
+            "section": "q3",
+            "questionId": "g3-m-5-2026-q3-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-income-close"
+        ],
+        "objectiveIds": [
+          "g3-o-income-close"
+        ],
+        "exerciseIds": [
+          "g3-e-income-close-basic",
+          "g3-e-income-close-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-5",
+            "section": "q3",
+            "questionId": "g3-m-5-2027-q3-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-retained-transfer",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-retained",
+          "g3-l-retained-close"
+        ],
+        "objectiveIds": [
+          "g3-o-retained",
+          "g3-o-retained-close"
+        ],
+        "exerciseIds": [
+          "g3-e-retained-basic",
+          "g3-e-retained-apply",
+          "g3-e-retained-close-basic",
+          "g3-e-retained-close-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-6",
+            "section": "q3",
+            "questionId": "g3-m-6-2026-q3-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-retained",
+          "g3-l-retained-close"
+        ],
+        "objectiveIds": [
+          "g3-o-retained",
+          "g3-o-retained-close"
+        ],
+        "exerciseIds": [
+          "g3-e-retained-basic",
+          "g3-e-retained-apply",
+          "g3-e-retained-close-basic",
+          "g3-e-retained-close-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-6",
+            "section": "q3",
+            "questionId": "g3-m-6-2027-q3-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-main-close",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-ledger-close"
+        ],
+        "objectiveIds": [
+          "g3-o-ledger-close"
+        ],
+        "exerciseIds": [
+          "g3-e-ledger-close-basic",
+          "g3-e-ledger-close-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-4",
+            "section": "q2a",
+            "questionId": "g3-m-4-2026-q2a-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-ledger-close"
+        ],
+        "objectiveIds": [
+          "g3-o-ledger-close"
+        ],
+        "exerciseIds": [
+          "g3-e-ledger-close-basic",
+          "g3-e-ledger-close-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-3",
+            "section": "q2a",
+            "questionId": "g3-m-3-2027-q2a-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-sub-close",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-subsidiary-close"
+        ],
+        "objectiveIds": [
+          "g3-o-subsidiary-close"
+        ],
+        "exerciseIds": [
+          "g3-e-subsidiary-close-basic",
+          "g3-e-subsidiary-close-apply",
+          "g3-e-subsidiary-close-chapter-1",
+          "g3-e-subsidiary-close-chapter-2",
+          "g3-e-subsidiary-close-chapter-3",
+          "g3-e-subsidiary-close-chapter-4",
+          "g3-e-subsidiary-close-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-5",
+            "section": "q2a",
+            "questionId": "g3-m-5-2026-q2a-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-subsidiary-close"
+        ],
+        "objectiveIds": [
+          "g3-o-subsidiary-close"
+        ],
+        "exerciseIds": [
+          "g3-e-subsidiary-close-basic",
+          "g3-e-subsidiary-close-apply",
+          "g3-e-subsidiary-close-chapter-1",
+          "g3-e-subsidiary-close-chapter-2",
+          "g3-e-subsidiary-close-chapter-3",
+          "g3-e-subsidiary-close-chapter-4",
+          "g3-e-subsidiary-close-chapter-5"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-4",
+            "section": "q2a",
+            "questionId": "g3-m-4-2027-q2a-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-pl",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-profit-loss"
+        ],
+        "objectiveIds": [
+          "g3-o-profit-loss"
+        ],
+        "exerciseIds": [
+          "g3-e-profit-loss-basic",
+          "g3-e-profit-loss-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-1",
+            "section": "q3",
+            "questionId": "g3-m-1-2026-q3-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-profit-loss"
+        ],
+        "objectiveIds": [
+          "g3-o-profit-loss"
+        ],
+        "exerciseIds": [
+          "g3-e-profit-loss-basic",
+          "g3-e-profit-loss-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-1",
+            "section": "q3",
+            "questionId": "g3-m-1-2027-q3-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-bs",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-balance-sheet"
+        ],
+        "objectiveIds": [
+          "g3-o-balance-sheet"
+        ],
+        "exerciseIds": [
+          "g3-e-balance-sheet-basic",
+          "g3-e-balance-sheet-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-2",
+            "section": "q3",
+            "questionId": "g3-m-2-2026-q3-01"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-balance-sheet"
+        ],
+        "objectiveIds": [
+          "g3-o-balance-sheet"
+        ],
+        "exerciseIds": [
+          "g3-e-balance-sheet-basic",
+          "g3-e-balance-sheet-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-2",
+            "section": "q3",
+            "questionId": "g3-m-2-2027-q3-01"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-capital",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-capital"
+        ],
+        "objectiveIds": [
+          "g3-o-capital"
+        ],
+        "exerciseIds": [
+          "g3-e-capital-basic",
+          "g3-e-capital-apply",
+          "g3-e-capital-chapter-1"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-6",
+            "section": "q1",
+            "questionId": "g3-m-6-2026-q1-07"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-capital"
+        ],
+        "objectiveIds": [
+          "g3-o-capital"
+        ],
+        "exerciseIds": [
+          "g3-e-capital-basic",
+          "g3-e-capital-apply",
+          "g3-e-capital-chapter-1"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-6",
+            "section": "q1",
+            "questionId": "g3-m-6-2027-q1-07"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-capital-increase",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-capital-increase"
+        ],
+        "objectiveIds": [
+          "g3-o-capital-increase"
+        ],
+        "exerciseIds": [
+          "g3-e-capital-increase-basic",
+          "g3-e-capital-increase-apply",
+          "g3-e-capital-increase-chapter-2"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-1",
+            "section": "q1",
+            "questionId": "g3-m-1-2026-q1-08"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-capital-increase"
+        ],
+        "objectiveIds": [
+          "g3-o-capital-increase"
+        ],
+        "exerciseIds": [
+          "g3-e-capital-increase-basic",
+          "g3-e-capital-increase-apply",
+          "g3-e-capital-increase-chapter-2"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-1",
+            "section": "q1",
+            "questionId": "g3-m-1-2027-q1-08"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-reserve",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-reserve"
+        ],
+        "objectiveIds": [
+          "g3-o-reserve"
+        ],
+        "exerciseIds": [
+          "g3-e-reserve-basic",
+          "g3-e-reserve-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-2",
+            "section": "q1",
+            "questionId": "g3-m-2-2026-q1-08"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-reserve"
+        ],
+        "objectiveIds": [
+          "g3-o-reserve"
+        ],
+        "exerciseIds": [
+          "g3-e-reserve-basic",
+          "g3-e-reserve-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-2",
+            "section": "q1",
+            "questionId": "g3-m-2-2027-q1-08"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-retained",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-retained",
+          "g3-l-reserve"
+        ],
+        "objectiveIds": [
+          "g3-o-retained",
+          "g3-o-reserve"
+        ],
+        "exerciseIds": [
+          "g3-e-retained-basic",
+          "g3-e-retained-apply",
+          "g3-e-reserve-basic",
+          "g3-e-reserve-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-3",
+            "section": "q1",
+            "questionId": "g3-m-3-2026-q1-08"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-retained",
+          "g3-l-reserve"
+        ],
+        "objectiveIds": [
+          "g3-o-retained",
+          "g3-o-reserve"
+        ],
+        "exerciseIds": [
+          "g3-e-retained-basic",
+          "g3-e-retained-apply",
+          "g3-e-reserve-basic",
+          "g3-e-reserve-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-3",
+            "section": "q1",
+            "questionId": "g3-m-3-2027-q1-08"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  },
+  {
+    "scopeId": "g3-s-dividend",
+    "years": {
+      "2026": {
+        "lessonIds": [
+          "g3-l-dividends"
+        ],
+        "objectiveIds": [
+          "g3-o-dividends"
+        ],
+        "exerciseIds": [
+          "g3-e-dividends-basic",
+          "g3-e-dividends-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-4",
+            "section": "q1",
+            "questionId": "g3-m-4-2026-q1-08"
+          }
+        ]
+      },
+      "2027": {
+        "lessonIds": [
+          "g3-l-dividends"
+        ],
+        "objectiveIds": [
+          "g3-o-dividends"
+        ],
+        "exerciseIds": [
+          "g3-e-dividends-basic",
+          "g3-e-dividends-apply"
+        ],
+        "mockTargets": [
+          {
+            "mockId": "g3-m-4",
+            "section": "q1",
+            "questionId": "g3-m-4-2027-q1-08"
+          }
+        ]
+      }
+    },
+    "creation": "written",
+    "verification": "reviewed"
+  }
+]

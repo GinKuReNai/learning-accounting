@@ -1,0 +1,93 @@
+---
+import { availableBalanceSteps } from '../lib/chapter-two';
+
+interface Props { mode: 'assets' | 'liabilities' | 'equity' }
+const { mode } = Astro.props;
+const steps = availableBalanceSteps(mode);
+const start = { assets: 1, liabilities: 4, equity: 2 }[mode];
+const current = steps[start];
+const yen = (value: number) => `${value.toLocaleString('ja-JP')}円`;
+const assetItems = [['deposits', '会社の預金'], ['inventory', '店に残る商品'], ['receivable', '代金を受け取る権利']] as const;
+const fundingItems = [['loan', '銀行に返すお金'], ['unpaid', '仕入先に払う代金']] as const;
+const showFunding = mode !== 'assets';
+const showEquity = mode === 'equity';
+---
+<section class="accounting-lab chapter-two-lab" data-chapter-two-lab={mode} aria-labelledby="chapter-two-lab-title">
+  <h2 id="chapter-two-lab-title">{mode === 'assets' ? '同じ財産の中で何が入れ替わるか' : mode === 'liabilities' ? '受取り・支払い・返済を比べる' : '純資産が変わる場面を探す'}</h2>
+  <p>青葉商店の出来事を選び、その直後の金額を比べます。取引は上から順に起きます。利息・税金・ほかの出入りは考えません。</p>
+  <label for="chapter-two-step">取引の段階</label>
+  <select id="chapter-two-step">
+    {steps.map(({ title }, step) => <option value={step} selected={step === start}>{step + 1}. {title}</option>)}
+  </select>
+  <div data-position aria-live="polite">
+    <p data-step-title>{current.title}</p>
+    <h3>資産 <span data-field="assets">{yen(current.assets)}</span></h3>
+    <div class="position-bar" aria-hidden="true">
+      {assetItems.map(([field]) => <span data-segment={field} style={`flex-grow:${current[field]}`}></span>)}
+    </div>
+    <dl class="position-values">
+      {assetItems.map(([field, label]) => <div><dt data-legend={field}>{label}</dt><dd data-field={field}>{yen(current[field])}</dd></div>)}
+    </dl>
+    {showFunding && <>
+      <h3>{showEquity ? '負債と純資産' : '負債'} <span data-field={showEquity ? 'assets' : 'liabilities'}>{yen(showEquity ? current.assets : current.liabilities)}</span></h3>
+      <div class="position-bar" aria-hidden="true" data-liability-share={!showEquity ? "" : undefined} style={!showEquity ? `width:${current.liabilities / current.assets * 100}%` : undefined}>
+        {fundingItems.map(([field]) => <span data-segment={field} style={`flex-grow:${current[field]}`}></span>)}
+        {showEquity && <span data-segment="equity" style={`flex-grow:${current.equity}`}></span>}
+      </div>
+      <dl class="position-values">
+        {fundingItems.map(([field, label]) => <div><dt data-legend={field}>{label}</dt><dd data-field={field}>{yen(current[field])}</dd></div>)}
+        {showEquity && <div><dt data-legend="equity">純資産</dt><dd data-field="equity">{yen(current.equity)}</dd></div>}
+      </dl>
+      {showEquity && <p>資本金は <strong data-field="capital">{yen(current.capital)}</strong>。この例では追加出資を行っていません。</p>}
+    </>}
+  </div>
+  <noscript><p>上の図は初期状態です。JavaScriptを有効にすると取引を切り替えられます。</p></noscript>
+</section>
+
+<script>
+  import { availableBalanceSteps } from '../lib/chapter-two';
+  const yen = (value: number) => `${value.toLocaleString('ja-JP')}円`;
+  for (const lab of document.querySelectorAll<HTMLElement>('[data-chapter-two-lab]')) {
+    const variant = lab.dataset.chapterTwoLab;
+    const mode = variant === 'assets' || variant === 'liabilities' ? variant : 'equity';
+    const steps = availableBalanceSteps(mode);
+    const select = lab.querySelector('select')!;
+    const fields = lab.querySelectorAll<HTMLElement>('[data-field], [data-segment]');
+    const update = () => {
+      const row = steps[Number(select.value)];
+      if (!row) return;
+      lab.querySelector<HTMLElement>('[data-step-title]')!.textContent = row.title;
+      const liabilityBar = lab.querySelector<HTMLElement>('[data-liability-share]');
+      if (liabilityBar) liabilityBar.style.width = `${row.liabilities / row.assets * 100}%`;
+      for (const field of fields) {
+        const key = (field.dataset.field ?? field.dataset.segment) as Exclude<keyof typeof row, 'title'>;
+        if (field.dataset.segment) field.style.flexGrow = String(row[key]);
+        else field.textContent = yen(row[key]);
+      }
+    };
+    select.addEventListener('change', update);
+    update();
+  }
+</script>
+<style>
+  select { display: block; width: 100%; font: inherit; }
+  h3 { display: flex; gap: .4rem 1rem; flex-wrap: wrap; justify-content: space-between; }
+  .position-bar { display: flex; height: .75rem; border-radius: 1rem; overflow: hidden; background: var(--sl-color-gray-5); }
+  .position-bar span { flex-basis: 0; }
+  [data-legend]::before {
+    content: '';
+    display: inline-block;
+    width: .55rem;
+    height: .55rem;
+    margin-inline-end: .45rem;
+    border-radius: 50%;
+  }
+  [data-segment="deposits"], [data-segment="loan"],
+  [data-legend="deposits"]::before, [data-legend="loan"]::before { background: var(--sl-color-accent); }
+  [data-segment="inventory"], [data-segment="unpaid"],
+  [data-legend="inventory"]::before, [data-legend="unpaid"]::before { background: var(--sl-color-orange); }
+  [data-segment="receivable"], [data-segment="equity"],
+  [data-legend="receivable"]::before, [data-legend="equity"]::before { background: var(--sl-color-green); }
+  .position-values div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .15rem .65rem; }
+  .position-values dd { margin: 0; font-variant-numeric: tabular-nums; }
+</style>

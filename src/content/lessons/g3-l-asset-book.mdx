@@ -1,0 +1,39 @@
+---
+title: 固定資産台帳
+description: 資産ごとの取得原価と未償却残高を照合します。
+lessonId: g3-l-asset-book
+---
+
+import Exercise from '../../components/Exercise.astro';
+
+## 資産ごとの履歴を追う
+
+[前提となる教材](../g3-l-depreciation/)を踏まえて考えましょう。備品が複数あると、いつ取得し、いくら費用に配分したかを一つずつ調べる必要があります。
+
+## 意味と仕組み
+
+固定資産台帳には資産ごとに取得日、取得原価、減価償却の累計などを記録します。未償却残高は取得原価から減価償却累計額を引いた額です。
+
+## 記録と計算
+
+備品を120,000円で取得し、これまでの減価償却累計額が40,000円なら未償却残高は80,000円です。別の備品が取得原価60,000円、累計額10,000円なら残高は50,000円です。両方の残高合計130,000円を、総勘定元帳の取得原価合計180,000円と累計額50,000円の差と照合します。
+
+## 確認のポイント
+
+2027年度に除却や廃棄を扱う場合は、対象資産の台帳に処分日を記して残高を除きます。問題の指定する処理と時点を確認し、他の資産を誤って消さないようにします。
+
+## 理解度チェック
+
+<Exercise id="g3-e-asset-book-basic" />
+
+<Exercise id="g3-e-asset-book-apply" />
+
+## 章の確認問題
+
+各2点、全10点です。理由も説明してから解答を確認しましょう。
+
+<Exercise id="g3-e-trade-book-chapter-1" label="確認 1" />
+<Exercise id="g3-e-sales-book-chapter-2" label="確認 2" />
+<Exercise id="g3-e-asset-book-chapter-3" label="確認 3" />
+<Exercise id="g3-e-trade-book-chapter-4" label="確認 4" />
+<Exercise id="g3-e-sales-book-chapter-5" label="確認 5" />

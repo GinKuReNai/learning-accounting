@@ -1,0 +1,46 @@
+---
+title: 法人税・住民税・事業税
+description: 所与の税額について中間納付、確定、納付を記録します。
+lessonId: g3-l-tax-profit
+---
+
+import Exercise from '../../components/Exercise.astro';
+import ChapterCases from '../../components/ChapterCases.astro';
+
+会社の利益にかかる税金を先に一部納めた場合、決算では残額をどう求めるでしょうか。
+
+## 意味と仕組み
+
+中間納付は期の途中で税金を納めることです。この例では中間納付額を仮払法人税等、確定した税額を法人税、住民税及び事業税として扱います。
+
+## 例題
+
+中間納付20,000円を普通預金で払い、決算で当期の税額が50,000円と確定しました。差額を未払法人税等とし、後日預金から支払います。他の取引はありません。
+
+| 時点 | 借方 | 貸方 |
+| --- | --- | --- |
+| 中間納付 | 仮払法人税等 20,000円 | 普通預金 20,000円 |
+| 決算 | 法人税、住民税及び事業税 50,000円 | 仮払法人税等 20,000円、未払法人税等 30,000円 |
+| 後日の納付 | 未払法人税等 30,000円 | 普通預金 30,000円 |
+
+未払額は50,000円−20,000円＝30,000円です。中間納付額を差し引き忘れると義務を過大に示します。
+
+<ChapterCases title="取引の記録を比べる" cases={[{ label: '中間納付', rows: [['借方', '仮払法人税等 20,000円'], ['貸方', '普通預金 20,000円']] }, { label: '後日の納付', rows: [['借方', '未払法人税等 30,000円'], ['貸方', '普通預金 30,000円']] }]} />
+
+実務では取引資料と相手、金額を確認します。試験では取引時点と科目の指定を読み、借方と貸方の合計を照合します。
+
+## 理解度チェック
+
+<Exercise id="g3-e-tax-profit-basic" />
+
+<Exercise id="g3-e-tax-profit-apply" />
+
+## 第14章の確認問題
+
+全5問・10点です。判断の理由を説明してから解答を開きましょう。
+
+<Exercise id="g3-e-capital-chapter-1" label="確認 1" />
+<Exercise id="g3-e-capital-increase-chapter-2" label="確認 2" />
+<Exercise id="g3-e-tax-property-chapter-3" label="確認 3" />
+<Exercise id="g3-e-tax-sales-chapter-4" label="確認 4" />
+<Exercise id="g3-e-tax-profit-chapter-5" label="確認 5" />

@@ -1,0 +1,42 @@
+---
+title: 移動平均法
+description: 受入のたび平均単価を更新し、払出と残高を計算します。
+lessonId: g3-l-moving
+---
+
+import InventoryComparison from '../../components/InventoryComparison.astro';
+import Exercise from '../../components/Exercise.astro';
+
+## 仕入れのたびに単価を見直す
+
+[前提となる教材](../g3-l-inventory/)を踏まえて考えましょう。仕入単価が異なる商品をまとめて管理するとき、平均の単価で払出額を求める方法があります。
+
+## 意味と仕組み
+
+移動平均法では受入のたびに、受入直前の残高金額と受入金額の合計を、両方の数量の合計で割り、平均単価を更新します。払出額は数量×その時点の平均単価です。
+
+## 記録と計算
+
+100円の商品5個に120円の商品5個を受け入れると、平均単価は（500円＋600円）÷10個＝110円です。7個の払出額は770円、残り3個は330円です。さらに150円の商品3個を受け入れると、平均単価は（330円＋450円）÷6個＝130円になります。
+
+## 確認のポイント
+
+払出のたびに再平均せず、受入のたびに更新します。割り切れない場合は問題の指定する端数処理の段階と方法に従います。
+
+<InventoryComparison />
+
+## 理解度チェック
+
+<Exercise id="g3-e-moving-basic" />
+
+<Exercise id="g3-e-moving-apply" />
+
+## 章の確認問題
+
+各2点、全10点です。理由も説明してから解答を確認しましょう。
+
+<Exercise id="g3-e-inventory-chapter-1" label="確認 1" />
+<Exercise id="g3-e-fifo-chapter-2" label="確認 2" />
+<Exercise id="g3-e-moving-chapter-3" label="確認 3" />
+<Exercise id="g3-e-inventory-chapter-4" label="確認 4" />
+<Exercise id="g3-e-fifo-chapter-5" label="確認 5" />

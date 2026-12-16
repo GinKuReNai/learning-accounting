@@ -1,0 +1,1479 @@
+[
+  {
+    "id": "g3-m-4",
+    "year": 2027,
+    "title": "棚卸・期間配分",
+    "questions": [
+      {
+        "id": "g3-m-4-2027-q1-01",
+        "section": "q1",
+        "prompt": "銀行から借り入れた50,000円が普通預金に入金されました。仕訳してください。",
+        "lessonId": "g3-l-borrow",
+        "explanation": "預金と返済義務が増えます。",
+        "commonError": "借入金を収益にする。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "普通預金",
+            "side": "debit",
+            "amountYen": 50000
+          },
+          {
+            "account": "借入金",
+            "side": "credit",
+            "amountYen": 50000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-4-2027-q1-02",
+        "section": "q1",
+        "prompt": "得意先から売掛金18,000円を現金で回収しました。仕訳してください。",
+        "lessonId": "g3-l-trade",
+        "explanation": "現金が増え、受取権が減ります。",
+        "commonError": "回収時に再び売上を計上する。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "現金",
+            "side": "debit",
+            "amountYen": 18000
+          },
+          {
+            "account": "売掛金",
+            "side": "credit",
+            "amountYen": 18000
+          }
+        ],
+        "scopeIds": [
+          "g3-s-trade"
+        ]
+      },
+      {
+        "id": "g3-m-4-2027-q1-03",
+        "section": "q1",
+        "prompt": "事務用の切手3,000円を現金で買い、購入時に通信費として処理します。仕訳してください。",
+        "lessonId": "g3-l-operating",
+        "explanation": "指定により購入時に通信費にします。",
+        "commonError": "商品仕入とする。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "通信費",
+            "side": "debit",
+            "amountYen": 3000
+          },
+          {
+            "account": "現金",
+            "side": "credit",
+            "amountYen": 3000
+          }
+        ],
+        "scopeIds": [
+          "g3-s-ordinary-expense"
+        ]
+      },
+      {
+        "id": "g3-m-4-2027-q1-04",
+        "section": "q1",
+        "prompt": "買掛金25,000円について電子記録債務の発生記録がされました。仕訳してください。",
+        "lessonId": "g3-l-electronic",
+        "explanation": "支払義務の形を変更します。",
+        "commonError": "現金で支払ったとする。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "買掛金",
+            "side": "debit",
+            "amountYen": 25000
+          },
+          {
+            "account": "電子記録債務",
+            "side": "credit",
+            "amountYen": 25000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-4-2027-q1-05",
+        "section": "q1",
+        "prompt": "業務用備品80,000円を購入し、代金は翌月支払います。仕訳してください。",
+        "lessonId": "g3-l-fixed",
+        "explanation": "備品を取得し、営業外の支払義務が生じます。",
+        "commonError": "買掛金で処理する。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "備品",
+            "side": "debit",
+            "amountYen": 80000
+          },
+          {
+            "account": "未払金",
+            "side": "credit",
+            "amountYen": 80000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-4-2027-q1-06",
+        "section": "q1",
+        "prompt": "事務所家賃12,000円を普通預金から支払いました。仕訳してください。",
+        "lessonId": "g3-l-service",
+        "explanation": "事務所の家賃は費用です。",
+        "commonError": "建物として計上する。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "支払家賃",
+            "side": "debit",
+            "amountYen": 12000
+          },
+          {
+            "account": "普通預金",
+            "side": "credit",
+            "amountYen": 12000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-4-2027-q1-07",
+        "section": "q1",
+        "prompt": "法人税、住民税及び事業税の当期分15,000円を計上し、未払としました。仕訳してください。 借方科目には「法人税、住民税及び事業税」を使います。",
+        "lessonId": "g3-l-tax-profit",
+        "explanation": "当期の法人税等と未払額を計上します。",
+        "commonError": "普通預金を減らす。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "法人税、住民税及び事業税",
+            "side": "debit",
+            "amountYen": 15000
+          },
+          {
+            "account": "未払法人税等",
+            "side": "credit",
+            "amountYen": 15000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-4-2027-q1-08",
+        "section": "q1",
+        "prompt": "株主への配当10,000円を決定しました。積立てはありません。仕訳してください。",
+        "lessonId": "g3-l-dividends",
+        "explanation": "配当の決定で利益剰余金が減り支払義務が生じます。",
+        "commonError": "決定時に預金を減らす。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "繰越利益剰余金",
+            "side": "debit",
+            "amountYen": 10000
+          },
+          {
+            "account": "未払配当金",
+            "side": "credit",
+            "amountYen": 10000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-4-2027-q1-09",
+        "section": "q1",
+        "prompt": "商品30,000円を掛けで仕入れました。三分法で仕訳してください。",
+        "lessonId": "g3-l-trade",
+        "explanation": "仕入と商品代金の支払義務を記録します。",
+        "commonError": "未払金を使う。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "仕入",
+            "side": "debit",
+            "amountYen": 30000
+          },
+          {
+            "account": "買掛金",
+            "side": "credit",
+            "amountYen": 30000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-4-2027-q1-10",
+        "section": "q1",
+        "prompt": "商品20,000円を掛けで販売しました。売上原価は12,000円です。販売と同時に、売上原価勘定と商品勘定を使って原価を振り替えます。仕訳してください。",
+        "lessonId": "g3-l-perpetual",
+        "explanation": "販売と売上原価の振替を同時に記録します。",
+        "commonError": "売価で商品を減らす。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "売掛金",
+            "side": "debit",
+            "amountYen": 20000
+          },
+          {
+            "account": "売上原価",
+            "side": "debit",
+            "amountYen": 12000
+          },
+          {
+            "account": "売上",
+            "side": "credit",
+            "amountYen": 20000
+          },
+          {
+            "account": "商品",
+            "side": "credit",
+            "amountYen": 12000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-4-2027-q1-11",
+        "section": "q1",
+        "prompt": "決算日の9か月前に1年分の保険料24,000円を払い、全額を費用に記帳しました。月割りで決算整理仕訳をしてください。",
+        "lessonId": "g3-l-deferrals",
+        "explanation": "翌期3か月分24,000×3/12を資産に振り替えます。",
+        "commonError": "翌期分を当期費用のままにする。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "前払保険料",
+            "side": "debit",
+            "amountYen": 6000
+          },
+          {
+            "account": "保険料",
+            "side": "credit",
+            "amountYen": 6000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-4-2027-q1-12",
+        "section": "q1",
+        "prompt": "期末の売掛金100,000円に対する貸倒引当金の必要額は2%です。整理前の貸方残高500円から差額補充します。仕訳してください。",
+        "lessonId": "g3-l-allowance",
+        "explanation": "必要額2,000円から既存500円を引きます。",
+        "commonError": "2,000円を追加する。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "貸倒引当金繰入",
+            "side": "debit",
+            "amountYen": 1500
+          },
+          {
+            "account": "貸倒引当金",
+            "side": "credit",
+            "amountYen": 1500
+          }
+        ]
+      },
+      {
+        "id": "g3-m-4-2027-q1-13",
+        "section": "q1",
+        "prompt": "期末に未使用の事務用消耗品が2,000円あります。購入時に全額を消耗品費に記帳しています。決算整理仕訳をしてください。",
+        "lessonId": "g3-l-supplies",
+        "explanation": "未使用額は翌期に使う資産です。",
+        "commonError": "全額を当期費用のままにする。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "貯蔵品",
+            "side": "debit",
+            "amountYen": 2000
+          },
+          {
+            "account": "消耗品費",
+            "side": "credit",
+            "amountYen": 2000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-4-2027-q1-14",
+        "section": "q1",
+        "prompt": "売掛金9,000円の取引先が倒産し、全額が回収不能になりました。当期の販売分であり、引当金は使いません。仕訳してください。",
+        "lessonId": "g3-l-bad-debt",
+        "explanation": "回収不能の権利を減らし損失を記録します。",
+        "commonError": "現金を減らす。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "貸倒損失",
+            "side": "debit",
+            "amountYen": 9000
+          },
+          {
+            "account": "売掛金",
+            "side": "credit",
+            "amountYen": 9000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-4-2027-q1-15",
+        "section": "q1",
+        "prompt": "従業員に給料50,000円を支給し、所得税5,000円を控除して残額を普通預金から支払いました。仕訳してください。",
+        "lessonId": "g3-l-payroll",
+        "explanation": "総支給額を費用、控除額を預り金にします。",
+        "commonError": "差引支給額だけを給料にする。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "給料",
+            "side": "debit",
+            "amountYen": 50000
+          },
+          {
+            "account": "所得税預り金",
+            "side": "credit",
+            "amountYen": 5000
+          },
+          {
+            "account": "普通預金",
+            "side": "credit",
+            "amountYen": 45000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-4-2027-q2a-01",
+        "section": "q2a",
+        "prompt": "商品有高帳。期首10個（単価100円）、4月5日に20個（単価120円）仕入れ、4月10日に15個販売しました。先入先出法です。売上価額は問いません。次の各欄を円または個数の整数で答えてください。",
+        "lessonId": "g3-l-fifo",
+        "explanation": "払出は10×100＋5×120＝1,600円、残り15×120＝1,800円です。",
+        "commonError": "最後の仕入れから先に払い出す。",
+        "fields": [
+          {
+            "label": "払出・期首分の個数",
+            "answer": 10,
+            "points": 2
+          },
+          {
+            "label": "払出・仕入分の個数",
+            "answer": 5,
+            "points": 2
+          },
+          {
+            "label": "払出原価",
+            "answer": 1600,
+            "points": 2
+          },
+          {
+            "label": "期末個数",
+            "answer": 15,
+            "points": 2
+          },
+          {
+            "label": "期末金額",
+            "answer": 1800,
+            "points": 2
+          }
+        ],
+        "scopeIds": [
+          "g3-s-fifo"
+        ]
+      },
+      {
+        "id": "g3-m-4-2027-q2b-01",
+        "section": "q2b",
+        "prompt": "保険料の期間配分。4月1日に1年分24,000円を普通預金から支払い、保険料に記帳しました。決算日は同年9月30日です。月割りで、整理前の費用、当期月数、翌期月数、当期費用、前払額を答えてください。",
+        "lessonId": "g3-l-deferrals",
+        "explanation": "24,000円を12か月に分け、当期6か月、翌期6か月とします。",
+        "commonError": "支払額の全額を当期費用とする。",
+        "fields": [
+          {
+            "label": "整理前保険料",
+            "answer": 24000,
+            "points": 2
+          },
+          {
+            "label": "当期月数",
+            "answer": 6,
+            "points": 2
+          },
+          {
+            "label": "翌期月数",
+            "answer": 6,
+            "points": 2
+          },
+          {
+            "label": "当期保険料",
+            "answer": 12000,
+            "points": 2
+          },
+          {
+            "label": "前払保険料",
+            "answer": 12000,
+            "points": 2
+          }
+        ]
+      },
+      {
+        "id": "g3-m-4-2027-q3-01",
+        "section": "q3",
+        "prompt": "決算整理後の財務諸表を作成します。整理前残高試算表（円）：借方 現金100,000、売掛金50,000、繰越商品20,000、仕入80,000、保険料12,000／貸方 買掛金32,000、資本金100,000、売上130,000。三分法、売上原価は仕入勘定で計算します。決算整理事項：期末商品15,000円、保険料のうち翌期分3,000円。他の整理事項・税金はありません。指定欄の金額を円で答えてください。",
+        "lessonId": "g3-l-balance-sheet",
+        "explanation": "売上原価20,000＋80,000－15,000＝85,000円。売上総利益130,000－85,000＝45,000円。費用計94,000円、利益36,000円。資産100,000＋50,000＋15,000＋3,000＝168,000円、右側32,000＋100,000＋36,000＝168,000円です。",
+        "commonError": "期末商品や前払額を費用に残す。",
+        "fields": [
+          {
+            "label": "期末商品",
+            "answer": 15000,
+            "points": 4,
+            "lessonId": "g3-l-cost"
+          },
+          {
+            "label": "売上原価",
+            "answer": 85000,
+            "points": 4,
+            "lessonId": "g3-l-cost"
+          },
+          {
+            "label": "売上総利益",
+            "answer": 45000,
+            "points": 4,
+            "lessonId": "g3-l-profit-loss"
+          },
+          {
+            "label": "当期保険料",
+            "answer": 9000,
+            "points": 4,
+            "lessonId": "g3-l-deferrals"
+          },
+          {
+            "label": "前払保険料",
+            "answer": 3000,
+            "points": 4,
+            "lessonId": "g3-l-deferrals"
+          },
+          {
+            "label": "当期純利益",
+            "answer": 36000,
+            "points": 4,
+            "lessonId": "g3-l-profit-loss"
+          },
+          {
+            "label": "資産合計",
+            "answer": 168000,
+            "points": 4
+          },
+          {
+            "label": "負債・純資産合計",
+            "answer": 168000,
+            "points": 7
+          }
+        ],
+        "scopeIds": [
+          "g3-s-bs",
+          "g3-s-close-stock",
+          "g3-s-pl",
+          "g3-s-close-deferrals"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g3-m-5",
+    "year": 2027,
+    "title": "固定資産・純資産",
+    "questions": [
+      {
+        "id": "g3-m-5-2027-q1-01",
+        "section": "q1",
+        "prompt": "株主から100,000円の出資を受け、全額を普通預金に払い込み、全額を資本金としました。仕訳してください。",
+        "lessonId": "g3-l-capital",
+        "explanation": "預金と純資産が増えます。",
+        "commonError": "出資を売上にする。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "普通預金",
+            "side": "debit",
+            "amountYen": 100000
+          },
+          {
+            "account": "資本金",
+            "side": "credit",
+            "amountYen": 100000
+          }
+        ],
+        "scopeIds": [
+          "g3-s-capital"
+        ]
+      },
+      {
+        "id": "g3-m-5-2027-q1-02",
+        "section": "q1",
+        "prompt": "現金の実際有高が帳簿より1,000円少なく、原因不明でした。現金過不足勘定で仕訳してください。",
+        "lessonId": "g3-l-shortage",
+        "explanation": "不足分を仮に現金過不足とします。",
+        "commonError": "現金を増やす。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "現金過不足",
+            "side": "debit",
+            "amountYen": 1000
+          },
+          {
+            "account": "現金",
+            "side": "credit",
+            "amountYen": 1000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-5-2027-q1-03",
+        "section": "q1",
+        "prompt": "商品注文の手付金4,000円を現金で仕入先に渡しました。仕訳してください。",
+        "lessonId": "g3-l-advances",
+        "explanation": "商品購入の前払いを資産にします。",
+        "commonError": "仕入全額とする。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "前払金",
+            "side": "debit",
+            "amountYen": 4000
+          },
+          {
+            "account": "現金",
+            "side": "credit",
+            "amountYen": 4000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-5-2027-q1-04",
+        "section": "q1",
+        "prompt": "商品20,000円をクレジットカードで販売し、手数料2%を販売時に計上します。仕訳してください。",
+        "lessonId": "g3-l-card",
+        "explanation": "手数料400円を売上時に控除します。",
+        "commonError": "預金が販売時に増えたとする。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "クレジット売掛金",
+            "side": "debit",
+            "amountYen": 19600
+          },
+          {
+            "account": "支払手数料",
+            "side": "debit",
+            "amountYen": 400
+          },
+          {
+            "account": "売上",
+            "side": "credit",
+            "amountYen": 20000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-5-2027-q1-05",
+        "section": "q1",
+        "prompt": "備品を18,000円で売却し、代金を普通預金で受け取りました。取得原価50,000円、売却時までの減価償却累計額30,000円、間接法です。仕訳してください。",
+        "lessonId": "g3-l-sale-fixed",
+        "explanation": "帳簿価額20,000円と売却額との差額は損失2,000円です。",
+        "commonError": "取得原価と売却額だけを比較する。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "普通預金",
+            "side": "debit",
+            "amountYen": 18000
+          },
+          {
+            "account": "備品減価償却累計額",
+            "side": "debit",
+            "amountYen": 30000
+          },
+          {
+            "account": "固定資産売却損",
+            "side": "debit",
+            "amountYen": 2000
+          },
+          {
+            "account": "備品",
+            "side": "credit",
+            "amountYen": 50000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-5-2027-q1-06",
+        "section": "q1",
+        "prompt": "給料70,000円から社会保険料の従業員負担分7,000円を控除し、残額を普通預金から支払いました。仕訳してください。",
+        "lessonId": "g3-l-payroll",
+        "explanation": "総支給額を費用にし、控除額は預り金です。",
+        "commonError": "控除後の額だけを給料とする。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "給料",
+            "side": "debit",
+            "amountYen": 70000
+          },
+          {
+            "account": "社会保険料預り金",
+            "side": "credit",
+            "amountYen": 7000
+          },
+          {
+            "account": "普通預金",
+            "side": "credit",
+            "amountYen": 63000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-5-2027-q1-07",
+        "section": "q1",
+        "prompt": "商品11,000円（税込み、税額1,000円）を掛けで仕入れました。税抜方式で仕訳してください。",
+        "lessonId": "g3-l-tax-sales",
+        "explanation": "税抜の仕入と仮払消費税を分けます。",
+        "commonError": "仕入を11,000円とする。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "仕入",
+            "side": "debit",
+            "amountYen": 10000
+          },
+          {
+            "account": "仮払消費税",
+            "side": "debit",
+            "amountYen": 1000
+          },
+          {
+            "account": "買掛金",
+            "side": "credit",
+            "amountYen": 11000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-5-2027-q1-08",
+        "section": "q1",
+        "prompt": "得意先から商品注文の前受金5,000円を普通預金で受け取りました。仕訳してください。",
+        "lessonId": "g3-l-advances",
+        "explanation": "商品引渡前の代金は前受金です。",
+        "commonError": "売上として記録する。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "普通預金",
+            "side": "debit",
+            "amountYen": 5000
+          },
+          {
+            "account": "前受金",
+            "side": "credit",
+            "amountYen": 5000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-5-2027-q1-09",
+        "section": "q1",
+        "prompt": "期首取得の備品100,000円を定額法、耐用年数5年、残存価額0円、間接法で1年分償却します。仕訳してください。",
+        "lessonId": "g3-l-depreciation",
+        "explanation": "100,000÷5＝20,000円です。",
+        "commonError": "取得原価を直接減らす。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "減価償却費",
+            "side": "debit",
+            "amountYen": 20000
+          },
+          {
+            "account": "備品減価償却累計額",
+            "side": "credit",
+            "amountYen": 20000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-5-2027-q1-10",
+        "section": "q1",
+        "prompt": "備品（取得原価60,000円、売却時までの減価償却累計額20,000円、間接法）を現金45,000円で売却しました。仕訳してください。",
+        "lessonId": "g3-l-sale-fixed",
+        "explanation": "帳簿価額は60,000円−20,000円＝40,000円です。売却代金との差額5,000円を売却益にし、備品と減価償却累計額を帳簿から取り除きます。",
+        "commonError": "備品勘定から帳簿価額40,000円だけを除き、減価償却累計額を残す。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "現金",
+            "side": "debit",
+            "amountYen": 45000
+          },
+          {
+            "account": "備品減価償却累計額",
+            "side": "debit",
+            "amountYen": 20000
+          },
+          {
+            "account": "備品",
+            "side": "credit",
+            "amountYen": 60000
+          },
+          {
+            "account": "固定資産売却益",
+            "side": "credit",
+            "amountYen": 5000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-5-2027-q1-11",
+        "section": "q1",
+        "prompt": "利益準備金3,000円の積立てを決定しました。仕訳してください。",
+        "lessonId": "g3-l-reserve",
+        "explanation": "純資産内の内訳を振り替えます。",
+        "commonError": "費用を計上する。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "繰越利益剰余金",
+            "side": "debit",
+            "amountYen": 3000
+          },
+          {
+            "account": "利益準備金",
+            "side": "credit",
+            "amountYen": 3000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-5-2027-q1-12",
+        "section": "q1",
+        "prompt": "銀行借入金の元本20,000円を普通預金から返済しました。利息はありません。仕訳してください。",
+        "lessonId": "g3-l-borrow",
+        "explanation": "返済義務と預金が減ります。",
+        "commonError": "元本を費用とする。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "借入金",
+            "side": "debit",
+            "amountYen": 20000
+          },
+          {
+            "account": "普通預金",
+            "side": "credit",
+            "amountYen": 20000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-5-2027-q1-13",
+        "section": "q1",
+        "prompt": "1年分の家賃12,000円を決算日の9か月前に受け取り、全額を収益に記帳しました。受取家賃と前受家賃を使って、月割りの決算整理仕訳をしてください。",
+        "lessonId": "g3-l-deferrals",
+        "explanation": "翌期分を当期収益から除きます。",
+        "commonError": "未収家賃を計上する。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "受取家賃",
+            "side": "debit",
+            "amountYen": 3000
+          },
+          {
+            "account": "前受家賃",
+            "side": "credit",
+            "amountYen": 3000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-5-2027-q1-14",
+        "section": "q1",
+        "prompt": "売掛金20,000円を電子記録債権に切り替え、発生記録がされました。仕訳してください。",
+        "lessonId": "g3-l-electronic",
+        "explanation": "受取権の形を変更します。",
+        "commonError": "売上を再計上する。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "電子記録債権",
+            "side": "debit",
+            "amountYen": 20000
+          },
+          {
+            "account": "売掛金",
+            "side": "credit",
+            "amountYen": 20000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-5-2027-q1-15",
+        "section": "q1",
+        "prompt": "備品の帳簿価額80,000円について、償却率0.2の定率法・間接法で1年分を償却します。仕訳してください。",
+        "lessonId": "g3-l-declining",
+        "explanation": "期首帳簿価額80,000×0.2＝16,000円です。",
+        "commonError": "取得原価を必ず基礎にする。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "減価償却費",
+            "side": "debit",
+            "amountYen": 16000
+          },
+          {
+            "account": "備品減価償却累計額",
+            "side": "credit",
+            "amountYen": 16000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-5-2027-q2a-01",
+        "section": "q2a",
+        "prompt": "固定資産台帳。4月1日に備品120,000円を現金で取得し、同日使用開始。決算日は翌年3月31日、定額法、耐用年数5年、残存価額0円、間接法です。取得価額、耐用年数、年間償却額、1年目の累計額、期末帳簿価額を答えてください。",
+        "lessonId": "g3-l-asset-book",
+        "explanation": "120,000÷5＝24,000円、期末は120,000－24,000＝96,000円です。",
+        "commonError": "帳簿価額からさらに取得価額を引く。",
+        "fields": [
+          {
+            "label": "取得価額",
+            "answer": 120000,
+            "points": 2
+          },
+          {
+            "label": "耐用年数",
+            "answer": 5,
+            "points": 2
+          },
+          {
+            "label": "年間償却額",
+            "answer": 24000,
+            "points": 2
+          },
+          {
+            "label": "1年目累計額",
+            "answer": 24000,
+            "points": 2
+          },
+          {
+            "label": "期末帳簿価額",
+            "answer": 96000,
+            "points": 2
+          }
+        ],
+        "scopeIds": [
+          "g3-s-asset-book",
+          "g3-s-straight"
+        ]
+      },
+      {
+        "id": "g3-m-5-2027-q2b-01",
+        "section": "q2b",
+        "prompt": "株主総会で配当20,000円と、所与の利益準備金2,000円の積立てを決定し、後日配当全額を普通預金から支払いました。決定前の繰越利益剰余金は80,000円、利益準備金は10,000円です。次の金額を答えてください。",
+        "lessonId": "g3-l-dividends",
+        "explanation": "利益剰余金は80,000－20,000－2,000＝58,000円、準備金は12,000円です。支払いで未払配当金はゼロです。",
+        "commonError": "積立てを現金支払いと誤る。",
+        "fields": [
+          {
+            "label": "決定時の繰越利益剰余金減少額",
+            "answer": 22000,
+            "points": 2
+          },
+          {
+            "label": "決定時の未払配当金",
+            "answer": 20000,
+            "points": 2
+          },
+          {
+            "label": "決定後の利益準備金残高",
+            "answer": 12000,
+            "points": 2
+          },
+          {
+            "label": "支払後の未払配当金残高",
+            "answer": 0,
+            "points": 2
+          },
+          {
+            "label": "決定後の繰越利益剰余金残高",
+            "answer": 58000,
+            "points": 2
+          }
+        ]
+      },
+      {
+        "id": "g3-m-5-2027-q3-01",
+        "section": "q3",
+        "prompt": "次の資料から8桁精算表を作成し、指定された修正記入欄・損益計算書欄・貸借対照表欄の金額を円で答えてください。該当しない側には記入しません。\n整理前残高試算表（円）：借方 現金80,000、売掛金100,000、備品100,000、給料40,000／貸方 買掛金40,000、資本金180,000、売上100,000。\n決算整理事項：備品は期首取得、耐用年数5年、残存価額0円、定額法・間接法で1年分を償却する。売掛金期末残高の2%の貸倒引当金を差額補充法で設定する。整理前引当金残高は0円。他の整理事項・税金はありません。",
+        "lessonId": "g3-l-worksheet",
+        "explanation": "償却は100,000÷5＝20,000円、引当金は100,000×2%＝2,000円。利益は100,000－40,000－20,000－2,000＝38,000円です。精算表では控除科目も独立の貸方欄に記入し、利益を損益計算書欄の借方と貸借対照表欄の貸方に記入します。損益計算書欄は各100,000円、貸借対照表欄は各280,000円です。",
+        "commonError": "貸倒引当金を売掛金から引いた金額を精算表の売掛金欄に記入する。",
+        "fields": [
+          {
+            "label": "修正記入・減価償却費・借方",
+            "answer": 20000,
+            "points": 4,
+            "lessonId": "g3-l-depr-close"
+          },
+          {
+            "label": "修正記入・備品減価償却累計額・貸方",
+            "answer": 20000,
+            "points": 4,
+            "lessonId": "g3-l-depr-close"
+          },
+          {
+            "label": "修正記入・貸倒引当金繰入・借方",
+            "answer": 2000,
+            "points": 4,
+            "lessonId": "g3-l-allowance"
+          },
+          {
+            "label": "修正記入・貸倒引当金・貸方",
+            "answer": 2000,
+            "points": 4,
+            "lessonId": "g3-l-allowance"
+          },
+          {
+            "label": "損益計算書・給料・借方",
+            "answer": 40000,
+            "points": 4
+          },
+          {
+            "label": "損益計算書・当期純利益・借方",
+            "answer": 38000,
+            "points": 3
+          },
+          {
+            "label": "貸借対照表・売掛金・借方",
+            "answer": 100000,
+            "points": 3
+          },
+          {
+            "label": "貸借対照表・貸倒引当金・貸方",
+            "answer": 2000,
+            "points": 3,
+            "lessonId": "g3-l-allowance"
+          },
+          {
+            "label": "貸借対照表・備品減価償却累計額・貸方",
+            "answer": 20000,
+            "points": 3,
+            "lessonId": "g3-l-depr-close"
+          },
+          {
+            "label": "貸借対照表・当期純利益・貸方",
+            "answer": 38000,
+            "points": 3
+          }
+        ],
+        "scopeIds": [
+          "g3-s-worksheet",
+          "g3-s-straight",
+          "g3-s-close-depr",
+          "g3-s-allowance",
+          "g3-s-close-allowance"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g3-m-6",
+    "year": 2027,
+    "title": "初見総合",
+    "questions": [
+      {
+        "id": "g3-m-6-2027-q1-01",
+        "section": "q1",
+        "prompt": "現金10,000円を普通預金口座に預け入れました。仕訳してください。",
+        "lessonId": "g3-l-deposits",
+        "explanation": "資産の内訳が現金から預金へ変わります。",
+        "commonError": "収益を計上する。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "普通預金",
+            "side": "debit",
+            "amountYen": 10000
+          },
+          {
+            "account": "現金",
+            "side": "credit",
+            "amountYen": 10000
+          }
+        ],
+        "scopeIds": [
+          "g3-s-deposits"
+        ]
+      },
+      {
+        "id": "g3-m-6-2027-q1-02",
+        "section": "q1",
+        "prompt": "水道料金4,000円が普通預金から引き落とされました。仕訳してください。",
+        "lessonId": "g3-l-operating",
+        "explanation": "費用が生じ預金が減ります。",
+        "commonError": "現金勘定を減らす。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "水道光熱費",
+            "side": "debit",
+            "amountYen": 4000
+          },
+          {
+            "account": "普通預金",
+            "side": "credit",
+            "amountYen": 4000
+          }
+        ],
+        "scopeIds": [
+          "g3-s-ordinary-expense"
+        ]
+      },
+      {
+        "id": "g3-m-6-2027-q1-03",
+        "section": "q1",
+        "prompt": "従業員の所得税預り金6,000円を普通預金から納付しました。仕訳してください。",
+        "lessonId": "g3-l-agency",
+        "explanation": "預かっていた義務を納付により消します。",
+        "commonError": "租税公課として費用計上する。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "所得税預り金",
+            "side": "debit",
+            "amountYen": 6000
+          },
+          {
+            "account": "普通預金",
+            "side": "credit",
+            "amountYen": 6000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-6-2027-q1-04",
+        "section": "q1",
+        "prompt": "期末売掛金200,000円に対して2%の貸倒引当金を設定します。整理前の貸方残高1,500円から差額補充します。仕訳してください。",
+        "lessonId": "g3-l-allowance",
+        "explanation": "必要額4,000円との差2,500円を繰り入れます。",
+        "commonError": "必要額全額を追加する。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "貸倒引当金繰入",
+            "side": "debit",
+            "amountYen": 2500
+          },
+          {
+            "account": "貸倒引当金",
+            "side": "credit",
+            "amountYen": 2500
+          }
+        ]
+      },
+      {
+        "id": "g3-m-6-2027-q1-05",
+        "section": "q1",
+        "prompt": "備品を廃棄しました。取得原価50,000円、減価償却累計額40,000円、間接法です。廃棄費用や売却代金はありません。仕訳してください。",
+        "lessonId": "g3-l-discard",
+        "explanation": "帳簿価額10,000円を除却損にします。",
+        "commonError": "取得原価全額を損失とする。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "備品減価償却累計額",
+            "side": "debit",
+            "amountYen": 40000
+          },
+          {
+            "account": "固定資産除却損",
+            "side": "debit",
+            "amountYen": 10000
+          },
+          {
+            "account": "備品",
+            "side": "credit",
+            "amountYen": 50000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-6-2027-q1-06",
+        "section": "q1",
+        "prompt": "事業用の水道料金6,000円を現金で支払いました。仕訳してください。",
+        "lessonId": "g3-l-operating",
+        "explanation": "事業に使った水道料金を費用にします。",
+        "commonError": "備品として記録する。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "水道光熱費",
+            "side": "debit",
+            "amountYen": 6000
+          },
+          {
+            "account": "現金",
+            "side": "credit",
+            "amountYen": 6000
+          }
+        ],
+        "scopeIds": [
+          "g3-s-ordinary-expense"
+        ]
+      },
+      {
+        "id": "g3-m-6-2027-q1-07",
+        "section": "q1",
+        "prompt": "株主から出資200,000円を普通預金で受け、全額を資本金としました。仕訳してください。",
+        "lessonId": "g3-l-capital",
+        "explanation": "預金と資本金が同額増えます。",
+        "commonError": "借入金とする。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "普通預金",
+            "side": "debit",
+            "amountYen": 200000
+          },
+          {
+            "account": "資本金",
+            "side": "credit",
+            "amountYen": 200000
+          }
+        ],
+        "scopeIds": [
+          "g3-s-capital"
+        ]
+      },
+      {
+        "id": "g3-m-6-2027-q1-08",
+        "section": "q1",
+        "prompt": "商品40,000円を掛けで仕入れ、自社負担の引取運賃2,000円を現金で払いました。三分法で運賃を仕入に含め、まとめて仕訳してください。",
+        "lessonId": "g3-l-freight",
+        "explanation": "商品代と引取運賃を仕入原価に含めます。",
+        "commonError": "運賃を仕入から除く。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "仕入",
+            "side": "debit",
+            "amountYen": 42000
+          },
+          {
+            "account": "買掛金",
+            "side": "credit",
+            "amountYen": 40000
+          },
+          {
+            "account": "現金",
+            "side": "credit",
+            "amountYen": 2000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-6-2027-q1-09",
+        "section": "q1",
+        "prompt": "掛けで売った商品の売掛金12,000円を普通預金で回収しました。仕訳してください。",
+        "lessonId": "g3-l-trade",
+        "explanation": "預金が増え受取権が減ります。",
+        "commonError": "再び売上を計上する。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "普通預金",
+            "side": "debit",
+            "amountYen": 12000
+          },
+          {
+            "account": "売掛金",
+            "side": "credit",
+            "amountYen": 12000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-6-2027-q1-10",
+        "section": "q1",
+        "prompt": "現金実際有高が帳簿より2,000円多く、決算日まで原因が不明です。すでに現金過不足で記録済みです。決算整理仕訳をしてください。",
+        "lessonId": "g3-l-shortage",
+        "explanation": "原因不明の超過額を雑益に振り替えます。",
+        "commonError": "雑損にする。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "現金過不足",
+            "side": "debit",
+            "amountYen": 2000
+          },
+          {
+            "account": "雑益",
+            "side": "credit",
+            "amountYen": 2000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-6-2027-q1-11",
+        "section": "q1",
+        "prompt": "売掛金30,000円の得意先が倒産しました。前期発生分であり、貸倒引当金の貸方残高は20,000円です。全額回収不能の仕訳をしてください。",
+        "lessonId": "g3-l-allow-use",
+        "explanation": "引当金を使い不足分を損失にします。",
+        "commonError": "全額を引当金で処理する。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "貸倒引当金",
+            "side": "debit",
+            "amountYen": 20000
+          },
+          {
+            "account": "貸倒損失",
+            "side": "debit",
+            "amountYen": 10000
+          },
+          {
+            "account": "売掛金",
+            "side": "credit",
+            "amountYen": 30000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-6-2027-q1-12",
+        "section": "q1",
+        "prompt": "期末に当座預金勘定が貸方残高8,000円です。当座借越契約があり、一勘定制を用いています。決算整理仕訳をしてください。",
+        "lessonId": "g3-l-overdraft-close",
+        "explanation": "貸方残高を借越の負債へ振り替えます。",
+        "commonError": "貸方残高をそのまま資産表示する。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "当座預金",
+            "side": "debit",
+            "amountYen": 8000
+          },
+          {
+            "account": "当座借越",
+            "side": "credit",
+            "amountYen": 8000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-6-2027-q1-13",
+        "section": "q1",
+        "prompt": "商品24,000円を現金で販売しました。三分法を採用し、売上原価の同時振替は行いません。仕訳してください。",
+        "lessonId": "g3-l-trade",
+        "explanation": "現金と売上を計上します。",
+        "commonError": "売掛金にする。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "現金",
+            "side": "debit",
+            "amountYen": 24000
+          },
+          {
+            "account": "売上",
+            "side": "credit",
+            "amountYen": 24000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-6-2027-q1-14",
+        "section": "q1",
+        "prompt": "決算日の9か月前に1年分の支払利息12,000円を前払いし、全額を費用に記帳しました。月割りで決算整理仕訳をしてください。",
+        "lessonId": "g3-l-deferrals",
+        "explanation": "翌期3か月分を資産に振り替えます。",
+        "commonError": "当期9か月分を振り替える。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "前払利息",
+            "side": "debit",
+            "amountYen": 3000
+          },
+          {
+            "account": "支払利息",
+            "side": "credit",
+            "amountYen": 3000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-6-2027-q1-15",
+        "section": "q1",
+        "prompt": "取得価額100,000円、期首減価償却累計額36,000円の備品を、償却率0.25の定率法・間接法で1年分償却します。仕訳してください。",
+        "lessonId": "g3-l-declining",
+        "explanation": "期首帳簿価額64,000円×0.25＝16,000円です。",
+        "commonError": "取得価額100,000円に率を掛ける。",
+        "fields": [],
+        "journal": [
+          {
+            "account": "減価償却費",
+            "side": "debit",
+            "amountYen": 16000
+          },
+          {
+            "account": "備品減価償却累計額",
+            "side": "credit",
+            "amountYen": 16000
+          }
+        ]
+      },
+      {
+        "id": "g3-m-6-2027-q2a-01",
+        "section": "q2a",
+        "prompt": "三伝票制の仕訳日計表。現金売上4,000円、掛け売上6,000円、買掛金の現金支払3,000円がありました。この3件のみを集計し、指定欄を答えてください。",
+        "lessonId": "g3-l-slip-total",
+        "explanation": "現金売上は借方現金・貸方売上、掛け売上は借方売掛金・貸方売上、買掛金支払いは借方買掛金・貸方現金です。",
+        "commonError": "現金支払を買掛金の貸方に記入する。",
+        "fields": [
+          {
+            "label": "現金の借方合計",
+            "answer": 4000,
+            "points": 2
+          },
+          {
+            "label": "現金の貸方合計",
+            "answer": 3000,
+            "points": 2
+          },
+          {
+            "label": "売掛金の借方合計",
+            "answer": 6000,
+            "points": 2
+          },
+          {
+            "label": "買掛金の借方合計",
+            "answer": 3000,
+            "points": 2
+          },
+          {
+            "label": "売上の貸方合計",
+            "answer": 10000,
+            "points": 2
+          }
+        ]
+      },
+      {
+        "id": "g3-m-6-2027-q2b-01",
+        "section": "q2b",
+        "prompt": "月初残高：現金借方10,000円、売掛金借方8,000円、資本金貸方18,000円。当月に掛け販売5,000円、売掛金回収3,000円（現金）、現金による家賃支払2,000円がありました。他の取引はありません。月末残高の各額と借方合計を答えてください。",
+        "lessonId": "g3-l-trial-change",
+        "explanation": "現金10,000＋3,000－2,000＝11,000円、売掛金8,000＋5,000－3,000＝10,000円。借方合計23,000円、貸方は資本金18,000＋売上5,000＝23,000円です。",
+        "commonError": "回収を再度売上に加える。",
+        "fields": [
+          {
+            "label": "現金の借方残高",
+            "answer": 11000,
+            "points": 2
+          },
+          {
+            "label": "売掛金の借方残高",
+            "answer": 10000,
+            "points": 2
+          },
+          {
+            "label": "支払家賃の借方残高",
+            "answer": 2000,
+            "points": 2
+          },
+          {
+            "label": "売上の貸方残高",
+            "answer": 5000,
+            "points": 2
+          },
+          {
+            "label": "借方残高合計",
+            "answer": 23000,
+            "points": 2
+          }
+        ]
+      },
+      {
+        "id": "g3-m-6-2027-q3-01",
+        "section": "q3",
+        "prompt": "次の整理前残高試算表と決算整理事項から決算整理後残高試算表を作り、指定された借方・貸方残高と合計を円で答えてください。\n整理前残高試算表（円）：借方 現金60,000、売掛金40,000、繰越商品10,000、仕入60,000、給料30,000／貸方 買掛金20,000、資本金100,000、売上80,000。\n決算整理事項：期末商品15,000円、未払給料5,000円。三分法で売上原価は仕入勘定で計算します。他の整理事項・税金はありません。損益振替はまだ行っていません。",
+        "lessonId": "g3-l-adjusted-trial",
+        "explanation": "売上原価は10,000＋60,000－15,000＝55,000円、給料は30,000＋5,000＝35,000円です。整理後の借方合計は60,000＋40,000＋15,000＋55,000＋35,000＝205,000円、貸方合計は20,000＋5,000＋100,000＋80,000＝205,000円です。損益振替前のため純損失は試算表に記入しません。",
+        "commonError": "損益振替前に当期純損失を試算表へ記入する。",
+        "fields": [
+          {
+            "label": "現金・借方残高",
+            "answer": 60000,
+            "points": 4
+          },
+          {
+            "label": "売掛金・借方残高",
+            "answer": 40000,
+            "points": 4
+          },
+          {
+            "label": "繰越商品・借方残高",
+            "answer": 15000,
+            "points": 3,
+            "lessonId": "g3-l-cost"
+          },
+          {
+            "label": "仕入・借方残高",
+            "answer": 55000,
+            "points": 3,
+            "lessonId": "g3-l-cost"
+          },
+          {
+            "label": "給料・借方残高",
+            "answer": 35000,
+            "points": 3
+          },
+          {
+            "label": "買掛金・貸方残高",
+            "answer": 20000,
+            "points": 3
+          },
+          {
+            "label": "未払給料・貸方残高",
+            "answer": 5000,
+            "points": 3,
+            "lessonId": "g3-l-accrued"
+          },
+          {
+            "label": "資本金・貸方残高",
+            "answer": 100000,
+            "points": 3
+          },
+          {
+            "label": "売上・貸方残高",
+            "answer": 80000,
+            "points": 3
+          },
+          {
+            "label": "借方残高合計",
+            "answer": 205000,
+            "points": 3
+          },
+          {
+            "label": "貸方残高合計",
+            "answer": 205000,
+            "points": 3
+          }
+        ],
+        "scopeIds": [
+          "g3-s-adjusted-trial",
+          "g3-s-close-stock",
+          "g3-s-close-accruals"
+        ]
+      }
+    ]
+  }
+]

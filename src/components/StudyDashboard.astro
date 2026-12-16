@@ -1,0 +1,74 @@
+---
+interface Props {
+  plannedCount: number;
+  lessons: { id: string; title: string; href: string }[];
+}
+const { plannedCount, lessons } = Astro.props;
+---
+<section class="study-dashboard" data-study-dashboard data-planned={plannedCount} data-pagefind-ignore>
+  <h2>読了した教材</h2>
+  <progress max={Math.max(1, lessons.length)} value="0" aria-label="公開教材の読了状況"></progress>
+  <p data-study-count></p>
+  <h2>学習を再開</h2>
+  <p data-study-resume>教材を開くと、ここから学習を再開できます。</p>
+  <h2>教材ごとの進捗</h2>
+  <ul data-study-lessons>
+    {lessons.map(({ id, title, href }) => <li data-study-id={id}><a href={href}>{title}</a> <span data-study-state>未読</span></li>)}
+  </ul>
+  <h2>保存した付箋</h2>
+  <p data-study-empty>保存した付箋はありません。</p>
+  <ul data-study-notes></ul>
+  <noscript><p>進捗と付箋を表示するにはJavaScriptを有効にしてください。</p></noscript>
+</section>
+
+<script>
+  import { readLesson } from '../lib/reading-state';
+
+  const dashboard = document.querySelector<HTMLElement>('[data-study-dashboard]');
+  if (dashboard) {
+    const render = () => {
+      let finished = 0;
+      const entries = Array.from(dashboard.querySelectorAll<HTMLElement>('[data-study-id]'));
+      const notes = dashboard.querySelector<HTMLUListElement>('[data-study-notes]')!;
+      const notesEmpty = dashboard.querySelector<HTMLElement>('[data-study-empty]')!;
+      const resume = dashboard.querySelector<HTMLElement>('[data-study-resume]')!;
+      notes.replaceChildren();
+      let latest = 0;
+      resume.textContent = '教材を開くと、ここから学習を再開できます。';
+      for (const entry of entries) {
+        const saved = readLesson(entry.dataset.studyId!);
+        const link = entry.querySelector<HTMLAnchorElement>('a')!;
+        const status = entry.querySelector<HTMLElement>('[data-study-state]')!;
+        status.textContent = saved ? (saved.completed ? '読了' : '読書中') : '未読';
+        if (!saved) continue;
+        if (saved.completed) finished++;
+        const href = (anchor: string) => link.href + (anchor ? `#${encodeURIComponent(anchor)}` : '');
+        if (saved.visitedAt >= latest) {
+          latest = saved.visitedAt;
+          const next = document.createElement('a');
+          next.href = href(saved.anchor);
+          next.textContent = `${link.textContent} · ${saved.heading}`;
+          resume.replaceChildren(next);
+        }
+        for (const [anchor, memo] of Object.entries(saved.notes)) {
+          const item = document.createElement('li');
+          const source = document.createElement('a');
+          source.href = href(anchor);
+          source.textContent = link.textContent;
+          const text = document.createElement('p');
+          text.className = 'saved-note';
+          text.textContent = memo;
+          item.append(source, text);
+          notes.append(item);
+        }
+      }
+      notesEmpty.hidden = notes.children.length > 0;
+      dashboard.querySelector<HTMLProgressElement>('progress')!.value = finished;
+      dashboard.querySelector<HTMLElement>('[data-study-count]')!.textContent =
+        `${finished}件読了 / 公開${entries.length}件（計画全体 ${dashboard.dataset.planned}件）`;
+    };
+    render();
+    window.addEventListener('storage', render);
+    window.addEventListener('pageshow', render);
+  }
+</script>

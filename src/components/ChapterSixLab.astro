@@ -1,0 +1,89 @@
+---
+import { accounts, ledgerFor, purchaseEntry } from '../lib/chapter-six';
+interface Props { mode: 'compound' | 'posting' }
+const { mode } = Astro.props;
+const yen = (value: number) => `${value.toLocaleString('ja-JP')}円`;
+const lines = purchaseEntry(20_000);
+const ledger = ledgerFor('未払金', 2);
+---
+<section class="accounting-lab" data-chapter-six={mode} aria-labelledby="chapter-six-title">
+  <h2 id="chapter-six-title">{mode === 'compound' ? '先に払う額を変えて、仕訳を比べる' : '仕訳を一つずつ元帳に移す'}</h2>
+  {mode === 'compound' ? <>
+    <p>備品の代金は60,000円です。購入時に預金で払う額と、後で払う額を比べます。</p>
+    <label for="six-paid">購入時に支払う金額（円）</label>
+    <input type="range" id="six-paid" min="0" max="60000" step="1000" value="20000" />
+    <output for="six-paid">20,000円</output>
+    <div class="table-scroll" role="region" aria-label="備品購入の仕訳" tabindex="0">
+      <table>
+        <caption>備品購入の仕訳</caption>
+        <thead><tr><th scope="col">記入する側</th><th scope="col">科目</th><th scope="col">金額</th></tr></thead>
+        <tbody data-six-rows>{lines.map(({side,account,amountYen}) => <tr><td>{side === 'debit' ? '借方' : '貸方'}</td><td>{account}</td><td>{yen(amountYen)}</td></tr>)}</tbody>
+      </table>
+    </div>
+    <p>借方合計 60,000円 ／ 貸方合計 60,000円</p>
+    <p aria-live="polite" data-six-balance>未払額 40,000円。貸方に2科目あるため複合仕訳です。</p>
+  </> : <>
+    <label for="six-account">元帳で見る科目</label>
+    <select id="six-account">{accounts.map((account) => <option selected={account === '未払金'}>{account}</option>)}</select>
+    <label for="six-step">どこまで転記するか</label>
+    <select id="six-step">
+      <option value="1">4/1 出資の受入れまで</option>
+      <option value="2" selected>4/3 備品の購入まで</option>
+      <option value="3">4/10 残りの支払いまで</option>
+    </select>
+    <div class="table-scroll" role="region" aria-label="総勘定元帳の記入" tabindex="0">
+      <table>
+        <caption data-six-caption>未払金の元帳</caption>
+        <thead><tr><th scope="col">日付</th><th scope="col">相手科目</th><th scope="col">借方</th><th scope="col">貸方</th></tr></thead>
+        <tbody data-six-rows>{ledger.rows.map(({date,opposite,side,amountYen}) => <tr><td>{date}</td><td>{opposite}</td><td>{side === 'debit' ? yen(amountYen) : ''}</td><td>{side === 'credit' ? yen(amountYen) : ''}</td></tr>)}</tbody>
+      </table>
+    </div>
+    <p aria-live="polite" data-six-balance>借方合計 0円 ／ 貸方合計 40,000円 ／ 貸方残高 40,000円</p>
+  </>}
+</section>
+
+<script>
+  import { accounts, ledgerFor, purchaseEntry } from '../lib/chapter-six';
+  const lab = document.querySelector<HTMLElement>('[data-chapter-six]');
+  if (lab) {
+    const yen = (amount: number) => `${amount.toLocaleString('ja-JP')}円`;
+    const body = lab.querySelector('tbody')!;
+    const status = lab.querySelector('[data-six-balance]')!;
+    const displayRows = (rows: string[][]) => {
+      body.replaceChildren(...rows.map((values) => {
+        const row = document.createElement('tr');
+        for (const value of values) row.insertCell().textContent = value;
+        return row;
+      }));
+    };
+    const range = lab.querySelector<HTMLInputElement>('input');
+    if (range) {
+      const update = () => {
+        const paid = range.valueAsNumber;
+        const lines = purchaseEntry(paid);
+        lab.querySelector('output')!.value = yen(paid);
+        displayRows(lines.map(({side,account,amountYen}) => [side === 'debit' ? '借方' : '貸方', account, yen(amountYen)]));
+        status.textContent = `未払額 ${yen(60_000 - paid)}。${lines.length === 3 ? '貸方に2科目あるため複合仕訳です。' : '各側が1科目の仕訳です。'}`;
+      };
+      range.addEventListener('input', update);
+      update();
+    } else {
+      const select = lab.querySelector<HTMLSelectElement>('#six-account')!;
+      const step = lab.querySelector<HTMLSelectElement>('#six-step')!;
+      const update = () => {
+        const account = accounts.find((item) => item === select.value) ?? '未払金';
+        const {rows,debit,credit,net} = ledgerFor(account, Number(step.value));
+        lab.querySelector('[data-six-caption]')!.textContent = `${account}の元帳`;
+        displayRows(rows.map(({date,opposite,side,amountYen}) => [date, opposite, side === 'debit' ? yen(amountYen) : '', side === 'credit' ? yen(amountYen) : '']));
+        status.textContent = `借方合計 ${yen(debit)} ／ 貸方合計 ${yen(credit)} ／ ${net === 0 ? '残高 0円' : `${net > 0 ? '借方' : '貸方'}残高 ${yen(Math.abs(net))}`}`;
+      };
+      select.addEventListener('change', update);
+      step.addEventListener('change', update);
+      update();
+    }
+  }
+</script>
+<style>
+  select { display: block; width: 100%; font: inherit; }
+  th, td { white-space: nowrap; }
+</style>

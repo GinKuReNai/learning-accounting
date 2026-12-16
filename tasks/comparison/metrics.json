@@ -1,0 +1,58 @@
+{
+  "dateJst": "2026-12-13",
+  "taskId": "p5-comparison",
+  "lessonId": "g3-l-returns",
+  "measurement": "codex-subagent-dispatch-to-completion-observation",
+  "candidates": [
+    {
+      "candidate": "A",
+      "model": "gpt-6-luna",
+      "initialElapsedSeconds": 55,
+      "repairElapsedSecondsByRound": [33, 35],
+      "writerElapsedSecondsPerApprovedDraft": 123,
+      "initialMachinePassed": false,
+      "finalMachinePassed": true,
+      "formalMachineChecks": 3,
+      "formalMachineFailures": 1,
+      "mandatoryContentFindings": 3,
+      "initialContentScoreAfterSyntaxRepair": 9,
+      "finalContentScore": 12,
+      "approvedComparisonDrafts": 1,
+      "inputTokens": null,
+      "outputTokens": null,
+      "cachedTokens": null
+    },
+    {
+      "candidate": "B",
+      "model": "gpt-6.1-terra",
+      "initialElapsedSeconds": 45,
+      "repairElapsedSecondsByRound": [],
+      "writerElapsedSecondsPerApprovedDraft": 45,
+      "initialMachinePassed": true,
+      "finalMachinePassed": true,
+      "formalMachineChecks": 1,
+      "formalMachineFailures": 0,
+      "mandatoryContentFindings": 0,
+      "initialContentScoreAfterSyntaxRepair": 12,
+      "finalContentScore": 12,
+      "approvedComparisonDrafts": 1,
+      "inputTokens": null,
+      "outputTokens": null,
+      "cachedTokens": null
+    }
+  ],
+  "review": {
+    "model": "gpt-6.2-sol",
+    "inputTokens": null,
+    "outputTokens": null,
+    "cachedTokens": null,
+    "perCandidateElapsedSeconds": null
+  },
+  "accountUsageSnapshots": {
+    "source": "Codex account usage limits",
+    "sharedAccount": true,
+    "before": { "fiveHourUsedPercent": 28, "weeklyUsedPercent": 4 },
+    "after": { "fiveHourUsedPercent": 39, "weeklyUsedPercent": 6 },
+    "resetBetweenSamples": false
+  }
+}

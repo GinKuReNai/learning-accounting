@@ -1,0 +1,1997 @@
+{
+  "grade": 3,
+  "editions": [
+    {
+      "year": 2026,
+      "effectiveFrom": "2026-04-01",
+      "effectiveThrough": "2027-03-31",
+      "edition": "2022年度版"
+    },
+    {
+      "year": 2027,
+      "effectiveFrom": "2027-04-01",
+      "effectiveThrough": "2028-03-31",
+      "edition": "2027年度確定版"
+    }
+  ],
+  "items": [
+    {
+      "id": "g3-s-basics-finance",
+      "title": "財産・債務・資本の基礎",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "1.1ア",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 1,
+          "section": "1.1ア",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-assets",
+        "g3-l-liabilities",
+        "g3-l-equity"
+      ]
+    },
+    {
+      "id": "g3-s-basics-income",
+      "title": "収益と費用の基礎",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "1.1イ",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 1,
+          "section": "1.1イ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-income"
+      ]
+    },
+    {
+      "id": "g3-s-basics-statements",
+      "title": "二つの財務諸表のつながり",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "1.1ウ",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 1,
+          "section": "1.1ウ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-statements"
+      ]
+    },
+    {
+      "id": "g3-s-transaction",
+      "title": "記録すべき取引とその種類",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "1.2ア",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 1,
+          "section": "1.2ア",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-transaction"
+      ]
+    },
+    {
+      "id": "g3-s-elements",
+      "title": "8要素の組み合わせ",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "1.2イ",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 1,
+          "section": "1.2イ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-elements",
+        "g3-l-equation"
+      ]
+    },
+    {
+      "id": "g3-s-account",
+      "title": "勘定の意味と種類",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "1.3ア",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 1,
+          "section": "1.3ア",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-accounts"
+      ]
+    },
+    {
+      "id": "g3-s-account-rule",
+      "title": "勘定の左右への記入ルール",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "1.3イ",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 1,
+          "section": "1.3イ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-sides",
+        "g3-l-balance"
+      ]
+    },
+    {
+      "id": "g3-s-journal",
+      "title": "仕訳の意味",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "1.3ウ",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 1,
+          "section": "1.3ウ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-journal",
+        "g3-l-compound"
+      ]
+    },
+    {
+      "id": "g3-s-journal-balance",
+      "title": "貸借の金額が等しくなる仕組み",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "1.3エ",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 1,
+          "section": "1.3エ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-journal"
+      ]
+    },
+    {
+      "id": "g3-s-main-books",
+      "title": "仕訳帳と元帳",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "1.4ア",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 1,
+          "section": "1.4ア",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-posting"
+      ]
+    },
+    {
+      "id": "g3-s-sub-books",
+      "title": "補助簿",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "1.4イ",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 1,
+          "section": "1.4イ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-books",
+        "g3-l-trade-book",
+        "g3-l-sales-book",
+        "g3-l-cash-book",
+        "g3-l-petty-book",
+        "g3-l-asset-book"
+      ]
+    },
+    {
+      "id": "g3-s-evidence",
+      "title": "取引書類",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "1.5ア",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 1,
+          "section": "1.5ア",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-evidence"
+      ]
+    },
+    {
+      "id": "g3-s-slips",
+      "title": "三伝票制",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "1.5イ",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 1,
+          "section": "1.5イ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-slips"
+      ]
+    },
+    {
+      "id": "g3-s-slip-total",
+      "title": "伝票をまとめて転記する処理",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "1.5ウ",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 1,
+          "section": "1.5ウ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-slip-total"
+      ]
+    },
+    {
+      "id": "g3-s-cash",
+      "title": "現金の範囲と取引",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "2.1ア",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 1,
+          "section": "2.1ア",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-cash"
+      ]
+    },
+    {
+      "id": "g3-s-cash-book",
+      "title": "現金出納帳",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "2.1イ",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 1,
+          "section": "2.1イ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-cash-book"
+      ]
+    },
+    {
+      "id": "g3-s-cash-difference",
+      "title": "実査差額の処理",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "2.1ウ",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 1,
+          "section": "2.1ウ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-shortage"
+      ]
+    },
+    {
+      "id": "g3-s-deposits",
+      "title": "複数口座を含む預金管理",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "2.1エ",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 1,
+          "section": "2.1エ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-deposits"
+      ]
+    },
+    {
+      "id": "g3-s-paper-check",
+      "title": "紙の小切手による決済",
+      "applicableYears": [
+        2026
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "2.1ア/エ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-checks"
+      ]
+    },
+    {
+      "id": "g3-s-bank-book",
+      "title": "当座預金出納帳",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "2.1オ",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 1,
+          "section": "2.1オ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-cash-book"
+      ]
+    },
+    {
+      "id": "g3-s-petty",
+      "title": "少額支払のための手許資金",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "2.1キ",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 1,
+          "section": "2.1キ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-petty"
+      ]
+    },
+    {
+      "id": "g3-s-petty-book",
+      "title": "小口資金の補助簿",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "2.1ク",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 1,
+          "section": "2.1ク",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-petty-book"
+      ]
+    },
+    {
+      "id": "g3-s-trade",
+      "title": "商品売買の掛代金",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "2.3ア",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 1,
+          "section": "2.3ア",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-trade"
+      ]
+    },
+    {
+      "id": "g3-s-trade-book",
+      "title": "得意先・仕入先別の補助元帳",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "2.3イ",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 1,
+          "section": "2.3イ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-trade-book"
+      ]
+    },
+    {
+      "id": "g3-s-loan",
+      "title": "貸付と借入",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "2.4ア",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 1,
+          "section": "2.4ア",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-borrow",
+        "g3-l-overdraft"
+      ]
+    },
+    {
+      "id": "g3-s-other",
+      "title": "商品売買以外の未決済額",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "2.4イ",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 1,
+          "section": "2.4イ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-other"
+      ]
+    },
+    {
+      "id": "g3-s-advances",
+      "title": "引渡前に受払した代金",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "2.4ウ",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 1,
+          "section": "2.4ウ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-advances"
+      ]
+    },
+    {
+      "id": "g3-s-agency",
+      "title": "他人の負担額の立替・預り",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "2.4オ",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 1,
+          "section": "2.4オ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-agency",
+        "g3-l-payroll"
+      ]
+    },
+    {
+      "id": "g3-s-suspense",
+      "title": "内容確定前の受払",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "2.4カ",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 1,
+          "section": "2.4カ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-unknown"
+      ]
+    },
+    {
+      "id": "g3-s-voucher",
+      "title": "他社商品券の受取・精算",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "2.4キ",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 1,
+          "section": "2.4キ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-voucher"
+      ]
+    },
+    {
+      "id": "g3-s-deposit-bond",
+      "title": "契約上の返還性のある保証金",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "2.4ク",
+          "simplified": true
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 1,
+          "section": "2.4ク",
+          "simplified": true
+        }
+      },
+      "lessonIds": [
+        "g3-l-voucher"
+      ]
+    },
+    {
+      "id": "g3-s-paper-note",
+      "title": "手形の受払と満期決済",
+      "applicableYears": [
+        2026
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "2.5ア",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-notes"
+      ]
+    },
+    {
+      "id": "g3-s-electronic",
+      "title": "電子記録による債権と債務",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "2.5エ",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 1,
+          "section": "2.3エ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-electronic"
+      ]
+    },
+    {
+      "id": "g3-s-note-book",
+      "title": "受取・支払手形の補助簿",
+      "applicableYears": [
+        2026
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "2.5オ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-note-book"
+      ]
+    },
+    {
+      "id": "g3-s-note-loan",
+      "title": "手形を用いた借入と貸付",
+      "applicableYears": [
+        2026
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "2.5カ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-note-loan"
+      ]
+    },
+    {
+      "id": "g3-s-card",
+      "title": "カード等の決済代金の受取権",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 1,
+          "section": "2.6ア",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 1,
+          "section": "2.3カ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-card"
+      ]
+    },
+    {
+      "id": "g3-s-allowance",
+      "title": "過去の実績に基づく貸倒見積り",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 2,
+          "section": "2.7ア",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 2,
+          "section": "2.5ア",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-allowance",
+        "g3-l-allow-use"
+      ]
+    },
+    {
+      "id": "g3-s-three",
+      "title": "三分法での商品売買",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 2,
+          "section": "2.9ア",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 2,
+          "section": "2.7ア",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-three",
+        "g3-l-freight"
+      ]
+    },
+    {
+      "id": "g3-s-perpetual",
+      "title": "売上を記録する際に原価も振り替える処理",
+      "applicableYears": [
+        2027
+      ],
+      "citations": {
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 2,
+          "section": "2.7イ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-perpetual"
+      ]
+    },
+    {
+      "id": "g3-s-returns",
+      "title": "売買の返品処理",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 2,
+          "section": "2.9エ",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 2,
+          "section": "2.7エ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-returns",
+        "g3-l-trade"
+      ]
+    },
+    {
+      "id": "g3-s-sales-book",
+      "title": "売買の取引明細の補助簿",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 2,
+          "section": "2.9カ",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 2,
+          "section": "2.7カ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-sales-book"
+      ]
+    },
+    {
+      "id": "g3-s-fifo",
+      "title": "商品有高帳における先入先出法",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 2,
+          "section": "2.9キ",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 2,
+          "section": "2.7キ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-inventory",
+        "g3-l-fifo"
+      ]
+    },
+    {
+      "id": "g3-s-moving",
+      "title": "商品有高帳における移動平均法",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 2,
+          "section": "2.9キ",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 2,
+          "section": "2.7キ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-inventory",
+        "g3-l-moving"
+      ]
+    },
+    {
+      "id": "g3-s-fixed",
+      "title": "有形固定資産の取得",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 2,
+          "section": "2.12ア",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 2,
+          "section": "2.10ア",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-fixed"
+      ]
+    },
+    {
+      "id": "g3-s-sale-fixed",
+      "title": "有形固定資産の売却",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 2,
+          "section": "2.12イ",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 2,
+          "section": "2.10イ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-sale-fixed"
+      ]
+    },
+    {
+      "id": "g3-s-discard",
+      "title": "有形固定資産の除却・廃棄",
+      "applicableYears": [
+        2027
+      ],
+      "citations": {
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 2,
+          "section": "2.10ウ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-discard"
+      ]
+    },
+    {
+      "id": "g3-s-straight",
+      "title": "定額法による償却と間接記帳",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 2,
+          "section": "2.12オ",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 2,
+          "section": "2.10オ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-depreciation",
+        "g3-l-depr-close"
+      ]
+    },
+    {
+      "id": "g3-s-declining",
+      "title": "簡易な定率法と間接記帳",
+      "applicableYears": [
+        2027
+      ],
+      "citations": {
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 2,
+          "section": "2.10オ",
+          "simplified": true
+        }
+      },
+      "lessonIds": [
+        "g3-l-declining"
+      ]
+    },
+    {
+      "id": "g3-s-asset-book",
+      "title": "固定資産台帳",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 2,
+          "section": "2.12ク",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 2,
+          "section": "2.10ク",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-asset-book"
+      ]
+    },
+    {
+      "id": "g3-s-service-income",
+      "title": "手数料収入・家賃収入・地代収入",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 3,
+          "section": "2.20",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 3,
+          "section": "2.18",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-service"
+      ]
+    },
+    {
+      "id": "g3-s-rent-expense",
+      "title": "家賃と地代の支出",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 3,
+          "section": "2.20",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 3,
+          "section": "2.18",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-service"
+      ]
+    },
+    {
+      "id": "g3-s-payroll",
+      "title": "給料と法定福利費",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 3,
+          "section": "2.20",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 3,
+          "section": "2.18",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-payroll"
+      ]
+    },
+    {
+      "id": "g3-s-ordinary-expense",
+      "title": "広告・旅費交通・通信・消耗品・水道光熱・雑費",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 3,
+          "section": "2.20",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 3,
+          "section": "2.18",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-operating"
+      ]
+    },
+    {
+      "id": "g3-s-interest",
+      "title": "受取利息と支払利息",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 3,
+          "section": "2.20",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 3,
+          "section": "2.18",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-borrow"
+      ]
+    },
+    {
+      "id": "g3-s-writeoff",
+      "title": "貸倒れと償却済債権の回収",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 3,
+          "section": "2.20",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 3,
+          "section": "2.18",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-bad-debt",
+        "g3-l-allow-use"
+      ]
+    },
+    {
+      "id": "g3-s-property-tax",
+      "title": "固定資産税等の支出",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 3,
+          "section": "2.21ア",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 3,
+          "section": "2.19ア",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-tax-property"
+      ]
+    },
+    {
+      "id": "g3-s-income-tax",
+      "title": "会社が負担する法人税等",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 3,
+          "section": "2.21イ",
+          "simplified": true
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 3,
+          "section": "2.19イ",
+          "simplified": true
+        }
+      },
+      "lessonIds": [
+        "g3-l-tax-profit"
+      ]
+    },
+    {
+      "id": "g3-s-consumption-tax",
+      "title": "税抜経理による消費税",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 3,
+          "section": "2.21ウ",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 3,
+          "section": "2.19ウ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-tax-sales"
+      ]
+    },
+    {
+      "id": "g3-s-trial",
+      "title": "試算表の作成と確認",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 3,
+          "section": "3.1",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 3,
+          "section": "3.1",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-trial-total",
+        "g3-l-trial-balance",
+        "g3-l-trial-change",
+        "g3-l-trial-audit"
+      ]
+    },
+    {
+      "id": "g3-s-worksheet",
+      "title": "8欄の精算表の作成",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 3,
+          "section": "3.2",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 3,
+          "section": "3.2",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-worksheet"
+      ]
+    },
+    {
+      "id": "g3-s-close-overdraft",
+      "title": "当座借越の期末振替",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 3,
+          "section": "3.3",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 3,
+          "section": "3.3",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-overdraft-close"
+      ]
+    },
+    {
+      "id": "g3-s-close-stock",
+      "title": "期末商品と売上原価の整理",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 3,
+          "section": "3.3",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 3,
+          "section": "3.3",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-stocktake",
+        "g3-l-cost"
+      ]
+    },
+    {
+      "id": "g3-s-close-allowance",
+      "title": "期末債権の貸倒見積り",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 3,
+          "section": "3.3",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 3,
+          "section": "3.3",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-allowance"
+      ]
+    },
+    {
+      "id": "g3-s-close-depr",
+      "title": "固定資産の期末償却",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 3,
+          "section": "3.3",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 3,
+          "section": "3.3",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-depr-close"
+      ]
+    },
+    {
+      "id": "g3-s-close-supplies",
+      "title": "貯蔵品の期末棚卸",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 3,
+          "section": "3.3",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 3,
+          "section": "3.3",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-supplies"
+      ]
+    },
+    {
+      "id": "g3-s-close-deferrals",
+      "title": "前払い・前受けした収益と費用の期間配分",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 3,
+          "section": "3.3",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 3,
+          "section": "3.3",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-deferrals",
+        "g3-l-reversal"
+      ]
+    },
+    {
+      "id": "g3-s-close-accruals",
+      "title": "未収・未払いの収益と費用の期間配分",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 3,
+          "section": "3.3",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 3,
+          "section": "3.3",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-accrued",
+        "g3-l-reversal"
+      ]
+    },
+    {
+      "id": "g3-s-close-monthly",
+      "title": "簡易な月次決算の処理",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 3,
+          "section": "3.3",
+          "simplified": true
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 3,
+          "section": "3.3",
+          "simplified": true
+        }
+      },
+      "lessonIds": [
+        "g3-l-monthly"
+      ]
+    },
+    {
+      "id": "g3-s-adjusted-trial",
+      "title": "整理後の残高試算表",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 3,
+          "section": "3.4",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 3,
+          "section": "3.4",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-adjusted-trial"
+      ]
+    },
+    {
+      "id": "g3-s-income-transfer",
+      "title": "収益と費用を損益へ集約",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 3,
+          "section": "3.5",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 3,
+          "section": "3.5",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-income-close"
+      ]
+    },
+    {
+      "id": "g3-s-retained-transfer",
+      "title": "当期純損益を利益剰余金へ振替",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 3,
+          "section": "3.6",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 3,
+          "section": "3.6",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-retained",
+        "g3-l-retained-close"
+      ]
+    },
+    {
+      "id": "g3-s-main-close",
+      "title": "英米式による主要簿の締切",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 3,
+          "section": "3.8ア",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 3,
+          "section": "3.8ア",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-ledger-close"
+      ]
+    },
+    {
+      "id": "g3-s-sub-close",
+      "title": "補助簿の期末締切",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 3,
+          "section": "3.8イ",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 3,
+          "section": "3.8イ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-subsidiary-close"
+      ]
+    },
+    {
+      "id": "g3-s-pl",
+      "title": "勘定式の損益計算書",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 3,
+          "section": "3.9",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 3,
+          "section": "3.9",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-profit-loss"
+      ]
+    },
+    {
+      "id": "g3-s-bs",
+      "title": "勘定式の貸借対照表",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 3,
+          "section": "3.9",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 3,
+          "section": "3.9",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-balance-sheet"
+      ]
+    },
+    {
+      "id": "g3-s-capital",
+      "title": "株式会社の設立時の払込",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 3,
+          "section": "4.1ア",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 4,
+          "section": "4.1ア",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-capital"
+      ]
+    },
+    {
+      "id": "g3-s-capital-increase",
+      "title": "株式発行による資本金の増加",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 3,
+          "section": "4.1イ",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 4,
+          "section": "4.1イ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-capital-increase"
+      ]
+    },
+    {
+      "id": "g3-s-reserve",
+      "title": "利益準備金",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 4,
+          "section": "4.3ア",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 4,
+          "section": "4.3ア",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-reserve"
+      ]
+    },
+    {
+      "id": "g3-s-retained",
+      "title": "利益剰余金のうちの繰越分",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 4,
+          "section": "4.3イ",
+          "simplified": false
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 4,
+          "section": "4.3イ",
+          "simplified": false
+        }
+      },
+      "lessonIds": [
+        "g3-l-retained",
+        "g3-l-reserve"
+      ]
+    },
+    {
+      "id": "g3-s-dividend",
+      "title": "簡易な配当の決定・支払",
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "citations": {
+        "2026": {
+          "sourceId": "syllabus-2026",
+          "page": 4,
+          "section": "4.4ア",
+          "simplified": true
+        },
+        "2027": {
+          "sourceId": "syllabus-2027",
+          "page": 4,
+          "section": "4.4ア",
+          "simplified": true
+        }
+      },
+      "lessonIds": [
+        "g3-l-dividends"
+      ]
+    }
+  ]
+}

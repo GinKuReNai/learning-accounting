@@ -1,0 +1,112 @@
+---
+import { caseEvents, financialResults, monthReport, originalSale } from '../lib/chapter-three';
+
+interface Props { mode: 'period' | 'income' | 'statements' }
+const { mode } = Astro.props;
+const yen = (value: number) => `${value.toLocaleString('ja-JP')}円`;
+const initial = monthReport('march');
+---
+<section class="accounting-lab chapter-three-lab" data-chapter-three-lab={mode} aria-labelledby="chapter-three-lab-title">
+  <h2 id="chapter-three-lab-title">{mode === 'period' ? 'どの月に起きた出来事か' : mode === 'income' ? '売価を変えて利益を比べる' : '3月末と4月末の決算書を見比べる'}</h2>
+  {mode === 'income' ? <>
+    <p>売った分の仕入額10,000円と3月分の家賃4,000円は固定です。販売代金の回収は翌月とします。</p>
+    <label for="chapter-three-sale">売価（円）</label>
+    <input type="range" id="chapter-three-sale" min="8000" max="24000" step="1000" value={originalSale} />
+    <output for="chapter-three-sale" data-sale>{yen(originalSale)}</output>
+    <p aria-live="polite">収益 <strong data-field="sales">{yen(originalSale)}</strong> − 費用 <strong data-field="expenses">{yen(financialResults(originalSale).expenses)}</strong> ＝ <span data-result-kind>利益</span> <strong data-field="profit">{yen(financialResults(originalSale).profit)}</strong></p>
+  </> : <>
+    <label for="chapter-three-month">確認する1か月</label>
+    <select id="chapter-three-month">
+      <option value="march">3月1日〜3月31日</option>
+      <option value="april">4月1日〜4月30日</option>
+    </select>
+    {mode === 'period' ? <>
+      <ol class="lab-flow" aria-label="出来事の時系列">
+        {caseEvents.map((event) => (
+          <li data-month={event.month} data-selected={event.month === 'march' ? '' : undefined}>
+            <time>{event.date}</time>
+            <small>{event.label}</small>
+            <strong data-event-state>{event.month === 'march' ? '選んだ期間内' : '選んだ期間外'}</strong>
+          </li>
+        ))}
+      </ol>
+    </> : <>
+      <p>ほかの売買・支払い・出資はありません。期間の結果と、月末時点の財産を並べて確認します。</p>
+      <div class="statement-cards" aria-live="polite">
+        <div>
+          <h3>損益計算書 <small data-period>3月の動き</small></h3>
+          <dl>
+            <div><dt>収益</dt><dd data-field="sales">{yen(initial.sales)}</dd></div>
+            <div><dt>費用</dt><dd data-field="expenses">{yen(initial.expenses)}</dd></div>
+            <div><dt>利益</dt><dd data-field="profit">{yen(initial.profit)}</dd></div>
+          </dl>
+        </div>
+        <div>
+          <h3>貸借対照表 <small data-date>3月末の状態</small></h3>
+          <dl>
+            <div><dt>資産</dt><dd data-field="assets">{yen(initial.assets)}</dd></div>
+            <div><dt>うち普通預金</dt><dd data-field="deposits">{yen(initial.deposits)}</dd></div>
+            <div><dt>うち未回収の代金</dt><dd data-field="receivable">{yen(initial.receivable)}</dd></div>
+            <div><dt>負債</dt><dd data-field="liabilities">{yen(initial.liabilities)}</dd></div>
+            <div><dt>純資産</dt><dd data-field="equity">{yen(initial.equity)}</dd></div>
+          </dl>
+        </div>
+      </div>
+      <p>月初の純資産 <strong data-field="openingEquity">{yen(initial.openingEquity)}</strong> ＋ この月の利益 <strong data-field="profit">{yen(initial.profit)}</strong> ＝ 月末の純資産 <strong data-field="equity">{yen(initial.equity)}</strong></p>
+    </>}
+  </>}
+  <noscript><p>初期状態を表示しています。条件を切り替えるにはJavaScriptを有効にしてください。</p></noscript>
+</section>
+
+<script>
+  import { financialResults, monthReport } from '../lib/chapter-three';
+  const yen = (value: number) => `${value.toLocaleString('ja-JP')}円`;
+  for (const lab of document.querySelectorAll<HTMLElement>('[data-chapter-three-lab]')) {
+    const fields = (values: Record<string, number>) => {
+      for (const target of lab.querySelectorAll<HTMLElement>('[data-field]')) {
+        target.textContent = yen(values[target.dataset.field!]);
+      }
+    };
+    const sale = lab.querySelector<HTMLInputElement>('input');
+    const month = lab.querySelector<HTMLSelectElement>('select');
+    if (sale) {
+      const update = () => {
+        const result = financialResults(sale.valueAsNumber);
+        lab.querySelector<HTMLOutputElement>('output')!.value = yen(result.sales);
+        lab.querySelector('[data-result-kind]')!.textContent = result.profit < 0 ? '差額（損失）' : '利益';
+        fields(result);
+      };
+      sale.addEventListener('input', update);
+      update();
+    } else if (month) {
+      const update = () => {
+        const value = month.value === 'april' ? 'april' : 'march';
+        if (lab.dataset.chapterThreeLab === 'period') {
+          for (const event of lab.querySelectorAll<HTMLElement>('[data-month]')) {
+            const selected = event.dataset.month === value;
+            event.toggleAttribute('data-selected', selected);
+            event.querySelector('[data-event-state]')!.textContent = selected ? '選んだ期間内' : '選んだ期間外';
+          }
+        } else {
+          const label = value === 'march' ? '3月' : '4月';
+          lab.querySelector('[data-period]')!.textContent = `${label}の動き`;
+          lab.querySelector('[data-date]')!.textContent = `${label}末の状態`;
+          fields(monthReport(value));
+        }
+      };
+      month.addEventListener('change', update);
+      update();
+    }
+  }
+</script>
+<style>
+  select { max-width: 100%; font: inherit; }
+  [data-event-state] { display: block; margin-top: .35rem; font-size: var(--sl-text-xs); }
+  .lab-flow li:not([data-selected]) { border-inline-start-color: var(--sl-color-gray-5); }
+  .statement-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: .75rem; }
+  .statement-cards > div { padding: .75rem; background: var(--sl-color-black); border-inline-start: .2rem solid var(--sl-color-accent); }
+  .statement-cards h3 { margin: 0; font-size: var(--sl-text-lg); }
+  .statement-cards small { display: block; }
+  .statement-cards dl div { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .2rem .5rem; }
+  .statement-cards dd { margin: 0; font-variant-numeric: tabular-nums; }
+</style>

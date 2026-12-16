@@ -1,0 +1,910 @@
+[
+  {
+    "id": "p3-site",
+    "dependsOn": [],
+    "role": "engineering",
+    "plannedModel": null,
+    "targetLessonIds": [],
+    "input": "specs/architecture.md",
+    "outputs": [
+      "astro.config.mjs",
+      "src/content/",
+      "src/components/",
+      "src/pages/"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p3-data",
+    "dependsOn": [
+      "p3-site"
+    ],
+    "role": "engineering",
+    "plannedModel": null,
+    "targetLessonIds": [],
+    "input": "specs/architecture.md",
+    "outputs": [
+      "src/lib/schemas.ts",
+      "src/lib/curriculum.ts",
+      "scripts/list-ready-tasks.mjs"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p3-ci",
+    "dependsOn": [
+      "p3-data"
+    ],
+    "role": "engineering",
+    "plannedModel": null,
+    "targetLessonIds": [],
+    "input": "specs/editorial.md",
+    "outputs": [
+      ".github/workflows/ci.yml",
+      "scripts/validate-site.mjs"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p4-baselines",
+    "dependsOn": [
+      "p3-ci"
+    ],
+    "role": "design",
+    "plannedModel": "gpt-6.2-sol",
+    "targetLessonIds": [
+      "g3-l-business",
+      "g3-l-equation",
+      "g3-l-journal",
+      "g3-l-depreciation",
+      "g3-l-worksheet"
+    ],
+    "input": "specs/project.md",
+    "outputs": [
+      "src/content/lessons/"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p4-review",
+    "dependsOn": [
+      "p4-baselines"
+    ],
+    "role": "review",
+    "plannedModel": "gpt-6.1-terra",
+    "targetLessonIds": [
+      "g3-l-business",
+      "g3-l-depreciation",
+      "g3-l-equation",
+      "g3-l-journal",
+      "g3-l-worksheet"
+    ],
+    "input": "specs/editorial.md",
+    "outputs": [
+      "tasks/reviews/phase-4.md"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p5-comparison",
+    "dependsOn": [
+      "p4-review"
+    ],
+    "role": "comparison",
+    "plannedModel": null,
+    "targetLessonIds": [
+      "g3-l-returns"
+    ],
+    "input": "tasks/comparison/spec.md",
+    "outputs": [
+      "tasks/comparison/results.md",
+      "tasks/comparison/metrics.json",
+      "tasks/comparison/review.md"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p6-approval",
+    "dependsOn": [
+      "p5-comparison"
+    ],
+    "role": "user",
+    "plannedModel": null,
+    "targetLessonIds": [
+      "g3-l-funding",
+      "g3-l-records"
+    ],
+    "input": "specs/production.md",
+    "outputs": [
+      "tasks/backlog.json"
+    ],
+    "state": "approved",
+    "verification": "authorized_chapter_01",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p6-chapter-01",
+    "dependsOn": [
+      "p6-approval"
+    ],
+    "role": "chapter-production",
+    "plannedModel": "gpt-6.1-terra",
+    "targetLessonIds": [
+      "g3-l-funding",
+      "g3-l-records"
+    ],
+    "input": "specs/editorial.md",
+    "outputs": [
+      "src/content/lessons/g3-l-funding.mdx",
+      "src/content/lessons/g3-l-records.mdx",
+      "tasks/reviews/phase-6-chapter-01.md"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p6-chapter-02",
+    "dependsOn": [
+      "p6-chapter-01"
+    ],
+    "role": "chapter-production",
+    "plannedModel": "gpt-6.1-terra",
+    "targetLessonIds": [
+      "g3-l-assets",
+      "g3-l-equity",
+      "g3-l-liabilities"
+    ],
+    "input": "specs/editorial.md",
+    "outputs": [
+      "src/content/lessons/g3-l-assets.mdx",
+      "src/content/lessons/g3-l-equity.mdx",
+      "src/content/lessons/g3-l-liabilities.mdx",
+      "tasks/reviews/phase-6-chapter-02.md"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p6-chapter-03",
+    "dependsOn": [
+      "p6-chapter-02"
+    ],
+    "role": "chapter-production",
+    "plannedModel": "gpt-6.1-terra",
+    "targetLessonIds": [
+      "g3-l-income",
+      "g3-l-period",
+      "g3-l-statements"
+    ],
+    "input": "specs/editorial.md",
+    "outputs": [
+      "src/content/lessons/g3-l-income.mdx",
+      "src/content/lessons/g3-l-period.mdx",
+      "src/content/lessons/g3-l-statements.mdx",
+      "tasks/reviews/phase-6-chapter-03.md"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p6-chapter-04",
+    "dependsOn": [
+      "p6-chapter-03"
+    ],
+    "role": "chapter-production",
+    "plannedModel": "gpt-6.1-terra",
+    "targetLessonIds": [
+      "g3-l-equation",
+      "g3-l-elements",
+      "g3-l-transaction"
+    ],
+    "input": "specs/editorial.md",
+    "outputs": [
+      "src/content/lessons/g3-l-equation.mdx",
+      "src/content/lessons/g3-l-elements.mdx",
+      "src/content/lessons/g3-l-transaction.mdx",
+      "tasks/reviews/phase-6-chapter-04.md"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p6-chapter-05",
+    "dependsOn": [
+      "p6-chapter-04"
+    ],
+    "role": "chapter-production",
+    "plannedModel": "gpt-6.1-terra",
+    "targetLessonIds": [
+      "g3-l-accounts",
+      "g3-l-balance",
+      "g3-l-sides"
+    ],
+    "input": "specs/editorial.md",
+    "outputs": [
+      "src/content/lessons/g3-l-accounts.mdx",
+      "src/content/lessons/g3-l-balance.mdx",
+      "src/content/lessons/g3-l-sides.mdx",
+      "tasks/reviews/phase-6-chapter-05.md"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p6-chapter-06",
+    "dependsOn": [
+      "p6-chapter-05"
+    ],
+    "role": "chapter-production",
+    "plannedModel": "gpt-6.1-terra",
+    "targetLessonIds": [
+      "g3-l-journal",
+      "g3-l-compound",
+      "g3-l-posting"
+    ],
+    "input": "specs/editorial.md",
+    "outputs": [
+      "src/content/lessons/g3-l-compound.mdx",
+      "src/content/lessons/g3-l-posting.mdx",
+      "tasks/reviews/phase-6-chapter-06.md"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p6-chapter-07",
+    "dependsOn": [
+      "p6-chapter-06"
+    ],
+    "role": "chapter-production",
+    "plannedModel": "gpt-6.1-terra",
+    "targetLessonIds": [
+      "g3-l-cash",
+      "g3-l-petty",
+      "g3-l-shortage"
+    ],
+    "input": "specs/editorial.md",
+    "outputs": [
+      "src/content/lessons/g3-l-cash.mdx",
+      "src/content/lessons/g3-l-petty.mdx",
+      "src/content/lessons/g3-l-shortage.mdx",
+      "tasks/reviews/phase-6-chapter-07.md"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p6-chapter-08",
+    "dependsOn": [
+      "p6-chapter-07"
+    ],
+    "role": "chapter-production",
+    "plannedModel": "gpt-6.1-terra",
+    "targetLessonIds": [
+      "g3-l-borrow",
+      "g3-l-checks",
+      "g3-l-deposits",
+      "g3-l-overdraft"
+    ],
+    "input": "specs/editorial.md",
+    "outputs": [
+      "src/content/lessons/g3-l-borrow.mdx",
+      "src/content/lessons/g3-l-checks.mdx",
+      "src/content/lessons/g3-l-deposits.mdx",
+      "src/content/lessons/g3-l-overdraft.mdx",
+      "tasks/reviews/phase-6-chapter-08.md"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p6-chapter-09",
+    "dependsOn": [
+      "p6-chapter-08"
+    ],
+    "role": "chapter-production",
+    "plannedModel": "gpt-6.1-terra",
+    "targetLessonIds": [
+      "g3-l-freight",
+      "g3-l-returns",
+      "g3-l-three"
+    ],
+    "input": "specs/editorial.md",
+    "outputs": [
+      "src/content/lessons/g3-l-freight.mdx",
+      "src/content/lessons/g3-l-returns.mdx",
+      "src/content/lessons/g3-l-three.mdx",
+      "tasks/reviews/phase-6-chapter-09.md"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p6-chapter-10",
+    "dependsOn": [
+      "p6-chapter-09"
+    ],
+    "role": "chapter-production",
+    "plannedModel": "gpt-6.1-terra",
+    "targetLessonIds": [
+      "g3-l-card",
+      "g3-l-electronic",
+      "g3-l-note-loan",
+      "g3-l-notes",
+      "g3-l-trade"
+    ],
+    "input": "specs/editorial.md",
+    "outputs": [
+      "src/content/lessons/g3-l-card.mdx",
+      "src/content/lessons/g3-l-electronic.mdx",
+      "src/content/lessons/g3-l-note-loan.mdx",
+      "src/content/lessons/g3-l-notes.mdx",
+      "src/content/lessons/g3-l-trade.mdx",
+      "tasks/reviews/phase-6-chapter-10.md"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p6-chapter-11",
+    "dependsOn": [
+      "p6-chapter-10"
+    ],
+    "role": "chapter-production",
+    "plannedModel": "gpt-6.1-terra",
+    "targetLessonIds": [
+      "g3-l-other",
+      "g3-l-advances",
+      "g3-l-agency",
+      "g3-l-unknown",
+      "g3-l-voucher"
+    ],
+    "input": "specs/editorial.md",
+    "outputs": [
+      "src/content/lessons/g3-l-other.mdx",
+      "src/content/lessons/g3-l-advances.mdx",
+      "src/content/lessons/g3-l-agency.mdx",
+      "src/content/lessons/g3-l-unknown.mdx",
+      "src/content/lessons/g3-l-voucher.mdx",
+      "tasks/reviews/phase-6-chapters-11-20.md"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p6-chapter-12",
+    "dependsOn": [
+      "p6-chapter-11"
+    ],
+    "role": "chapter-production",
+    "plannedModel": "gpt-6.1-terra",
+    "targetLessonIds": [
+      "g3-l-fixed",
+      "g3-l-depreciation",
+      "g3-l-sale-fixed",
+      "g3-l-declining",
+      "g3-l-discard"
+    ],
+    "input": "specs/editorial.md",
+    "outputs": [
+      "src/content/lessons/g3-l-fixed.mdx",
+      "src/content/lessons/g3-l-depreciation.mdx",
+      "src/content/lessons/g3-l-sale-fixed.mdx",
+      "src/content/lessons/g3-l-declining.mdx",
+      "src/content/lessons/g3-l-discard.mdx",
+      "tasks/reviews/phase-6-chapters-11-20.md"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p6-chapter-13",
+    "dependsOn": [
+      "p6-chapter-12"
+    ],
+    "role": "chapter-production",
+    "plannedModel": "gpt-6.1-terra",
+    "targetLessonIds": [
+      "g3-l-service",
+      "g3-l-payroll",
+      "g3-l-operating"
+    ],
+    "input": "specs/editorial.md",
+    "outputs": [
+      "src/content/lessons/g3-l-service.mdx",
+      "src/content/lessons/g3-l-payroll.mdx",
+      "src/content/lessons/g3-l-operating.mdx",
+      "tasks/reviews/phase-6-chapters-11-20.md"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p6-chapter-14",
+    "dependsOn": [
+      "p6-chapter-13"
+    ],
+    "role": "chapter-production",
+    "plannedModel": "gpt-6.1-terra",
+    "targetLessonIds": [
+      "g3-l-capital",
+      "g3-l-capital-increase",
+      "g3-l-tax-property",
+      "g3-l-tax-sales",
+      "g3-l-tax-profit"
+    ],
+    "input": "specs/editorial.md",
+    "outputs": [
+      "src/content/lessons/g3-l-capital.mdx",
+      "src/content/lessons/g3-l-capital-increase.mdx",
+      "src/content/lessons/g3-l-tax-property.mdx",
+      "src/content/lessons/g3-l-tax-sales.mdx",
+      "src/content/lessons/g3-l-tax-profit.mdx",
+      "tasks/reviews/phase-6-chapters-11-20.md"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p6-chapter-15",
+    "dependsOn": [
+      "p6-chapter-14"
+    ],
+    "role": "chapter-production",
+    "plannedModel": "gpt-6.1-terra",
+    "targetLessonIds": [
+      "g3-l-books",
+      "g3-l-cash-book",
+      "g3-l-petty-book"
+    ],
+    "input": "specs/editorial.md",
+    "outputs": [
+      "src/content/lessons/g3-l-books.mdx",
+      "src/content/lessons/g3-l-cash-book.mdx",
+      "src/content/lessons/g3-l-petty-book.mdx",
+      "tasks/reviews/phase-6-chapters-11-20.md"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p6-chapter-16",
+    "dependsOn": [
+      "p6-chapter-15"
+    ],
+    "role": "chapter-production",
+    "plannedModel": "gpt-6.1-terra",
+    "targetLessonIds": [
+      "g3-l-trade-book",
+      "g3-l-sales-book",
+      "g3-l-note-book",
+      "g3-l-asset-book"
+    ],
+    "input": "specs/editorial.md",
+    "outputs": [
+      "src/content/lessons/g3-l-trade-book.mdx",
+      "src/content/lessons/g3-l-sales-book.mdx",
+      "src/content/lessons/g3-l-note-book.mdx",
+      "src/content/lessons/g3-l-asset-book.mdx",
+      "tasks/reviews/phase-6-chapters-11-20.md"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p6-chapter-17",
+    "dependsOn": [
+      "p6-chapter-16"
+    ],
+    "role": "chapter-production",
+    "plannedModel": "gpt-6.1-terra",
+    "targetLessonIds": [
+      "g3-l-inventory",
+      "g3-l-fifo",
+      "g3-l-moving",
+      "g3-l-perpetual"
+    ],
+    "input": "specs/editorial.md",
+    "outputs": [
+      "src/content/lessons/g3-l-inventory.mdx",
+      "src/content/lessons/g3-l-fifo.mdx",
+      "src/content/lessons/g3-l-moving.mdx",
+      "src/content/lessons/g3-l-perpetual.mdx",
+      "tasks/reviews/phase-6-chapters-11-20.md"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p6-chapter-18",
+    "dependsOn": [
+      "p6-chapter-17"
+    ],
+    "role": "chapter-production",
+    "plannedModel": "gpt-6.1-terra",
+    "targetLessonIds": [
+      "g3-l-evidence",
+      "g3-l-slips",
+      "g3-l-slip-total"
+    ],
+    "input": "specs/editorial.md",
+    "outputs": [
+      "src/content/lessons/g3-l-evidence.mdx",
+      "src/content/lessons/g3-l-slips.mdx",
+      "src/content/lessons/g3-l-slip-total.mdx",
+      "tasks/reviews/phase-6-chapters-11-20.md"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p6-chapter-19",
+    "dependsOn": [
+      "p6-chapter-18"
+    ],
+    "role": "chapter-production",
+    "plannedModel": "gpt-6.1-terra",
+    "targetLessonIds": [
+      "g3-l-trial-total",
+      "g3-l-trial-balance",
+      "g3-l-trial-change",
+      "g3-l-trial-audit"
+    ],
+    "input": "specs/editorial.md",
+    "outputs": [
+      "src/content/lessons/g3-l-trial-total.mdx",
+      "src/content/lessons/g3-l-trial-balance.mdx",
+      "src/content/lessons/g3-l-trial-change.mdx",
+      "src/content/lessons/g3-l-trial-audit.mdx",
+      "tasks/reviews/phase-6-chapters-11-20.md"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p6-chapter-20",
+    "dependsOn": [
+      "p6-chapter-19"
+    ],
+    "role": "chapter-production",
+    "plannedModel": "gpt-6.1-terra",
+    "targetLessonIds": [
+      "g3-l-closing",
+      "g3-l-accrual",
+      "g3-l-monthly"
+    ],
+    "input": "specs/editorial.md",
+    "outputs": [
+      "src/content/lessons/g3-l-closing.mdx",
+      "src/content/lessons/g3-l-accrual.mdx",
+      "src/content/lessons/g3-l-monthly.mdx",
+      "tasks/reviews/phase-6-chapters-11-20.md"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p6-chapter-21",
+    "dependsOn": [
+      "p6-chapter-20"
+    ],
+    "role": "chapter-production",
+    "plannedModel": "gpt-6.1-terra",
+    "targetLessonIds": [
+      "g3-l-stocktake",
+      "g3-l-cost",
+      "g3-l-supplies"
+    ],
+    "input": "specs/editorial.md",
+    "outputs": [
+      "src/content/lessons/g3-l-stocktake.mdx",
+      "src/content/lessons/g3-l-cost.mdx",
+      "src/content/lessons/g3-l-supplies.mdx",
+      "tasks/reviews/phase-6-chapters-21-29.md"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p6-chapter-22",
+    "dependsOn": [
+      "p6-chapter-21"
+    ],
+    "role": "chapter-production",
+    "plannedModel": "gpt-6.1-terra",
+    "targetLessonIds": [
+      "g3-l-bad-debt",
+      "g3-l-allowance",
+      "g3-l-allow-use"
+    ],
+    "input": "specs/editorial.md",
+    "outputs": [
+      "src/content/lessons/g3-l-bad-debt.mdx",
+      "src/content/lessons/g3-l-allowance.mdx",
+      "src/content/lessons/g3-l-allow-use.mdx",
+      "tasks/reviews/phase-6-chapters-21-29.md"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p6-chapter-23",
+    "dependsOn": [
+      "p6-chapter-22"
+    ],
+    "role": "chapter-production",
+    "plannedModel": "gpt-6.1-terra",
+    "targetLessonIds": [
+      "g3-l-deferrals",
+      "g3-l-accrued",
+      "g3-l-reversal"
+    ],
+    "input": "specs/editorial.md",
+    "outputs": [
+      "src/content/lessons/g3-l-deferrals.mdx",
+      "src/content/lessons/g3-l-accrued.mdx",
+      "src/content/lessons/g3-l-reversal.mdx",
+      "tasks/reviews/phase-6-chapters-21-29.md"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p6-chapter-24",
+    "dependsOn": [
+      "p6-chapter-23"
+    ],
+    "role": "chapter-production",
+    "plannedModel": "gpt-6.1-terra",
+    "targetLessonIds": [
+      "g3-l-overdraft-close",
+      "g3-l-depr-close",
+      "g3-l-adjustments"
+    ],
+    "input": "specs/editorial.md",
+    "outputs": [
+      "src/content/lessons/g3-l-overdraft-close.mdx",
+      "src/content/lessons/g3-l-depr-close.mdx",
+      "src/content/lessons/g3-l-adjustments.mdx",
+      "tasks/reviews/phase-6-chapters-21-29.md"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p6-chapter-25",
+    "dependsOn": [
+      "p6-chapter-24"
+    ],
+    "role": "chapter-production",
+    "plannedModel": "gpt-6.1-terra",
+    "targetLessonIds": [
+      "g3-l-worksheet",
+      "g3-l-adjusted-trial"
+    ],
+    "input": "specs/editorial.md",
+    "outputs": [
+      "src/content/lessons/g3-l-worksheet.mdx",
+      "src/content/lessons/g3-l-adjusted-trial.mdx",
+      "tasks/reviews/phase-6-chapters-21-29.md"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p6-chapter-26",
+    "dependsOn": [
+      "p6-chapter-25"
+    ],
+    "role": "chapter-production",
+    "plannedModel": "gpt-6.1-terra",
+    "targetLessonIds": [
+      "g3-l-profit-loss",
+      "g3-l-retained",
+      "g3-l-reserve",
+      "g3-l-dividends",
+      "g3-l-balance-sheet",
+      "g3-l-reading"
+    ],
+    "input": "specs/editorial.md",
+    "outputs": [
+      "src/content/lessons/g3-l-profit-loss.mdx",
+      "src/content/lessons/g3-l-retained.mdx",
+      "src/content/lessons/g3-l-reserve.mdx",
+      "src/content/lessons/g3-l-dividends.mdx",
+      "src/content/lessons/g3-l-balance-sheet.mdx",
+      "src/content/lessons/g3-l-reading.mdx",
+      "tasks/reviews/phase-6-chapters-21-29.md"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p6-chapter-27",
+    "dependsOn": [
+      "p6-chapter-26"
+    ],
+    "role": "chapter-production",
+    "plannedModel": "gpt-6.1-terra",
+    "targetLessonIds": [
+      "g3-l-income-close",
+      "g3-l-retained-close",
+      "g3-l-ledger-close",
+      "g3-l-subsidiary-close"
+    ],
+    "input": "specs/editorial.md",
+    "outputs": [
+      "src/content/lessons/g3-l-income-close.mdx",
+      "src/content/lessons/g3-l-retained-close.mdx",
+      "src/content/lessons/g3-l-ledger-close.mdx",
+      "src/content/lessons/g3-l-subsidiary-close.mdx",
+      "tasks/reviews/phase-6-chapters-21-29.md"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p6-chapter-28",
+    "dependsOn": [
+      "p6-chapter-27"
+    ],
+    "role": "chapter-production",
+    "plannedModel": "gpt-6.1-terra",
+    "targetLessonIds": [
+      "g3-l-q1",
+      "g3-l-q2",
+      "g3-l-q3",
+      "g3-l-time"
+    ],
+    "input": "specs/editorial.md",
+    "outputs": [
+      "src/content/lessons/g3-l-q1.mdx",
+      "src/content/lessons/g3-l-q2.mdx",
+      "src/content/lessons/g3-l-q3.mdx",
+      "src/content/lessons/g3-l-time.mdx",
+      "tasks/reviews/phase-6-chapters-21-29.md"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p6-chapter-29",
+    "dependsOn": [
+      "p6-chapter-28"
+    ],
+    "role": "chapter-production",
+    "plannedModel": "gpt-6.1-terra",
+    "targetLessonIds": [
+      "g3-l-case",
+      "g3-l-mock"
+    ],
+    "input": "specs/editorial.md",
+    "outputs": [
+      "src/content/lessons/g3-l-case.mdx",
+      "src/content/lessons/g3-l-mock.mdx",
+      "tasks/reviews/phase-6-chapters-21-29.md"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p7-mock-exams",
+    "dependsOn": [
+      "p6-chapter-29"
+    ],
+    "role": "mock-production",
+    "plannedModel": "gpt-6.1-terra",
+    "targetLessonIds": [
+      "g3-l-mock"
+    ],
+    "input": "curriculum/grade-3/assessment-plan.json",
+    "outputs": [
+      "src/data/mocks-2026.json",
+      "src/data/mocks-2027.json",
+      "src/components/MockExam.astro",
+      "tasks/reviews/phase-7-mocks.md"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  },
+  {
+    "id": "p8-coverage-and-navigation",
+    "dependsOn": [
+      "p7-mock-exams"
+    ],
+    "role": "verification",
+    "plannedModel": null,
+    "targetLessonIds": [
+      "g3-l-monthly",
+      "g3-l-mock"
+    ],
+    "input": "curriculum/grade-3/coverage.json",
+    "outputs": [
+      "scripts/validate-site.mjs",
+      "tasks/reviews/phase-8.md"
+    ],
+    "state": "approved",
+    "verification": "local_passed",
+    "failureReason": null,
+    "retries": 0
+  }
+]

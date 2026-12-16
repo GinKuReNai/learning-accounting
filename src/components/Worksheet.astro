@@ -1,0 +1,44 @@
+---
+import { worksheetRows } from '../lib/schemas';
+
+interface Props { rows: unknown; caption: string }
+const { caption } = Astro.props;
+const rows = worksheetRows.parse(Astro.props.rows);
+const groups = ['残高試算表', '修正記入', '損益計算書', '貸借対照表'];
+const balances = rows.map(({ account, balance, adjustment, group }) => ({
+  account,
+  cells: [balance, adjustment, group === 'result' ? balance + adjustment : 0, group === 'position' ? balance + adjustment : 0],
+}));
+const sum = (column: number) => balances.reduce((total, row) => total + row.cells[column], 0);
+if (sum(0) || sum(1) || sum(2) + sum(3)) throw new Error('精算表の貸借が一致しません');
+const netIncome = -sum(2);
+const entries = [...balances, { account: netIncome < 0 ? '当期純損失' : '当期純利益', cells: [0, 0, netIncome, -netIncome] }];
+const amounts = (value: number) => [Math.max(value, 0), Math.max(-value, 0)];
+const totals = groups.flatMap((_, index) => entries.reduce(([debit, credit], row) => {
+  const [left, right] = amounts(row.cells[index]);
+  return [debit + left, credit + right];
+}, [0, 0]));
+const format = (value: number) => value ? value.toLocaleString('ja-JP') : '';
+---
+<div class="table-scroll worksheet" role="region" aria-label={caption} tabindex="0">
+  <table>
+    <caption>{caption}</caption>
+    <colgroup><col /></colgroup>
+    {groups.map(() => <colgroup span="2"></colgroup>)}
+    <thead>
+      <tr><th scope="col" rowspan="2">勘定科目</th>{groups.map((name) => <th scope="colgroup" colspan="2">{name}</th>)}</tr>
+      <tr>{groups.flatMap(() => [<th scope="col">借方</th>, <th scope="col">貸方</th>])}</tr>
+    </thead>
+    <tbody>
+      {entries.map(({ account, cells }) => (
+        <tr><th scope="row">{account}</th>{cells.flatMap(amounts).map((amount) => <td>{format(amount)}</td>)}</tr>
+      ))}
+    </tbody>
+    <tfoot><tr><th scope="row">合計</th>{totals.map((amount) => <td>{format(amount)}</td>)}</tr></tfoot>
+  </table>
+</div>
+<style>
+  table { display: table; }
+  th, td { white-space: nowrap; }
+  td { text-align: end; font-variant-numeric: tabular-nums; }
+</style>

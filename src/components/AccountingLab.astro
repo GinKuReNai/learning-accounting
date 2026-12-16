@@ -1,0 +1,78 @@
+---
+interface Props { scenario: 'business' | 'equation' | 'journal' | 'depreciation' | 'worksheet' }
+const { scenario } = Astro.props;
+const settings = {
+  business: ['販売と入金の時間差', '売った個数', 4, 10, '10冊を1冊100円で現金仕入れし、1冊180円で販売します。'],
+  equation: ['借入前後の会計等式', '借入額（円）', 100000, 200000, '出資による預金300,000円から始めます。'],
+  journal: ['借入と返済の仕訳', '借入額（円）', 100000, 200000, '借りた額を全額返済する場合も比べてみましょう。'],
+  depreciation: ['使った期間と帳簿価額', '使用月数', 12, 60, '取得原価60,000円、耐用年数5年、残存価額0円の定額法です。'],
+  worksheet: ['修正が利益と財産に届くまで', '翌期分の月数', 3, 6, '半年分の保険料12,000円を支払っています。月額は2,000円です。'],
+} as const;
+const [title, label, initial, max, description] = settings[scenario];
+---
+<section class="accounting-lab" data-lab={scenario} aria-labelledby="lab-title">
+  <h2 id="lab-title">{title}</h2>
+  <p>{description}</p>
+  {scenario === 'business' && (
+    <ol class="lab-flow" aria-label="取引の順番">
+      <li>仕入れ <small>商品が入り、現金が出る</small></li>
+      <li>販売 <small>商品を渡す</small></li>
+      <li>回収 <small>代金が入る</small></li>
+    </ol>
+  )}
+  {scenario === 'worksheet' && (
+    <ol class="lab-flow" aria-label="精算表に記入する順番">
+      <li>整理前 <small>保険料12,000円</small></li>
+      <li>修正 <small>翌期分を振り替える</small></li>
+      <li>振り分け <small>費用と資産へ</small></li>
+    </ol>
+  )}
+  <label for="lab-amount">{label}</label>
+  <input id="lab-amount" type="range" min={scenario === 'journal' ? 1000 : 0} max={max} step={max === 200000 ? 1000 : 1} value={initial} />
+  <output for="lab-amount" data-lab-value>{initial.toLocaleString('ja-JP')}</output>
+  {scenario === 'business' && <label class="scenario-option"><input type="checkbox" data-lab-option /> 販売代金を回収した</label>}
+  {scenario === 'journal' && <label class="scenario-option"><input type="checkbox" data-lab-option /> 借入れから全額返済に切り替える</label>}
+  {scenario === 'equation' && <p data-equation aria-live="polite"></p>}
+  <div class="lab-results" data-lab-results aria-live="polite"></div>
+  <noscript><p>シミュレーションを操作するにはJavaScriptを有効にしてください。計算例は本文でも確認できます。</p></noscript>
+</section>
+<script>
+  const money = (value: number) => `${value.toLocaleString('ja-JP')}円`;
+  for (const lab of document.querySelectorAll<HTMLElement>('[data-lab]')) {
+    const input = lab.querySelector<HTMLInputElement>('input[type="range"]')!;
+    const option = lab.querySelector<HTMLInputElement>('[data-lab-option]');
+    const output = lab.querySelector<HTMLOutputElement>('output')!;
+    const results = lab.querySelector<HTMLElement>('[data-lab-results]')!;
+    const render = () => {
+      const n = input.valueAsNumber;
+      output.value = n.toLocaleString('ja-JP');
+      const outcomes: Record<string, [string, number][]> = {
+        business: [['販売額', n * 180], ['販売分の差額', n * 80], ['仕入れからの現金増減', (option?.checked ? n * 180 : 0) - 1000]],
+        equation: [['資産', 300000 + n], ['負債', n], ['純資産', 300000]],
+        journal: option?.checked ? [['借方 · 借入金', n], ['貸方 · 普通預金', n]] : [['借方 · 普通預金', n], ['貸方 · 借入金', n]],
+        depreciation: [['取得原価', 60000], ['減価償却累計額', n * 1000], ['帳簿価額', 60000 - n * 1000]],
+        worksheet: [['貸借対照表欄 · 前払保険料', n * 2000], ['損益計算書欄 · 保険料', 12000 - n * 2000], ['当期純利益', 18000 + n * 2000]],
+      };
+      const rows = outcomes[lab.dataset.lab!] ?? [];
+      const equation = lab.querySelector('[data-equation]');
+      if (equation) equation.textContent = `資産 ${money(300000 + n)} ＝ 負債 ${money(n)} ＋ 純資産 ${money(300000)}`;
+      const max = Math.max(1, ...rows.map(([, value]) => Math.abs(value)));
+      results.replaceChildren(...rows.map(([label, value]) => {
+        const row = document.createElement('div');
+        const text = document.createElement('span');
+        const amount = document.createElement('strong');
+        const bar = document.createElement('div');
+        text.textContent = label;
+        amount.textContent = money(value);
+        bar.className = value < 0 ? 'lab-bar negative' : 'lab-bar';
+        bar.style.width = `${Math.abs(value) / max * 100}%`;
+        bar.setAttribute('aria-hidden', 'true');
+        row.append(text, amount, bar);
+        return row;
+      }));
+    };
+    input.addEventListener('input', render);
+    option?.addEventListener('change', render);
+    render();
+  }
+</script>

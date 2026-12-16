@@ -1,0 +1,10 @@
+---
+import StarlightSearch from '@astrojs/starlight/components/Search.astro';
+import { editions, editionPath } from '../lib/curriculum';
+
+const edition = editions.find(({ id }) => Astro.url.pathname.startsWith(editionPath(id)));
+---
+{edition ? <a href={editionPath(edition.id, 'search')} class:list={['edition-search', Astro.props.class]}>検索</a> : <StarlightSearch {...Astro.props} />}
+<style>
+  .edition-search { padding: 0.4rem; font-size: var(--sl-text-sm); flex-shrink: 0; white-space: nowrap; }
+</style>

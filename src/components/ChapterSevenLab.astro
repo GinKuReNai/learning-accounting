@@ -1,0 +1,86 @@
+---
+import { cashCount, pettySteps, transferCash } from '../lib/chapter-seven';
+interface Props { mode: 'cash' | 'shortage' | 'petty' }
+const { mode } = Astro.props;
+const title = {cash:'お金の置き場所を変える',shortage:'不足・過剰と処理の段階を比べる',petty:'交付から補給までをたどる'}[mode];
+const initial = mode === 'cash' ? transferCash('withdraw').entry : mode === 'shortage' ? cashCount(19400,'discovery').entry : pettySteps[0].entry;
+const yen = (n: number) => `${n.toLocaleString('ja-JP')}円`;
+---
+<section class="accounting-lab" data-chapter-seven={mode} aria-labelledby="chapter-seven-title">
+  <h2 id="chapter-seven-title">{title}</h2>
+  {mode === 'cash' && <>
+    <p>開始時は現金18,000円と普通預金50,000円です。3,000円をどちらへ移すか選びます。</p>
+    <label for="seven-input">お金を移す向き</label>
+    <select id="seven-input"><option value="withdraw">銀行から引き出す</option><option value="deposit">銀行に預け入れる</option></select>
+  </>}
+  {mode === 'shortage' && <>
+    <p>数える前の帳簿は20,000円です。判明した原因は、差額全額の記入漏れとします。</p>
+    <label for="seven-input">数えた現金</label>
+    <select id="seven-input"><option value="19400">19,400円（不足）</option><option value="20000">20,000円（一致）</option><option value="20600">20,600円（過剰）</option></select>
+    <label for="seven-stage">いつの仕訳か</label>
+    <select id="seven-stage"><option value="discovery">差額を見つけた時</option><option value="known">すでに差額を記録し、原因が分かった時</option><option value="closing">差額を記録したまま、原因不明で期末を迎えた時</option></select>
+  </>}
+  {mode === 'petty' && <>
+    <p>定額は10,000円で、担当者は通信費1,200円と旅費交通費800円を支払います。</p>
+    <label for="seven-input">作業の段階</label>
+    <select id="seven-input">{pettySteps.map(({title},index)=><option value={index}>{title}</option>)}</select>
+  </>}
+  <div class="table-scroll" role="region" aria-label="この段階の仕訳" tabindex="0">
+    <table>
+      <caption>この段階の仕訳</caption>
+      <thead><tr><th scope="col">側</th><th scope="col">科目</th><th scope="col">金額</th></tr></thead>
+      <tbody data-seven-rows>{initial.map(({side,account,amount})=><tr><td>{side==='debit'?'借方':'貸方'}</td><td>{account}</td><td>{yen(amount)}</td></tr>)}</tbody>
+    </table>
+  </div>
+  <p aria-live="polite" data-seven-result>{mode === 'cash' ? '現金21,000円 ／ 普通預金47,000円 ／ 合計68,000円' : mode === 'shortage' ? '不足600円 ／ 調整後の現金勘定19,400円' : '担当者の手元10,000円 ／ 小口現金勘定10,000円'}</p>
+</section>
+
+<script>
+  import { cashCount, pettySteps, transferCash } from '../lib/chapter-seven';
+  const lab = document.querySelector<HTMLElement>('[data-chapter-seven]');
+  if (lab) {
+    const input = lab.querySelector<HTMLSelectElement>('#seven-input')!;
+    const stage = lab.querySelector<HTMLSelectElement>('#seven-stage');
+    const body = lab.querySelector('tbody')!;
+    const result = lab.querySelector('[data-seven-result]')!;
+    const yen = (n: number) => `${n.toLocaleString('ja-JP')}円`;
+    const render = () => {
+      const state = lab.dataset.chapterSeven;
+      let entry;
+      if (state === 'cash') {
+        const row = transferCash(input.value === 'deposit' ? 'deposit' : 'withdraw');
+        entry = row.entry;
+        result.textContent = `現金${yen(row.cash)} ／ 普通預金${yen(row.bank)} ／ 合計${yen(row.cash + row.bank)}`;
+      } else if (state === 'shortage') {
+        const timing = stage?.value === 'known' ? 'known' : stage?.value === 'closing' ? 'closing' : 'discovery';
+        const row = cashCount(Number(input.value), timing);
+        entry = row.entry;
+        const diff = row.difference < 0 ? '不足' : row.difference > 0 ? '過剰' : '差額';
+        result.textContent = `${diff}${yen(Math.abs(row.difference))} ／ 調整後の現金勘定${yen(row.cash)}`;
+      } else {
+        const row = pettySteps[Number(input.value)];
+        entry = row.entry;
+        result.textContent = `担当者の手元${yen(row.actual)} ／ 小口現金勘定${yen(row.book)}`;
+      }
+      const values = entry.map(({side,account,amount}) => [side === 'debit' ? '借方' : '貸方', account, yen(amount)]);
+      body.replaceChildren();
+      if (!values.length) {
+        const cell = body.insertRow().insertCell();
+        cell.colSpan = 3;
+        cell.textContent = state === 'petty' ? '支払内容は記録し、会社の仕訳は報告時に行います。' : '仕訳はありません。';
+      } else {
+        for (const fields of values) {
+          const row = body.insertRow();
+          for (const field of fields) row.insertCell().textContent = field;
+        }
+      }
+    };
+    input.addEventListener('change', render);
+    stage?.addEventListener('change', render);
+    render();
+  }
+</script>
+<style>
+  select { display: block; width: 100%; font: inherit; }
+  th, td:not([colspan]) { white-space: nowrap; }
+</style>

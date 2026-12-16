@@ -1,0 +1,73 @@
+---
+interface Props { edition: string }
+const { edition } = Astro.props;
+const bundle = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/pagefind/pagefind.js`;
+---
+<form data-edition-search data-edition={edition} data-bundle={bundle} role="search">
+  <label for="edition-query">教材・出題範囲を検索</label>
+  <div class="search-input">
+    <input type="search" id="edition-query" name="q" required />
+    <button type="submit">検索</button>
+  </div>
+  <p data-search-status role="status"></p>
+  <ul data-search-results></ul>
+</form>
+
+<script>
+  interface Pagefind {
+    options(options: { baseUrl: string }): Promise<void>;
+    search(query: string, options: { filters: { edition: string } }): Promise<{
+      results: { data(): Promise<{ url: string; meta: { title?: string } }> }[];
+    }>;
+  }
+
+  const form = document.querySelector<HTMLFormElement>('[data-edition-search]');
+  if (form) {
+    const input = form.querySelector<HTMLInputElement>('input')!;
+    const status = form.querySelector<HTMLElement>('[data-search-status]')!;
+    const list = form.querySelector<HTMLUListElement>('[data-search-results]')!;
+    let latestSearch = 0;
+
+    const search = async () => {
+      const current = ++latestSearch;
+      const query = input.value.trim();
+      list.replaceChildren();
+      status.textContent = query ? '検索中…' : '検索語を入力してください。';
+      if (!query) return;
+
+      try {
+        const bundle = form.dataset.bundle!;
+        const index: Pagefind = await import(/* @vite-ignore */ bundle);
+        await index.options({ baseUrl: import.meta.env.BASE_URL });
+        const { results } = await index.search(query, { filters: { edition: form.dataset.edition! } });
+        const pages = await Promise.all(results.slice(0, 20).map((result) => result.data()));
+        if (current !== latestSearch) return;
+        status.textContent = results.length ? `${results.length}件（最大20件表示）` : '該当するページが見つかりませんでした。';
+        for (const page of pages) {
+          const item = document.createElement('li');
+          const link = document.createElement('a');
+          link.href = page.url;
+          link.textContent = page.meta.title ?? page.url;
+          item.append(link);
+          list.append(item);
+        }
+      } catch {
+        if (current === latestSearch) status.textContent = '検索を利用するには、ビルド済みのサイトを開いてください。';
+      }
+    };
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const url = new URL(location.href);
+      url.searchParams.set('q', input.value.trim());
+      history.replaceState(null, '', url);
+      void search();
+    });
+    input.value = new URLSearchParams(location.search).get('q') ?? '';
+    if (input.value) void search();
+  }
+</script>
+<style>
+  .search-input { display: flex; gap: 0.5rem; align-items: stretch; }
+  input { flex: 1; min-width: 0; }
+  input, button { padding: 0.5rem; font: inherit; }
+</style>

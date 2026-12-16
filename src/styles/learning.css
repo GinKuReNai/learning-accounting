@@ -1,0 +1,87 @@
+:root {
+  --sl-content-width: 48rem;
+}
+.edition-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.edition-nav a {
+  margin: 0;
+  padding: 0.45rem 0.75rem;
+  border: 1px solid var(--sl-color-gray-5);
+  border-radius: 0.4rem;
+}
+.edition-nav a[aria-current] {
+  background: var(--sl-color-accent-low);
+  border-color: var(--sl-color-accent);
+  color: var(--sl-color-white);
+  text-decoration: none;
+}
+.study-panel {
+  border: 1px solid var(--sl-color-gray-5);
+  border-radius: 0.5rem;
+  padding: 0.85rem 1rem;
+}
+.study-panel h2 {
+  font-size: var(--sl-text-lg);
+  margin: 0;
+}
+.study-panel summary { cursor: pointer; }
+.table-scroll { max-width: 100%; overflow-x: auto; }
+.table-scroll table { margin-block: 0; }
+.table-scroll caption {
+  text-align: start;
+  padding-block: 0.5rem;
+}
+.course-position { font-size: var(--sl-text-sm); color: var(--sl-color-gray-2); }
+
+.coverage-table table { min-width: 35rem; }
+.coverage-table th, .coverage-table td { min-width: 9rem; }
+
+.accounting-lab, .reading-tools, .study-dashboard {
+  padding: clamp(0.8rem, 3vw, 1.4rem);
+  border: 1px solid var(--sl-color-gray-5);
+  border-radius: 0.75rem;
+  background: var(--sl-color-gray-6);
+}
+.accounting-lab h2, .reading-tools h2, .study-dashboard h2:first-child { margin-top: 0; }
+.study-dashboard h2:not(:first-child) { margin-top: 1.65rem; }
+.accounting-lab input[type="range"] { width: min(100%, 24rem); display: block; accent-color: var(--sl-color-accent); }
+.accounting-lab output { font-weight: 700; font-variant-numeric: tabular-nums; }
+.scenario-option { display: block; }
+.lab-results > div {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: baseline;
+  gap: 0.25rem 0.75rem;
+  margin-block: 0.75rem;
+}
+.lab-bar { height: 0.5rem; grid-column: 1 / -1; background: var(--sl-color-accent); border-radius: 1rem; }
+.lab-bar.negative { background: var(--sl-color-orange); }
+.reading-tools select, .reading-tools textarea { width: 100%; font: inherit; }
+.reading-tools label { display: block; }
+.reading-tools button { padding: 0.45rem 0.7rem; font: inherit; cursor: pointer; }
+.reading-tools textarea { padding: 0.5rem; }
+.study-dashboard progress { display: block; width: 100%; accent-color: var(--sl-color-accent); }
+.study-dashboard .saved-note { white-space: pre-wrap; overflow-wrap: anywhere; }
+.lab-flow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr));
+  gap: 0.6rem;
+  padding-inline-start: 0;
+  list-style-position: inside;
+}
+.lab-flow li {
+  margin: 0;
+  padding: 0.5rem;
+  border-inline-start: 0.2rem solid var(--sl-color-accent);
+  background: var(--sl-color-black);
+}
+.lab-flow small { display: block; }
+[data-equation] {
+  padding: 0.5rem;
+  background: var(--sl-color-accent-low);
+  color: var(--sl-color-white);
+  font-weight: 700;
+}

@@ -1,0 +1,65 @@
+---
+import { appliesTo, chapters, editionPath, getLessonBodies, lessons, parts } from '../lib/curriculum';
+
+const goals: Record<string, string> = {
+  '01': '仕入れ・販売・代金回収を時系列で追い、出資・借入・売上による入金を区別する。',
+  '02': '会社が持つものと支払う義務を仕分け、財産から負債を引いて純資産を求める。',
+  '03': '月末の財産と期間中の利益を区別し、利益が純資産に反映される理由を説明する。',
+  '04': '記録すべき出来事を選び、何が増減したかを8要素と会計等式で説明する。',
+  '05': '増減を科目ごとに分け、借方・貸方を決めてT勘定から残高を求める。',
+  '06': '後払いを含む取引を仕訳し、日付順の記録を科目別の帳簿に移して残高を確認する。',
+  '07': '現金と預金を区別し、数えた現金と帳簿の差や、小口現金の補給を記録する。',
+  '08': '口座間の振替、借入・貸付の元本と利息、当座借越を記録する。',
+  '09': '商品の仕入れ・販売・送料・返品を区別し、三分法で記録する。',
+  '10': '代金を後日やり取りする売買とその決済を追い、カードや電子記録など決済方法の違いに対応する。',
+  '11': '商品の売買以外の未払い、前払い、立替え、仮払いなどを状況に応じて記録する。',
+  '12': '事業に長く使う備品や建物の取得額、使った期間の費用、売却・処分時の損益を計算する。',
+  '13': '家賃や手数料、給与、通信費などの日常の収益・費用を記録する。',
+  '14': '株式会社の設立や増資と、事業で負担する税金や消費税を区別して記録する。',
+  '15': '現金・預金・小口現金の内訳を補助簿にまとめ、科目別の帳簿と照合する。',
+  '16': '取引先ごとの受取額・支払額や、仕入・売上の明細を帳簿で追う。',
+  '17': '在庫の数量を追い、先入先出法や移動平均法で売れた商品の原価を求める。',
+  '18': '請求書や領収書などの証拠書類を読み、伝票を作って集計する。',
+  '19': '元帳を試算表に集計し、残高や貸借の差から記録を調べ直す。',
+  '20': '取引日・入出金日・期末日を比較し、どの期間の決算に含めるか判断する。',
+  '21': '期末に残った商品を求め、売れた分の原価と使い残した消耗品を区別する。',
+  '22': '代金を回収できない場合を記録し、将来回収できない見込額を計算する。',
+  '23': '先払い・後払いに関わる収益と費用を当期分と翌期分に分ける。',
+  '24': '棚卸、減価償却、回収不能の見積り、期間配分を一つの決算で組み合わせる。',
+  '25': '決算時の修正を精算表にまとめ、修正後の試算表と利益を照合する。',
+  '26': '損益計算書と貸借対照表を作り、利益とお金の動きから経営上の確認点を見つける。',
+  '27': '当期の損益を振り替え、帳簿を締め、翌期へ引き継ぐ残高を確かめる。',
+  '28': '仕訳・帳簿・決算の大問を練習し、制限時間内の解く順序と見直しを身につける。',
+  '29': '一年分の取引を決算まで通して処理し、受験年度の模試で弱点を見つける。',
+};
+
+const published = new Set((await getLessonBodies()).map(({ id }) => id));
+const numerals = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII'];
+---
+{parts.map((part, index) => (
+  <section aria-labelledby={part.id}>
+    <h3 id={part.id}>第{numerals[index]}部 {part.title}</h3>
+    <ol class="chapter-guide">
+      {chapters.filter(({ partId }) => partId === part.id).map((chapter) => {
+        const number = chapter.id.slice(-2);
+        const title = `第${Number(number)}章 ${chapter.title}`;
+        const common = lessons.filter((lesson) => lesson.chapterId === chapter.id && appliesTo(lesson.applicableYears, 'common'));
+        const first = common.find(({ id, status }) => status === 'written' && published.has(id));
+        const complete = common.length > 0 && common.every(({ id, status }) => status === 'written' && published.has(id));
+        return (
+          <li data-guide-chapter={chapter.id}>
+            <strong>{first ? <a href={editionPath('common', first.id)}>{title}</a> : title}</strong>
+            {!complete && <small>（{first ? '一部公開' : '制作予定'}）</small>}
+            <p>{goals[number]}</p>
+          </li>
+        );
+      })}
+    </ol>
+  </section>
+))}
+<style>
+  .chapter-guide { list-style: none; padding-inline-start: 0; }
+  .chapter-guide p { margin-block-start: 0.2rem; }
+  .chapter-guide li { padding-block: 0.4rem; }
+  .chapter-guide small { color: var(--sl-color-gray-2); }
+</style>

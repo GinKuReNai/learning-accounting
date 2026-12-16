@@ -1,0 +1,76 @@
+---
+import { merchandiseEntry } from '../lib/chapter-nine';
+interface Props { mode: 'three' | 'freight' | 'returns' }
+const { mode } = Astro.props;
+const initial = mode === 'freight' ? 600 : mode === 'three' ? 6 : 2;
+const title = {three:'仕入れと販売の仕訳を見比べる',freight:'同じ送料がどこに入るか比べる',returns:'返品した数量だけ記録を戻す'}[mode];
+const yen = (amount: number) => `${amount.toLocaleString('ja-JP')}円`;
+---
+<section class="accounting-lab" data-chapter-nine={mode} aria-labelledby="chapter-nine-title">
+  <h2 id="chapter-nine-title">{title}</h2>
+  <p>仕入単価は1,200円、売価は1,800円です。
+    {mode === 'freight' ? '仕入れは6個、販売は4個です。送料は青葉商店が負担します。'
+      : mode === 'returns' ? 'もとの仕入れは6個、販売は4個です。返品と返金は同じ日です。' : '代金は現金で決済します。'}
+  </p>
+  <label for="nine-transaction">青葉商店の取引</label>
+  <select id="nine-transaction">
+    <option value="buy">{mode === 'returns' ? '仕入返品' : '仕入れ'}</option>
+    <option value="sell">{mode === 'returns' ? '売上返品' : '販売'}</option>
+  </select>
+  <label for="nine-amount">{mode === 'freight' ? '送料（円）' : mode === 'returns' ? '返品する個数' : '取引する個数'}</label>
+  <input id="nine-amount" type="range" min={mode === 'freight' ? 0 : 1} max={mode === 'freight' ? 2000 : 6} step={mode === 'freight' ? 100 : 1} value={initial} />
+  <output for="nine-amount">{mode === 'freight' ? yen(initial) : `${initial}個`}</output>
+  <div class="table-scroll" role="region" aria-label="操作例の仕訳" tabindex="0">
+    <table>
+      <caption>取引に対応する仕訳</caption>
+      <thead><tr><th scope="col">側</th><th scope="col">科目</th><th scope="col">金額</th></tr></thead>
+      <tbody data-nine-rows>
+        {merchandiseEntry(mode, false, initial).rows.map(([side,account,amount]) => <tr><td>{side}</td><td>{account}</td><td>{yen(amount)}</td></tr>)}
+      </tbody>
+    </table>
+  </div>
+  <p aria-live="polite" data-nine-summary></p>
+</section>
+
+<script>
+  import { merchandiseEntry } from '../lib/chapter-nine';
+  const lab = document.querySelector<HTMLElement>('[data-chapter-nine]');
+  if (lab) {
+    const mode = lab.dataset.chapterNine === 'freight' ? 'freight' : lab.dataset.chapterNine === 'returns' ? 'returns' : 'three';
+    const select = lab.querySelector('select')!;
+    const slider = lab.querySelector('input')!;
+    const body = lab.querySelector('tbody')!;
+    const summary = lab.querySelector('[data-nine-summary]')!;
+    const yen = (amount:number) => `${amount.toLocaleString('ja-JP')}円`;
+    const update = () => {
+      const sells = select.value === 'sell';
+      if (mode !== 'freight') slider.max = sells ? '4' : '6';
+      const amount = slider.valueAsNumber;
+      const {rows, merchandise, shipping} = merchandiseEntry(mode, sells, amount);
+      lab.querySelector('output')!.value = mode === 'freight' ? yen(amount) : `${amount}個`;
+      body.replaceChildren();
+      for (const [index, [side, account, value]] of rows.entries()) {
+        if (mode === 'freight' && sells && (index === 0 || index === 2)) {
+          const section = body.insertRow();
+          const heading = document.createElement('th');
+          heading.colSpan = 3;
+          heading.textContent = index === 0 ? '商品の販売' : '発送の送料を支払う';
+          section.append(heading);
+        }
+        const row = body.insertRow();
+        for (const item of [side,account,yen(value)]) row.insertCell().textContent = item;
+      }
+      summary.textContent = mode === 'freight'
+        ? `商品代金 ${yen(merchandise)} ／ 送料 ${yen(shipping)} ／ ${sells ? '送料は発送費' : '送料は仕入に含める'}`
+        : `${mode === 'returns' ? '返品・返金の金額' : '商品代金'} ${yen(merchandise)}`;
+    };
+    select.addEventListener('change', update);
+    slider.addEventListener('input', update);
+    update();
+  }
+</script>
+<style>
+  select { display: block; width: 100%; font: inherit; }
+  th, td { white-space: nowrap; }
+  th[colspan] { background: var(--sl-color-gray-6); }
+</style>

@@ -1,0 +1,18 @@
+{
+  "checkedOn": "2026-12-13",
+  "publisher": "日本商工会議所",
+  "references": [
+    {"id":"exam-home","url":"https://www.kentei.ne.jp/bookkeeping","purpose":"試験制度と告知"},
+    {"id":"exam-3","url":"https://www.kentei.ne.jp/bookkeeping/class3/exam","purpose":"3級の科目・時間・合格基準"},
+    {"id":"edition-index","url":"https://www.kentei.ne.jp/bookkeeping/exam-list","purpose":"適用期間・年度版・今後の改定"},
+    {"id":"syllabus-2026","url":"https://www.kentei.ne.jp/wp/wp-content/uploads/2024/12/shogyouboki_kubun.pdf","purpose":"2026年度の3級欄。2022年度版"},
+    {"id":"syllabus-2027","url":"https://www.kentei.ne.jp/wp/wp-content/uploads/2014/10/2027kubunhyo_fixed.pdf","purpose":"2027年度の3級欄。2026年7月31日確定版"},
+    {"id":"accounts-2026","url":"https://www.kentei.ne.jp/wp/wp-content/uploads/2021/12/2022_kamoku.pdf","purpose":"2026年度の標準・許容勘定科目"},
+    {"id":"accounts-2027","url":"https://www.kentei.ne.jp/wp/wp-content/uploads/2014/10/2027kamokuhyo_fixed.pdf","purpose":"2027年度の標準・許容勘定科目"},
+    {"id":"revision-2027","url":"https://www.kentei.ne.jp/wp/wp-content/uploads/2014/10/2027_kaitei_shushi_fixed.pdf","purpose":"2027年度の改定理由・処理例・級別の限定"},
+    {"id":"sample-index","url":"https://www.kentei.ne.jp/bookkeeping/sample","purpose":"サンプルの著作権と公式掲載先"},
+    {"id":"sample-3","url":"https://www.kentei.ne.jp/bookkeeping/sample/sample_3","purpose":"3級の出題形式。サンプル5の第1〜3問の問題PDFを確認"},
+    {"id":"schedule-2026","url":"https://www.kentei.ne.jp/calendar_2026","purpose":"2026年度の統一試験とネット試験施行休止"},
+    {"id":"schedule-2027","url":"https://www.kentei.ne.jp/calendar_2027","purpose":"2027年度の統一試験とネット試験施行休止"}
+  ]
+}

@@ -1,0 +1,11 @@
+---
+import { editions, editionPath } from '../lib/curriculum';
+
+interface Props { edition: string; pageByEdition?: Record<string, string> }
+const { edition, pageByEdition = {} } = Astro.props;
+---
+<nav class="edition-nav" aria-label="受験年度">
+  {editions.map(({ id, label }) => (
+    <a href={editionPath(id, pageByEdition[id])} aria-current={id === edition ? 'true' : undefined}>{label}</a>
+  ))}
+</nav>

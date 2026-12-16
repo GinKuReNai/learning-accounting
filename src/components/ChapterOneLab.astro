@@ -1,0 +1,107 @@
+---
+import { fundingPosition, invoicePosition } from '../lib/chapter-one';
+
+interface Props { scenario: 'funding' | 'records' }
+const { scenario } = Astro.props;
+const funding = fundingPosition(100000, false);
+const records = invoicePosition('pending');
+const yen = (value: number) => `${value.toLocaleString('ja-JP')}円`;
+---
+<section class="accounting-lab" data-chapter-one-lab={scenario} aria-labelledby="lab-title">
+  {scenario === 'funding' ? <>
+    <h2 id="lab-title">借りた額と返す額を比べる</h2>
+    <p>出資300,000円を受けた後、銀行から借りる金額を変えてみましょう。ここでは利息や他の支払いを考えません。</p>
+    <ol class="lab-flow" aria-label="資金を用意して返す流れ">
+      <li>出資を受ける<small>会社に30万円が入る</small></li>
+      <li>銀行から借りる<small>手元と返済予定額が増える</small></li>
+      <li>銀行へ返す<small>手元と返済予定額が減る</small></li>
+    </ol>
+    <label for="loan-amount">借りる金額（円）</label>
+    <input id="loan-amount" type="range" min="0" max="200000" step="10000" value="100000" />
+    <output for="loan-amount" data-value>100,000</output>
+    <label class="scenario-option"><input type="checkbox" data-repay /> 借りた額を全額返した後を見る</label>
+    <dl class="scenario-cards" aria-live="polite">
+      <div><dt>会社にあるお金</dt><dd data-cash>{yen(funding.cash)}</dd></div>
+      <div><dt>今後返す元のお金</dt><dd data-owed>{yen(funding.owed)}</dd></div>
+      <div><dt>銀行に返した金額</dt><dd data-paid>{yen(funding.paid)}</dd></div>
+    </dl>
+  </> : <>
+    <h2 id="lab-title">入金2,500円をどの販売に対応させるか</h2>
+    <p>A01はすでに1,500円を受け取っています。新たな入金2,500円の販売番号を確認できた場合と、確認できていない場合を比べましょう。</p>
+    <ol class="lab-flow" aria-label="販売から照合までの流れ">
+      <li>販売を記録<small>番号と代金を控える</small></li>
+      <li>入金を記録<small>金額と名義を確認する</small></li>
+      <li>照合する<small>対応先ごとに残りを求める</small></li>
+    </ol>
+    <label for="payment-match">新しい入金の対応先</label>
+    <select id="payment-match">
+      <option value="pending">確認中</option>
+      <option value="A01">A01</option>
+      <option value="A02">A02</option>
+    </select>
+    <div class="table-scroll" role="region" aria-label="販売番号別の回収状況" tabindex="0">
+      <table>
+        <caption>販売ごとに確認できた入金と残りの金額</caption>
+        <thead><tr><th scope="col">販売番号</th><th scope="col">回収確認額</th><th scope="col">回収確認後の残り</th></tr></thead>
+        <tbody>{records.balances.map(({id,collected,outstanding}) => <tr data-invoice={id}>
+          <th scope="row">{id}</th><td data-collected>{yen(collected)}</td><td data-outstanding>{yen(outstanding)}</td>
+        </tr>)}</tbody>
+      </table>
+    </div>
+    <p aria-live="polite">対応先を確認できていない入金 <strong data-pending>{yen(records.pending)}</strong></p>
+  </>}
+  <noscript><p>JavaScriptを有効にすると条件を変更できます。初期状態の結果はこの欄に表示しています。</p></noscript>
+</section>
+
+<script>
+  import { fundingPosition, invoicePosition } from '../lib/chapter-one';
+
+  const yen = (value: number) => `${value.toLocaleString('ja-JP')}円`;
+  for (const lab of document.querySelectorAll<HTMLElement>('[data-chapter-one-lab]')) {
+    const show = (selector: string, value: number) => {
+      lab.querySelector<HTMLElement>(selector)!.textContent = yen(value);
+    };
+    if (lab.dataset.chapterOneLab === 'funding') {
+      const range = lab.querySelector<HTMLInputElement>('input[type=range]')!;
+      const repay = lab.querySelector<HTMLInputElement>('[data-repay]')!;
+      const update = () => {
+        const {cash, owed, paid} = fundingPosition(range.valueAsNumber, repay.checked);
+        lab.querySelector<HTMLOutputElement>('[data-value]')!.value = range.valueAsNumber.toLocaleString('ja-JP');
+        show('[data-cash]', cash);
+        show('[data-owed]', owed);
+        show('[data-paid]', paid);
+      };
+      range.addEventListener('input', update);
+      repay.addEventListener('change', update);
+      update();
+    } else {
+      const select = lab.querySelector<HTMLSelectElement>('select')!;
+      const update = () => {
+        const destination = select.value === 'A01' || select.value === 'A02' ? select.value : 'pending';
+        const { balances, pending } = invoicePosition(destination);
+        for (const {id, collected, outstanding} of balances) {
+          show(`[data-invoice="${id}"] [data-collected]`, collected);
+          show(`[data-invoice="${id}"] [data-outstanding]`, outstanding);
+        }
+        show('[data-pending]', pending);
+      };
+      select.addEventListener('change', update);
+      update();
+    }
+  }
+</script>
+
+<style>
+  .scenario-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+    gap: 0.65rem;
+  }
+  .scenario-cards div {
+    border-inline-start: 0.2rem solid var(--sl-color-accent);
+    background: var(--sl-color-black);
+    padding: 0.65rem;
+  }
+  .scenario-cards dd { margin-inline-start: 0; font-weight: bold; font-variant-numeric: tabular-nums; }
+  select { max-width: 100%; font: inherit; }
+</style>

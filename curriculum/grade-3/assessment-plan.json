@@ -1,0 +1,7582 @@
+{
+  "exercises": [
+    {
+      "id": "g3-e-business-basic",
+      "lessonId": "g3-l-business",
+      "objectiveId": "g3-o-business",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "仕入れ・販売・代金回収を時系列に並べ、売価と仕入額の差を計算できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-business-apply",
+      "lessonId": "g3-l-business",
+      "objectiveId": "g3-o-business",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。仕入れ・販売・代金回収を時系列に並べ、売価と仕入額の差を計算できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-funding-basic",
+      "lessonId": "g3-l-funding",
+      "objectiveId": "g3-o-funding",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "同額の出資と借入について、資金の流入と返済義務の有無を説明できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-funding-apply",
+      "lessonId": "g3-l-funding",
+      "objectiveId": "g3-o-funding",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。同額の出資と借入について、資金の流入と返済義務の有無を説明できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-records-basic",
+      "lessonId": "g3-l-records",
+      "objectiveId": "g3-o-records",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "販売・回収の記録から、二重請求や未回収を調べる方法を説明できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-records-apply",
+      "lessonId": "g3-l-records",
+      "objectiveId": "g3-o-records",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。販売・回収の記録から、二重請求や未回収を調べる方法を説明できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-assets-basic",
+      "lessonId": "g3-l-assets",
+      "objectiveId": "g3-o-assets",
+      "scopeIds": [
+        "g3-s-basics-finance"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "店の現金・商品・未回収代金を資産として見分けられます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-assets-apply",
+      "lessonId": "g3-l-assets",
+      "objectiveId": "g3-o-assets",
+      "scopeIds": [
+        "g3-s-basics-finance"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。店の現金・商品・未回収代金を資産として見分けられます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-liabilities-basic",
+      "lessonId": "g3-l-liabilities",
+      "objectiveId": "g3-o-liabilities",
+      "scopeIds": [
+        "g3-s-basics-finance"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "借入と未払の代金を負債に分類し、支払期限の意味を説明できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-liabilities-apply",
+      "lessonId": "g3-l-liabilities",
+      "objectiveId": "g3-o-liabilities",
+      "scopeIds": [
+        "g3-s-basics-finance"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。借入と未払の代金を負債に分類し、支払期限の意味を説明できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-equity-basic",
+      "lessonId": "g3-l-equity",
+      "objectiveId": "g3-o-equity",
+      "scopeIds": [
+        "g3-s-basics-finance"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "出資と借入の例から純資産を求め、純資産と資本金を区別できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-equity-apply",
+      "lessonId": "g3-l-equity",
+      "objectiveId": "g3-o-equity",
+      "scopeIds": [
+        "g3-s-basics-finance"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。出資と借入の例から純資産を求め、純資産と資本金を区別できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-period-basic",
+      "lessonId": "g3-l-period",
+      "objectiveId": "g3-o-period",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "期首・期末と期間中に起こった取引を時間軸上で識別できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-period-apply",
+      "lessonId": "g3-l-period",
+      "objectiveId": "g3-o-period",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。期首・期末と期間中に起こった取引を時間軸上で識別できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-income-basic",
+      "lessonId": "g3-l-income",
+      "objectiveId": "g3-o-income",
+      "scopeIds": [
+        "g3-s-basics-income"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "出資・借入・販売・家賃から収益と費用を選び、期間の利益を求められます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-income-apply",
+      "lessonId": "g3-l-income",
+      "objectiveId": "g3-o-income",
+      "scopeIds": [
+        "g3-s-basics-income"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。出資・借入・販売・家賃から収益と費用を選び、期間の利益を求められます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-statements-basic",
+      "lessonId": "g3-l-statements",
+      "objectiveId": "g3-o-statements",
+      "scopeIds": [
+        "g3-s-basics-statements"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "二つの表の時間軸を区別し、利益が純資産に反映されることを説明できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-statements-apply",
+      "lessonId": "g3-l-statements",
+      "objectiveId": "g3-o-statements",
+      "scopeIds": [
+        "g3-s-basics-statements"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。二つの表の時間軸を区別し、利益が純資産に反映されることを説明できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-equation-basic",
+      "lessonId": "g3-l-equation",
+      "objectiveId": "g3-o-equation",
+      "scopeIds": [
+        "g3-s-elements"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "取引の前後で会計等式が保たれることを金額で説明できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-equation-apply",
+      "lessonId": "g3-l-equation",
+      "objectiveId": "g3-o-equation",
+      "scopeIds": [
+        "g3-s-elements"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。取引の前後で会計等式が保たれることを金額で説明できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-transaction-basic",
+      "lessonId": "g3-l-transaction",
+      "objectiveId": "g3-o-transaction",
+      "scopeIds": [
+        "g3-s-transaction"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "見積り・契約・引渡し・支払いの例で、記録する出来事を判定できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-transaction-apply",
+      "lessonId": "g3-l-transaction",
+      "objectiveId": "g3-o-transaction",
+      "scopeIds": [
+        "g3-s-transaction"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。見積り・契約・引渡し・支払いの例で、記録する出来事を判定できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-elements-basic",
+      "lessonId": "g3-l-elements",
+      "objectiveId": "g3-o-elements",
+      "scopeIds": [
+        "g3-s-elements"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "取引を要素の組み合わせに分け、収益・費用の取消しも整理できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-elements-apply",
+      "lessonId": "g3-l-elements",
+      "objectiveId": "g3-o-elements",
+      "scopeIds": [
+        "g3-s-elements"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。取引を要素の組み合わせに分け、収益・費用の取消しも整理できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-accounts-basic",
+      "lessonId": "g3-l-accounts",
+      "objectiveId": "g3-o-accounts",
+      "scopeIds": [
+        "g3-s-account"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "取引に含まれる増減を適切な種類の勘定に割り当てられます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-accounts-apply",
+      "lessonId": "g3-l-accounts",
+      "objectiveId": "g3-o-accounts",
+      "scopeIds": [
+        "g3-s-account"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。取引に含まれる増減を適切な種類の勘定に割り当てられます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-sides-basic",
+      "lessonId": "g3-l-sides",
+      "objectiveId": "g3-o-sides",
+      "scopeIds": [
+        "g3-s-account-rule"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "会計等式から各種類の勘定の増加を記入する側を導けます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-sides-apply",
+      "lessonId": "g3-l-sides",
+      "objectiveId": "g3-o-sides",
+      "scopeIds": [
+        "g3-s-account-rule"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。会計等式から各種類の勘定の増加を記入する側を導けます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-balance-basic",
+      "lessonId": "g3-l-balance",
+      "objectiveId": "g3-o-balance",
+      "scopeIds": [
+        "g3-s-account-rule"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "T勘定に増減を書き、残高の側と金額を求められます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-balance-apply",
+      "lessonId": "g3-l-balance",
+      "objectiveId": "g3-o-balance",
+      "scopeIds": [
+        "g3-s-account-rule"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。T勘定に増減を書き、残高の側と金額を求められます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-journal-basic",
+      "lessonId": "g3-l-journal",
+      "objectiveId": "g3-o-journal",
+      "scopeIds": [
+        "g3-s-journal",
+        "g3-s-journal-balance"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "取引を分解して仕訳し、左右の合計を検算できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-journal-apply",
+      "lessonId": "g3-l-journal",
+      "objectiveId": "g3-o-journal",
+      "scopeIds": [
+        "g3-s-journal",
+        "g3-s-journal-balance"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。取引を分解して仕訳し、左右の合計を検算できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-compound-basic",
+      "lessonId": "g3-l-compound",
+      "objectiveId": "g3-o-compound",
+      "scopeIds": [
+        "g3-s-journal"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "一部を即払いし残りを後払いする取引を一つの仕訳にできます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-compound-apply",
+      "lessonId": "g3-l-compound",
+      "objectiveId": "g3-o-compound",
+      "scopeIds": [
+        "g3-s-journal"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。一部を即払いし残りを後払いする取引を一つの仕訳にできます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-posting-basic",
+      "lessonId": "g3-l-posting",
+      "objectiveId": "g3-o-posting",
+      "scopeIds": [
+        "g3-s-main-books"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "仕訳帳から元帳へ相手科目と金額を転記し、残高を再計算できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-posting-apply",
+      "lessonId": "g3-l-posting",
+      "objectiveId": "g3-o-posting",
+      "scopeIds": [
+        "g3-s-main-books"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。仕訳帳から元帳へ相手科目と金額を転記し、残高を再計算できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-cash-basic",
+      "lessonId": "g3-l-cash",
+      "objectiveId": "g3-o-cash",
+      "scopeIds": [
+        "g3-s-cash"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "手許資金を区分して現金取引を仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-cash-apply",
+      "lessonId": "g3-l-cash",
+      "objectiveId": "g3-o-cash",
+      "scopeIds": [
+        "g3-s-cash"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。手許資金を区分して現金取引を仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-shortage-basic",
+      "lessonId": "g3-l-shortage",
+      "objectiveId": "g3-o-shortage",
+      "scopeIds": [
+        "g3-s-cash-difference"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "帳簿を実査額に合わせ、原因判明時と期末の処理を選べます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-shortage-apply",
+      "lessonId": "g3-l-shortage",
+      "objectiveId": "g3-o-shortage",
+      "scopeIds": [
+        "g3-s-cash-difference"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。帳簿を実査額に合わせ、原因判明時と期末の処理を選べます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-petty-basic",
+      "lessonId": "g3-l-petty",
+      "objectiveId": "g3-o-petty",
+      "scopeIds": [
+        "g3-s-petty"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "定額資金前渡の交付・報告・補給を仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-petty-apply",
+      "lessonId": "g3-l-petty",
+      "objectiveId": "g3-o-petty",
+      "scopeIds": [
+        "g3-s-petty"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。定額資金前渡の交付・報告・補給を仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-deposits-basic",
+      "lessonId": "g3-l-deposits",
+      "objectiveId": "g3-o-deposits",
+      "scopeIds": [
+        "g3-s-deposits"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "普通・当座・定期預金を区別し、口座間振替を仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-deposits-apply",
+      "lessonId": "g3-l-deposits",
+      "objectiveId": "g3-o-deposits",
+      "scopeIds": [
+        "g3-s-deposits"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。普通・当座・定期預金を区別し、口座間振替を仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-checks-basic",
+      "lessonId": "g3-l-checks",
+      "objectiveId": "g3-o-checks",
+      "scopeIds": [
+        "g3-s-paper-check"
+      ],
+      "applicableYears": [
+        2026
+      ],
+      "difficulty": "basic",
+      "assessment": "自己振出と他人振出を区別し、受取・振出・預入を仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-checks-apply",
+      "lessonId": "g3-l-checks",
+      "objectiveId": "g3-o-checks",
+      "scopeIds": [
+        "g3-s-paper-check"
+      ],
+      "applicableYears": [
+        2026
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。自己振出と他人振出を区別し、受取・振出・預入を仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-borrow-basic",
+      "lessonId": "g3-l-borrow",
+      "objectiveId": "g3-o-borrow",
+      "scopeIds": [
+        "g3-s-loan",
+        "g3-s-interest"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "元本と利息を分けて借入・貸付・返済・回収を仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-borrow-apply",
+      "lessonId": "g3-l-borrow",
+      "objectiveId": "g3-o-borrow",
+      "scopeIds": [
+        "g3-s-loan",
+        "g3-s-interest"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。元本と利息を分けて借入・貸付・返済・回収を仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-overdraft-basic",
+      "lessonId": "g3-l-overdraft",
+      "objectiveId": "g3-o-overdraft",
+      "scopeIds": [
+        "g3-s-loan"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "残高超過額を特定し、問題指定の方法で記録できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-overdraft-apply",
+      "lessonId": "g3-l-overdraft",
+      "objectiveId": "g3-o-overdraft",
+      "scopeIds": [
+        "g3-s-loan"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。残高超過額を特定し、問題指定の方法で記録できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-three-basic",
+      "lessonId": "g3-l-three",
+      "objectiveId": "g3-o-three",
+      "scopeIds": [
+        "g3-s-three"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "現金や預金で行う仕入と販売を記録し、売価と原価を区別できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-three-apply",
+      "lessonId": "g3-l-three",
+      "objectiveId": "g3-o-three",
+      "scopeIds": [
+        "g3-s-three"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。現金や預金で行う仕入と販売を記録し、売価と原価を区別できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-freight-basic",
+      "lessonId": "g3-l-freight",
+      "objectiveId": "g3-o-freight",
+      "scopeIds": [
+        "g3-s-three"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "自己負担の仕入諸掛・販売費を仕訳し、商品原価への影響を説明できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-freight-apply",
+      "lessonId": "g3-l-freight",
+      "objectiveId": "g3-o-freight",
+      "scopeIds": [
+        "g3-s-three"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。自己負担の仕入諸掛・販売費を仕訳し、商品原価への影響を説明できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-returns-basic",
+      "lessonId": "g3-l-returns",
+      "objectiveId": "g3-o-returns",
+      "scopeIds": [
+        "g3-s-returns"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "元の取引と対応させ、返金を伴う返品を仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-returns-apply",
+      "lessonId": "g3-l-returns",
+      "objectiveId": "g3-o-returns",
+      "scopeIds": [
+        "g3-s-returns"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。元の取引と対応させ、返金を伴う返品を仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-trade-basic",
+      "lessonId": "g3-l-trade",
+      "objectiveId": "g3-o-trade",
+      "scopeIds": [
+        "g3-s-trade",
+        "g3-s-returns"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "掛での仕入・売上・返品・決済を仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-trade-apply",
+      "lessonId": "g3-l-trade",
+      "objectiveId": "g3-o-trade",
+      "scopeIds": [
+        "g3-s-trade",
+        "g3-s-returns"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。掛での仕入・売上・返品・決済を仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-card-basic",
+      "lessonId": "g3-l-card",
+      "objectiveId": "g3-o-card",
+      "scopeIds": [
+        "g3-s-card"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "手数料の計上時点に従って販売と入金を仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-card-apply",
+      "lessonId": "g3-l-card",
+      "objectiveId": "g3-o-card",
+      "scopeIds": [
+        "g3-s-card"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。手数料の計上時点に従って販売と入金を仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-electronic-basic",
+      "lessonId": "g3-l-electronic",
+      "objectiveId": "g3-o-electronic",
+      "scopeIds": [
+        "g3-s-electronic"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "掛代金からの切替えと期日の決済を当事者ごとに仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-electronic-apply",
+      "lessonId": "g3-l-electronic",
+      "objectiveId": "g3-o-electronic",
+      "scopeIds": [
+        "g3-s-electronic"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。掛代金からの切替えと期日の決済を当事者ごとに仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-notes-basic",
+      "lessonId": "g3-l-notes",
+      "objectiveId": "g3-o-notes",
+      "scopeIds": [
+        "g3-s-paper-note"
+      ],
+      "applicableYears": [
+        2026
+      ],
+      "difficulty": "basic",
+      "assessment": "振出側・受取側で手形への切替えと満期決済を仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-notes-apply",
+      "lessonId": "g3-l-notes",
+      "objectiveId": "g3-o-notes",
+      "scopeIds": [
+        "g3-s-paper-note"
+      ],
+      "applicableYears": [
+        2026
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。振出側・受取側で手形への切替えと満期決済を仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-note-loan-basic",
+      "lessonId": "g3-l-note-loan",
+      "objectiveId": "g3-o-note-loan",
+      "scopeIds": [
+        "g3-s-note-loan"
+      ],
+      "applicableYears": [
+        2026
+      ],
+      "difficulty": "basic",
+      "assessment": "商品代金の手形と区別し、貸付・借入と期日決済を仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-note-loan-apply",
+      "lessonId": "g3-l-note-loan",
+      "objectiveId": "g3-o-note-loan",
+      "scopeIds": [
+        "g3-s-note-loan"
+      ],
+      "applicableYears": [
+        2026
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。商品代金の手形と区別し、貸付・借入と期日決済を仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-other-basic",
+      "lessonId": "g3-l-other",
+      "objectiveId": "g3-o-other",
+      "scopeIds": [
+        "g3-s-other"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "商品以外の物品の購入・売却で掛代金と区別して記録できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-other-apply",
+      "lessonId": "g3-l-other",
+      "objectiveId": "g3-o-other",
+      "scopeIds": [
+        "g3-s-other"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。商品以外の物品の購入・売却で掛代金と区別して記録できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-advances-basic",
+      "lessonId": "g3-l-advances",
+      "objectiveId": "g3-o-advances",
+      "scopeIds": [
+        "g3-s-advances"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "手付け時と引渡し時に分け、残額を計算して仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-advances-apply",
+      "lessonId": "g3-l-advances",
+      "objectiveId": "g3-o-advances",
+      "scopeIds": [
+        "g3-s-advances"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。手付け時と引渡し時に分け、残額を計算して仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-agency-basic",
+      "lessonId": "g3-l-agency",
+      "objectiveId": "g3-o-agency",
+      "scopeIds": [
+        "g3-s-agency"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "送料の立替と一時預りを当事者の視点で仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-agency-apply",
+      "lessonId": "g3-l-agency",
+      "objectiveId": "g3-o-agency",
+      "scopeIds": [
+        "g3-s-agency"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。送料の立替と一時預りを当事者の視点で仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-unknown-basic",
+      "lessonId": "g3-l-unknown",
+      "objectiveId": "g3-o-unknown",
+      "scopeIds": [
+        "g3-s-suspense"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "出張仮払いや原因不明の入金を処理し、確定時に振り替えられます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-unknown-apply",
+      "lessonId": "g3-l-unknown",
+      "objectiveId": "g3-o-unknown",
+      "scopeIds": [
+        "g3-s-suspense"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。出張仮払いや原因不明の入金を処理し、確定時に振り替えられます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-voucher-basic",
+      "lessonId": "g3-l-voucher",
+      "objectiveId": "g3-o-voucher",
+      "scopeIds": [
+        "g3-s-voucher",
+        "g3-s-deposit-bond"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "商品券の受取・精算と保証金の差入・返還を仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-voucher-apply",
+      "lessonId": "g3-l-voucher",
+      "objectiveId": "g3-o-voucher",
+      "scopeIds": [
+        "g3-s-voucher",
+        "g3-s-deposit-bond"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。商品券の受取・精算と保証金の差入・返還を仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-fixed-basic",
+      "lessonId": "g3-l-fixed",
+      "objectiveId": "g3-o-fixed",
+      "scopeIds": [
+        "g3-s-fixed"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "備品・建物・土地を区別し、付随費用を含む取得原価を求められます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-fixed-apply",
+      "lessonId": "g3-l-fixed",
+      "objectiveId": "g3-o-fixed",
+      "scopeIds": [
+        "g3-s-fixed"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。備品・建物・土地を区別し、付随費用を含む取得原価を求められます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-depreciation-basic",
+      "lessonId": "g3-l-depreciation",
+      "objectiveId": "g3-o-depreciation",
+      "scopeIds": [
+        "g3-s-straight"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "残存価額・耐用年数・月割りから償却費を計算し間接法で仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-depreciation-apply",
+      "lessonId": "g3-l-depreciation",
+      "objectiveId": "g3-o-depreciation",
+      "scopeIds": [
+        "g3-s-straight"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。残存価額・耐用年数・月割りから償却費を計算し間接法で仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-sale-fixed-basic",
+      "lessonId": "g3-l-sale-fixed",
+      "objectiveId": "g3-o-sale-fixed",
+      "scopeIds": [
+        "g3-s-sale-fixed"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "売却日までの償却を反映し、帳簿価額と売却損益を求められます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-sale-fixed-apply",
+      "lessonId": "g3-l-sale-fixed",
+      "objectiveId": "g3-o-sale-fixed",
+      "scopeIds": [
+        "g3-s-sale-fixed"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。売却日までの償却を反映し、帳簿価額と売却損益を求められます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-declining-basic",
+      "lessonId": "g3-l-declining",
+      "objectiveId": "g3-o-declining",
+      "scopeIds": [
+        "g3-s-declining"
+      ],
+      "applicableYears": [
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "取得原価・累計額・償却率から基本的な定率法の仕訳を作れます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-declining-apply",
+      "lessonId": "g3-l-declining",
+      "objectiveId": "g3-o-declining",
+      "scopeIds": [
+        "g3-s-declining"
+      ],
+      "applicableYears": [
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。取得原価・累計額・償却率から基本的な定率法の仕訳を作れます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-discard-basic",
+      "lessonId": "g3-l-discard",
+      "objectiveId": "g3-o-discard",
+      "scopeIds": [
+        "g3-s-discard"
+      ],
+      "applicableYears": [
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "処分条件を読み、帳簿価額の除去と関連する損益を仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-discard-apply",
+      "lessonId": "g3-l-discard",
+      "objectiveId": "g3-o-discard",
+      "scopeIds": [
+        "g3-s-discard"
+      ],
+      "applicableYears": [
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。処分条件を読み、帳簿価額の除去と関連する損益を仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-service-basic",
+      "lessonId": "g3-l-service",
+      "objectiveId": "g3-o-service",
+      "scopeIds": [
+        "g3-s-service-income",
+        "g3-s-rent-expense"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "受取手数料・受払家賃・受払地代を取引条件から記録できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-service-apply",
+      "lessonId": "g3-l-service",
+      "objectiveId": "g3-o-service",
+      "scopeIds": [
+        "g3-s-service-income",
+        "g3-s-rent-expense"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。受取手数料・受払家賃・受払地代を取引条件から記録できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-payroll-basic",
+      "lessonId": "g3-l-payroll",
+      "objectiveId": "g3-o-payroll",
+      "scopeIds": [
+        "g3-s-agency",
+        "g3-s-payroll"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "控除額と会社負担額を分け、給料支払いと納付を仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-payroll-apply",
+      "lessonId": "g3-l-payroll",
+      "objectiveId": "g3-o-payroll",
+      "scopeIds": [
+        "g3-s-agency",
+        "g3-s-payroll"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。控除額と会社負担額を分け、給料支払いと納付を仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-operating-basic",
+      "lessonId": "g3-l-operating",
+      "objectiveId": "g3-o-operating",
+      "scopeIds": [
+        "g3-s-ordinary-expense"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "広告宣伝費、旅費交通費、通信費、消耗品費、水道光熱費、雑費を使い分けられます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-operating-apply",
+      "lessonId": "g3-l-operating",
+      "objectiveId": "g3-o-operating",
+      "scopeIds": [
+        "g3-s-ordinary-expense"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。広告宣伝費、旅費交通費、通信費、消耗品費、水道光熱費、雑費を使い分けられます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-capital-basic",
+      "lessonId": "g3-l-capital",
+      "objectiveId": "g3-o-capital",
+      "scopeIds": [
+        "g3-s-capital"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "設立時の出資を仕訳し、収益や借入との違いを説明できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-capital-apply",
+      "lessonId": "g3-l-capital",
+      "objectiveId": "g3-o-capital",
+      "scopeIds": [
+        "g3-s-capital"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。設立時の出資を仕訳し、収益や借入との違いを説明できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-capital-increase-basic",
+      "lessonId": "g3-l-capital-increase",
+      "objectiveId": "g3-o-capital-increase",
+      "scopeIds": [
+        "g3-s-capital-increase"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "会社の預金と資本金の増加を、設立後の取引として記録できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-capital-increase-apply",
+      "lessonId": "g3-l-capital-increase",
+      "objectiveId": "g3-o-capital-increase",
+      "scopeIds": [
+        "g3-s-capital-increase"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。会社の預金と資本金の増加を、設立後の取引として記録できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-tax-property-basic",
+      "lessonId": "g3-l-tax-property",
+      "objectiveId": "g3-o-tax-property",
+      "scopeIds": [
+        "g3-s-property-tax"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "固定資産税などを問題指定に沿って租税公課に記録できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-tax-property-apply",
+      "lessonId": "g3-l-tax-property",
+      "objectiveId": "g3-o-tax-property",
+      "scopeIds": [
+        "g3-s-property-tax"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。固定資産税などを問題指定に沿って租税公課に記録できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-tax-sales-basic",
+      "lessonId": "g3-l-tax-sales",
+      "objectiveId": "g3-o-tax-sales",
+      "scopeIds": [
+        "g3-s-consumption-tax"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "仕入・売上・決算・納付を仮払額と仮受額から処理できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-tax-sales-apply",
+      "lessonId": "g3-l-tax-sales",
+      "objectiveId": "g3-o-tax-sales",
+      "scopeIds": [
+        "g3-s-consumption-tax"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。仕入・売上・決算・納付を仮払額と仮受額から処理できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-tax-profit-basic",
+      "lessonId": "g3-l-tax-profit",
+      "objectiveId": "g3-o-tax-profit",
+      "scopeIds": [
+        "g3-s-income-tax"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "税額を所与として中間納付・確定・納付を仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-tax-profit-apply",
+      "lessonId": "g3-l-tax-profit",
+      "objectiveId": "g3-o-tax-profit",
+      "scopeIds": [
+        "g3-s-income-tax"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。税額を所与として中間納付・確定・納付を仕訳できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-books-basic",
+      "lessonId": "g3-l-books",
+      "objectiveId": "g3-o-books",
+      "scopeIds": [
+        "g3-s-sub-books"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "取引について確認したいことから適切な帳簿を選べます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-books-apply",
+      "lessonId": "g3-l-books",
+      "objectiveId": "g3-o-books",
+      "scopeIds": [
+        "g3-s-sub-books"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。取引について確認したいことから適切な帳簿を選べます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-cash-book-basic",
+      "lessonId": "g3-l-cash-book",
+      "objectiveId": "g3-o-cash-book",
+      "scopeIds": [
+        "g3-s-sub-books",
+        "g3-s-cash-book",
+        "g3-s-bank-book"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "入出金を記入し、残高を元帳と突き合わせられます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-cash-book-apply",
+      "lessonId": "g3-l-cash-book",
+      "objectiveId": "g3-o-cash-book",
+      "scopeIds": [
+        "g3-s-sub-books",
+        "g3-s-cash-book",
+        "g3-s-bank-book"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。入出金を記入し、残高を元帳と突き合わせられます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-petty-book-basic",
+      "lessonId": "g3-l-petty-book",
+      "objectiveId": "g3-o-petty-book",
+      "scopeIds": [
+        "g3-s-sub-books",
+        "g3-s-petty-book"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "小口支払を記入し、費目別合計と手許残高を計算できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-petty-book-apply",
+      "lessonId": "g3-l-petty-book",
+      "objectiveId": "g3-o-petty-book",
+      "scopeIds": [
+        "g3-s-sub-books",
+        "g3-s-petty-book"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。小口支払を記入し、費目別合計と手許残高を計算できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-trade-book-basic",
+      "lessonId": "g3-l-trade-book",
+      "objectiveId": "g3-o-trade-book",
+      "scopeIds": [
+        "g3-s-sub-books",
+        "g3-s-trade-book"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "取引先別残高を求め、総勘定元帳との一致を確かめられます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-trade-book-apply",
+      "lessonId": "g3-l-trade-book",
+      "objectiveId": "g3-o-trade-book",
+      "scopeIds": [
+        "g3-s-sub-books",
+        "g3-s-trade-book"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。取引先別残高を求め、総勘定元帳との一致を確かめられます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-sales-book-basic",
+      "lessonId": "g3-l-sales-book",
+      "objectiveId": "g3-o-sales-book",
+      "scopeIds": [
+        "g3-s-sub-books",
+        "g3-s-sales-book"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "掛・現金を問わず商品売買を記入し、純仕入高・純売上高を求められます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-sales-book-apply",
+      "lessonId": "g3-l-sales-book",
+      "objectiveId": "g3-o-sales-book",
+      "scopeIds": [
+        "g3-s-sub-books",
+        "g3-s-sales-book"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。掛・現金を問わず商品売買を記入し、純仕入高・純売上高を求められます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-note-book-basic",
+      "lessonId": "g3-l-note-book",
+      "objectiveId": "g3-o-note-book",
+      "scopeIds": [
+        "g3-s-note-book"
+      ],
+      "applicableYears": [
+        2026
+      ],
+      "difficulty": "basic",
+      "assessment": "手形の受取・振出・決済を記入し、未決済額を照合できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-note-book-apply",
+      "lessonId": "g3-l-note-book",
+      "objectiveId": "g3-o-note-book",
+      "scopeIds": [
+        "g3-s-note-book"
+      ],
+      "applicableYears": [
+        2026
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。手形の受取・振出・決済を記入し、未決済額を照合できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-asset-book-basic",
+      "lessonId": "g3-l-asset-book",
+      "objectiveId": "g3-o-asset-book",
+      "scopeIds": [
+        "g3-s-sub-books",
+        "g3-s-asset-book"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "個別資産の記録から取得原価と未償却残高を照合できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-asset-book-apply",
+      "lessonId": "g3-l-asset-book",
+      "objectiveId": "g3-o-asset-book",
+      "scopeIds": [
+        "g3-s-sub-books",
+        "g3-s-asset-book"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。個別資産の記録から取得原価と未償却残高を照合できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-inventory-basic",
+      "lessonId": "g3-l-inventory",
+      "objectiveId": "g3-o-inventory",
+      "scopeIds": [
+        "g3-s-fifo",
+        "g3-s-moving"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "商品の数量増減を記入し、売価と払出原価を区別できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-inventory-apply",
+      "lessonId": "g3-l-inventory",
+      "objectiveId": "g3-o-inventory",
+      "scopeIds": [
+        "g3-s-fifo",
+        "g3-s-moving"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。商品の数量増減を記入し、売価と払出原価を区別できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-fifo-basic",
+      "lessonId": "g3-l-fifo",
+      "objectiveId": "g3-o-fifo",
+      "scopeIds": [
+        "g3-s-fifo"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "入庫層を追い、払出原価と在庫金額を計算できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-fifo-apply",
+      "lessonId": "g3-l-fifo",
+      "objectiveId": "g3-o-fifo",
+      "scopeIds": [
+        "g3-s-fifo"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。入庫層を追い、払出原価と在庫金額を計算できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-moving-basic",
+      "lessonId": "g3-l-moving",
+      "objectiveId": "g3-o-moving",
+      "scopeIds": [
+        "g3-s-moving"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "平均単価を更新し、問題指定の端数処理で払出額を求められます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-moving-apply",
+      "lessonId": "g3-l-moving",
+      "objectiveId": "g3-o-moving",
+      "scopeIds": [
+        "g3-s-moving"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。平均単価を更新し、問題指定の端数処理で払出額を求められます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-perpetual-basic",
+      "lessonId": "g3-l-perpetual",
+      "objectiveId": "g3-o-perpetual",
+      "scopeIds": [
+        "g3-s-perpetual"
+      ],
+      "applicableYears": [
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "販売時の売上と原価を別々に記録し、三分法と帳簿の違いを説明できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-perpetual-apply",
+      "lessonId": "g3-l-perpetual",
+      "objectiveId": "g3-o-perpetual",
+      "scopeIds": [
+        "g3-s-perpetual"
+      ],
+      "applicableYears": [
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。販売時の売上と原価を別々に記録し、三分法と帳簿の違いを説明できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-evidence-basic",
+      "lessonId": "g3-l-evidence",
+      "objectiveId": "g3-o-evidence",
+      "scopeIds": [
+        "g3-s-evidence"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "日付・相手先・取引内容・税額を抽出して仕訳を作れます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-evidence-apply",
+      "lessonId": "g3-l-evidence",
+      "objectiveId": "g3-o-evidence",
+      "scopeIds": [
+        "g3-s-evidence"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。日付・相手先・取引内容・税額を抽出して仕訳を作れます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-slips-basic",
+      "lessonId": "g3-l-slips",
+      "objectiveId": "g3-o-slips",
+      "scopeIds": [
+        "g3-s-slips"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "三伝票制で一部現金取引を指定の起票方法で記録できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-slips-apply",
+      "lessonId": "g3-l-slips",
+      "objectiveId": "g3-o-slips",
+      "scopeIds": [
+        "g3-s-slips"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。三伝票制で一部現金取引を指定の起票方法で記録できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-slip-total-basic",
+      "lessonId": "g3-l-slip-total",
+      "objectiveId": "g3-o-slip-total",
+      "scopeIds": [
+        "g3-s-slip-total"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "仕訳日計表を作り、個別取引へさかのぼって照合できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-slip-total-apply",
+      "lessonId": "g3-l-slip-total",
+      "objectiveId": "g3-o-slip-total",
+      "scopeIds": [
+        "g3-s-slip-total"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。仕訳日計表を作り、個別取引へさかのぼって照合できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-trial-total-basic",
+      "lessonId": "g3-l-trial-total",
+      "objectiveId": "g3-o-trial-total",
+      "scopeIds": [
+        "g3-s-trial"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "元帳から合計試算表を作り、両側の合計を検算できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-trial-total-apply",
+      "lessonId": "g3-l-trial-total",
+      "objectiveId": "g3-o-trial-total",
+      "scopeIds": [
+        "g3-s-trial"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。元帳から合計試算表を作り、両側の合計を検算できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-trial-balance-basic",
+      "lessonId": "g3-l-trial-balance",
+      "objectiveId": "g3-o-trial-balance",
+      "scopeIds": [
+        "g3-s-trial"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "両形式を作成し、貸借一致だけでは発見できない誤りを説明できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-trial-balance-apply",
+      "lessonId": "g3-l-trial-balance",
+      "objectiveId": "g3-o-trial-balance",
+      "scopeIds": [
+        "g3-s-trial"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。両形式を作成し、貸借一致だけでは発見できない誤りを説明できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-trial-change-basic",
+      "lessonId": "g3-l-trial-change",
+      "objectiveId": "g3-o-trial-change",
+      "scopeIds": [
+        "g3-s-trial"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "開始残高と当月の取引から残高を求め、重複記録を避けられます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-trial-change-apply",
+      "lessonId": "g3-l-trial-change",
+      "objectiveId": "g3-o-trial-change",
+      "scopeIds": [
+        "g3-s-trial"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。開始残高と当月の取引から残高を求め、重複記録を避けられます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-trial-audit-basic",
+      "lessonId": "g3-l-trial-audit",
+      "objectiveId": "g3-o-trial-audit",
+      "scopeIds": [
+        "g3-s-trial"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "試算表と元帳を突き合わせ、差額が出た場合の訂正箇所を特定できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-trial-audit-apply",
+      "lessonId": "g3-l-trial-audit",
+      "objectiveId": "g3-o-trial-audit",
+      "scopeIds": [
+        "g3-s-trial"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。試算表と元帳を突き合わせ、差額が出た場合の訂正箇所を特定できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-closing-basic",
+      "lessonId": "g3-l-closing",
+      "objectiveId": "g3-o-closing",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "試算表・決算整理・財務諸表・帳簿締切の役割を説明できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-closing-apply",
+      "lessonId": "g3-l-closing",
+      "objectiveId": "g3-o-closing",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。試算表・決算整理・財務諸表・帳簿締切の役割を説明できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-accrual-basic",
+      "lessonId": "g3-l-accrual",
+      "objectiveId": "g3-o-accrual",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "サービス提供日・資金移動日・決算日を並べ、当期分を特定できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-accrual-apply",
+      "lessonId": "g3-l-accrual",
+      "objectiveId": "g3-o-accrual",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。サービス提供日・資金移動日・決算日を並べ、当期分を特定できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-monthly-basic",
+      "lessonId": "g3-l-monthly",
+      "objectiveId": "g3-o-monthly",
+      "scopeIds": [
+        "g3-s-close-monthly"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "月単位の調整と年度末の調整について、対象期間を判定できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-monthly-apply",
+      "lessonId": "g3-l-monthly",
+      "objectiveId": "g3-o-monthly",
+      "scopeIds": [
+        "g3-s-close-monthly"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "4月の売上は90,000円、記帳済みの費用は54,000円です。4月に使った電気代6,000円は5月払いで、4月末には未記帳です。他の調整はありません。4月の月次決算の費用と利益、5月に支払う電気代を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-stocktake-basic",
+      "lessonId": "g3-l-stocktake",
+      "objectiveId": "g3-o-stocktake",
+      "scopeIds": [
+        "g3-s-close-stock"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "期首3個、仕入9個、販売8個、単価500円。在庫額は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-stocktake-apply",
+      "lessonId": "g3-l-stocktake",
+      "objectiveId": "g3-o-stocktake",
+      "scopeIds": [
+        "g3-s-close-stock"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "期首2個、仕入8個、期末3個、単価600円。売れた分の原価は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-cost-basic",
+      "lessonId": "g3-l-cost",
+      "objectiveId": "g3-o-cost",
+      "scopeIds": [
+        "g3-s-close-stock"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "期首2,000円、仕入8,000円、期末3,000円。売上原価は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-cost-apply",
+      "lessonId": "g3-l-cost",
+      "objectiveId": "g3-o-cost",
+      "scopeIds": [
+        "g3-s-close-stock"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "仕入勘定で整理する場合、期末商品2,500円を繰り越す仕訳は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-supplies-basic",
+      "lessonId": "g3-l-supplies",
+      "objectiveId": "g3-o-supplies",
+      "scopeIds": [
+        "g3-s-close-supplies"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "購入時に全額費用とした消耗品8,000円のうち未使用3,000円。期末仕訳は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-supplies-apply",
+      "lessonId": "g3-l-supplies",
+      "objectiveId": "g3-o-supplies",
+      "scopeIds": [
+        "g3-s-close-supplies"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "購入時に貯蔵品とした6,000円のうち未使用1,000円。費用にする額は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-bad-debt-basic",
+      "lessonId": "g3-l-bad-debt",
+      "objectiveId": "g3-o-bad-debt",
+      "scopeIds": [
+        "g3-s-writeoff"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "当期の売掛金3,000円が回収不能、引当金なし。仕訳は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-bad-debt-apply",
+      "lessonId": "g3-l-bad-debt",
+      "objectiveId": "g3-o-bad-debt",
+      "scopeIds": [
+        "g3-s-writeoff"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "過年度償却済み債権2,000円を現金で回収したときの収益科目は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-allowance-basic",
+      "lessonId": "g3-l-allowance",
+      "objectiveId": "g3-o-allowance",
+      "scopeIds": [
+        "g3-s-allowance",
+        "g3-s-close-allowance"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "期末の対象債権は80,000円、見積率は2％、貸倒引当金の整理前貸方残高は1,000円です。差額補充法による繰入額を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-allowance-apply",
+      "lessonId": "g3-l-allowance",
+      "objectiveId": "g3-o-allowance",
+      "scopeIds": [
+        "g3-s-allowance",
+        "g3-s-close-allowance"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "必要額900円、既存1,100円。戻入額は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-allow-use-basic",
+      "lessonId": "g3-l-allow-use",
+      "objectiveId": "g3-o-allow-use",
+      "scopeIds": [
+        "g3-s-allowance",
+        "g3-s-writeoff"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "前期の売掛金4,000円が貸倒れ、引当金2,500円。貸倒損失は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-allow-use-apply",
+      "lessonId": "g3-l-allow-use",
+      "objectiveId": "g3-o-allow-use",
+      "scopeIds": [
+        "g3-s-allowance",
+        "g3-s-writeoff"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "当期発生の売掛金2,000円が貸倒れた場合の借方科目は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-deferrals-basic",
+      "lessonId": "g3-l-deferrals",
+      "objectiveId": "g3-o-deferrals",
+      "scopeIds": [
+        "g3-s-close-deferrals"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "1年分12,000円の費用のうち翌期3か月分はいくらですか。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-deferrals-apply",
+      "lessonId": "g3-l-deferrals",
+      "objectiveId": "g3-o-deferrals",
+      "scopeIds": [
+        "g3-s-close-deferrals"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "受取家賃の全額を収益に記帳しました。決算日に翌期分が2,000円と判明しました。受取家賃と前受家賃を使い、整理仕訳を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-accrued-basic",
+      "lessonId": "g3-l-accrued",
+      "objectiveId": "g3-o-accrued",
+      "scopeIds": [
+        "g3-s-close-accruals"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "年額24,000円の利息のうち当期2か月分の未払額は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-accrued-apply",
+      "lessonId": "g3-l-accrued",
+      "objectiveId": "g3-o-accrued",
+      "scopeIds": [
+        "g3-s-close-accruals"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "当期に発生した未収利息1,000円の仕訳は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-reversal-basic",
+      "lessonId": "g3-l-reversal",
+      "objectiveId": "g3-o-reversal",
+      "scopeIds": [
+        "g3-s-close-deferrals",
+        "g3-s-close-accruals"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "期末に未払利息2,000円を計上しました。翌期首の再振替は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-reversal-apply",
+      "lessonId": "g3-l-reversal",
+      "objectiveId": "g3-o-reversal",
+      "scopeIds": [
+        "g3-s-close-deferrals",
+        "g3-s-close-accruals"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "期首再振替で支払利息の貸方2,000円、後日支払時の借方5,000円。翌期費用は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-overdraft-close-basic",
+      "lessonId": "g3-l-overdraft-close",
+      "objectiveId": "g3-o-overdraft-close",
+      "scopeIds": [
+        "g3-s-close-overdraft"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "決算日、当座預金の貸方残高12,000円を一勘定制で振り替えます。仕訳は？",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-overdraft-close-apply",
+      "lessonId": "g3-l-overdraft-close",
+      "objectiveId": "g3-o-overdraft-close",
+      "scopeIds": [
+        "g3-s-close-overdraft"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "当座預金に借方残高8,000円がある場合、当座借越への振替は必要ですか。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-depr-close-basic",
+      "lessonId": "g3-l-depr-close",
+      "objectiveId": "g3-o-depr-close",
+      "scopeIds": [
+        "g3-s-straight",
+        "g3-s-close-depr"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "取得価額120,000円、残存価額0円、耐用年数5年、定額法で当期6か月使用しました。償却額は？",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-depr-close-apply",
+      "lessonId": "g3-l-depr-close",
+      "objectiveId": "g3-o-depr-close",
+      "scopeIds": [
+        "g3-s-straight",
+        "g3-s-close-depr"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "売却時に売却までの償却を記帳済みです。決算日に売却後の償却を計上しますか。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-adjustments-basic",
+      "lessonId": "g3-l-adjustments",
+      "objectiveId": "g3-o-adjustments",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "必要な貸倒引当金2,000円、既存の貸方残高500円です。差額補充の繰入額は？",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-adjustments-apply",
+      "lessonId": "g3-l-adjustments",
+      "objectiveId": "g3-o-adjustments",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "期首商品20,000円、仕入80,000円、期末商品15,000円です。売上原価は？",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-worksheet-basic",
+      "lessonId": "g3-l-worksheet",
+      "objectiveId": "g3-o-worksheet",
+      "scopeIds": [
+        "g3-s-worksheet"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "整理前残高から修正と各財務諸表の欄を埋め、利益を照合できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-worksheet-apply",
+      "lessonId": "g3-l-worksheet",
+      "objectiveId": "g3-o-worksheet",
+      "scopeIds": [
+        "g3-s-worksheet"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "別資料を用いて目標を自力で実行します。整理前残高から修正と各財務諸表の欄を埋め、利益を照合できます。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-adjusted-trial-basic",
+      "lessonId": "g3-l-adjusted-trial",
+      "objectiveId": "g3-o-adjusted-trial",
+      "scopeIds": [
+        "g3-s-adjusted-trial"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "保険料の整理前借方12,000円に貸方修正4,000円を記入しました。整理後残高は？",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-adjusted-trial-apply",
+      "lessonId": "g3-l-adjusted-trial",
+      "objectiveId": "g3-o-adjusted-trial",
+      "scopeIds": [
+        "g3-s-adjusted-trial"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "前払保険料が整理前0円、借方修正4,000円です。整理後残高は？",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-profit-loss-basic",
+      "lessonId": "g3-l-profit-loss",
+      "objectiveId": "g3-o-profit-loss",
+      "scopeIds": [
+        "g3-s-pl"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "売上100,000円、売上原価60,000円、給料25,000円です。当期純利益は？",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-profit-loss-apply",
+      "lessonId": "g3-l-profit-loss",
+      "objectiveId": "g3-o-profit-loss",
+      "scopeIds": [
+        "g3-s-pl"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "勘定式損益計算書で当期純利益を表示する側は？",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-retained-basic",
+      "lessonId": "g3-l-retained",
+      "objectiveId": "g3-o-retained",
+      "scopeIds": [
+        "g3-s-retained-transfer",
+        "g3-s-retained"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "期首繰越利益剰余金50,000円、当期純利益15,000円、他の増減なし。期末残高は？",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-retained-apply",
+      "lessonId": "g3-l-retained",
+      "objectiveId": "g3-o-retained",
+      "scopeIds": [
+        "g3-s-retained-transfer",
+        "g3-s-retained"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "繰越利益剰余金65,000円は現金65,000円を意味しますか。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-reserve-basic",
+      "lessonId": "g3-l-reserve",
+      "objectiveId": "g3-o-reserve",
+      "scopeIds": [
+        "g3-s-reserve",
+        "g3-s-retained"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "所与の利益準備金2,000円を積み立てます。仕訳は？",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-reserve-apply",
+      "lessonId": "g3-l-reserve",
+      "objectiveId": "g3-o-reserve",
+      "scopeIds": [
+        "g3-s-reserve",
+        "g3-s-retained"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "利益準備金への積立てだけで純資産合計は変わりますか。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-dividends-basic",
+      "lessonId": "g3-l-dividends",
+      "objectiveId": "g3-o-dividends",
+      "scopeIds": [
+        "g3-s-dividend"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "配当10,000円、利益準備金積立1,000円を決定しました。仕訳は？",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-dividends-apply",
+      "lessonId": "g3-l-dividends",
+      "objectiveId": "g3-o-dividends",
+      "scopeIds": [
+        "g3-s-dividend"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "未払配当金10,000円を普通預金から支払いました。仕訳は？",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-balance-sheet-basic",
+      "lessonId": "g3-l-balance-sheet",
+      "objectiveId": "g3-o-balance-sheet",
+      "scopeIds": [
+        "g3-s-bs"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "売掛金30,000円に対する貸倒引当金は1,000円です。貸借対照表で控除した後の売掛金の表示額を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-balance-sheet-apply",
+      "lessonId": "g3-l-balance-sheet",
+      "objectiveId": "g3-o-balance-sheet",
+      "scopeIds": [
+        "g3-s-bs"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "備品40,000円、備品減価償却累計額10,000円の控除後表示額は？",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-reading-basic",
+      "lessonId": "g3-l-reading",
+      "objectiveId": "g3-o-reading",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "同じ利益の2社で現金が異なる理由として何を調べますか。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-reading-apply",
+      "lessonId": "g3-l-reading",
+      "objectiveId": "g3-o-reading",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "売掛金が多いという情報だけで回収遅延を断定できますか。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-income-close-basic",
+      "lessonId": "g3-l-income-close",
+      "objectiveId": "g3-o-income-close",
+      "scopeIds": [
+        "g3-s-income-transfer"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "売上の貸方残高が9,000円、給料の借方残高が4,000円です。各残高を損益勘定に振り替える2本の仕訳と、振替後の損益の残高を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-income-close-apply",
+      "lessonId": "g3-l-income-close",
+      "objectiveId": "g3-o-income-close",
+      "scopeIds": [
+        "g3-s-income-transfer"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "受取手数料7,000円と支払家賃8,000円だけを損益に振り替えました。元の2勘定の残高と損益残高、その意味を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-retained-close-basic",
+      "lessonId": "g3-l-retained-close",
+      "objectiveId": "g3-o-retained-close",
+      "scopeIds": [
+        "g3-s-retained-transfer"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "損益の貸方残高が12,000円、振替前の繰越利益剰余金が貸方20,000円です。振替仕訳と振替後の繰越利益剰余金を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-retained-close-apply",
+      "lessonId": "g3-l-retained-close",
+      "objectiveId": "g3-o-retained-close",
+      "scopeIds": [
+        "g3-s-retained-transfer"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "損益の借方残高が15,000円、繰越利益剰余金が振替前に貸方40,000円です。振替仕訳と両勘定の振替後残高を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-ledger-close-basic",
+      "lessonId": "g3-l-ledger-close",
+      "objectiveId": "g3-o-ledger-close",
+      "scopeIds": [
+        "g3-s-main-close"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "普通預金の期末借方残高が48,000円です。英米式決算法で当期末と翌期首の元帳に記入する側・摘要・金額を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-ledger-close-apply",
+      "lessonId": "g3-l-ledger-close",
+      "objectiveId": "g3-o-ledger-close",
+      "scopeIds": [
+        "g3-s-main-close"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "買掛金の貸方期末残高が23,000円です。翌期首の記入を答え、同様に売上を繰り越すか説明してください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-subsidiary-close-basic",
+      "lessonId": "g3-l-subsidiary-close",
+      "objectiveId": "g3-o-subsidiary-close",
+      "scopeIds": [
+        "g3-s-sub-close"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "青木商店と松原商店の売掛金残高が8,000円と5,000円で、取引先はこの2社のみです。売掛金元帳の残高は12,000円でした。差額と次に調べる資料を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-subsidiary-close-apply",
+      "lessonId": "g3-l-subsidiary-close",
+      "objectiveId": "g3-o-subsidiary-close",
+      "scopeIds": [
+        "g3-s-sub-close"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "現金出納帳の残高が17,000円、当期売上帳の期間合計が92,000円です。それぞれ翌期首に繰り越す金額を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-q1-basic",
+      "lessonId": "g3-l-q1",
+      "objectiveId": "g3-o-q1",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "商品の掛売り3,600円の代金が普通預金に入金されました。販売時の仕訳は記帳済みです。今回の借方・貸方を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-q1-apply",
+      "lessonId": "g3-l-q1",
+      "objectiveId": "g3-o-q1",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "会社は従業員の出張のため現金10,000円を概算で渡し、仮払金に記帳しました。報告書で交通費8,400円が確定し、差額を現金で受け取りました。旅費交通費を使って精算の仕訳を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-q2-basic",
+      "lessonId": "g3-l-q2",
+      "objectiveId": "g3-o-q2",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "得意先・紅葉商店の売掛金期首残高17,000円、当期掛売上9,000円、当期回収11,000円です。ほかに異動はありません。得意先元帳の期末残高と側を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-q2-apply",
+      "lessonId": "g3-l-q2",
+      "objectiveId": "g3-o-q2",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "現金出納帳の月初残高が30,000円、支払合計が12,000円、月末残高が25,000円です。現金の増加は売上代金の受取のみでした。受取合計と検算式を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-q3-basic",
+      "lessonId": "g3-l-q3",
+      "objectiveId": "g3-o-q3",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "保険料24,000円を払った際に全額を費用記帳しました。決算日の調査で翌期分が6,000円と判明しました。整理後の損益計算書の保険料と貸借対照表の前払保険料を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-q3-apply",
+      "lessonId": "g3-l-q3",
+      "objectiveId": "g3-o-q3",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "整理前の純利益は45,000円です。決算で減価償却費8,000円と未収の受取利息3,000円を新たに計上します。ほかに整理はありません。整理後純利益と資産純額の増減を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-time-basic",
+      "lessonId": "g3-l-time",
+      "objectiveId": "g3-o-time",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "60分のうち、第1問16分・第2問12分・第3問26分を予定します。見直しに残る時間は何分ですか。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-time-apply",
+      "lessonId": "g3-l-time",
+      "objectiveId": "g3-o-time",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "残り19分で第3問と全体の見直しが残っています。見直しを4分確保する場合、第3問の残り時間と見直しの優先箇所を1つ答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-case-basic",
+      "lessonId": "g3-l-case",
+      "objectiveId": "g3-o-case",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "事業の開始時に普通預金へ300,000円の払込みと100,000円の借入がありました。その時点の預金残高と、この2件による利益を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-case-apply",
+      "lessonId": "g3-l-case",
+      "objectiveId": "g3-o-case",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "60個を1個2,000円で掛売りし、代金90,000円を回収しました。売った商品の原価は60,000円です。ほかの取引を無視し、売上総利益と未回収額を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-mock-basic",
+      "lessonId": "g3-l-mock",
+      "objectiveId": "g3-o-mock",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "basic",
+      "assessment": "このサイトの60分模試で第1問33点、第2問13点、第3問24点でした。合計点と70点基準に達したかを答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-mock-apply",
+      "lessonId": "g3-l-mock",
+      "objectiveId": "g3-o-mock",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "模試の仕訳で貸借は一致しましたが、掛代金回収時に売上を計上して失点しました。原因と復習後に試す検証を1つずつ答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-business-chapter-1",
+      "lessonId": "g3-l-business",
+      "objectiveId": "g3-o-business",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "商品を1個600円で3個仕入れ、その日に2個を1個1,000円で販売しました。代金は明日受け取ります。販売分の差額と入金日を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-funding-chapter-2",
+      "lessonId": "g3-l-funding",
+      "objectiveId": "g3-o-funding",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "開店前に出資200,000円を受け、銀行から60,000円借り入れました。手元は0円から始まり、ほかの入出金はありません。手元のお金と返す元のお金を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-funding-chapter-3",
+      "lessonId": "g3-l-funding",
+      "objectiveId": "g3-o-funding",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "店は開店前に銀行から40,000円の入金を受け、後日40,000円を返すと約束しました。この入金を見て、商品販売で利益が出たと判断できますか。理由も答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-records-chapter-4",
+      "lessonId": "g3-l-records",
+      "objectiveId": "g3-o-records",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "C01の販売代金5,000円について、C01と確認できた入金が2,000円と1,000円の2回ありました。残額と、入金が2回あるだけで二重請求と判断できるかを答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-records-chapter-5",
+      "lessonId": "g3-l-records",
+      "objectiveId": "g3-o-records",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "C01の残額が2,000円、C02の残額も2,000円です。番号の分からない振込2,000円が1件入りました。どの販売を回収済みにするか、次の行動と合わせて説明してください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-assets-chapter-1",
+      "lessonId": "g3-l-assets",
+      "objectiveId": "g3-o-assets",
+      "scopeIds": [
+        "g3-s-basics-finance"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "普通預金120,000円の会社が商品30,000円を仕入れて預金から全額払いました。ほかの持ち物はありません。取引後の資産の内訳と合計はどうなりますか。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-assets-chapter-2",
+      "lessonId": "g3-l-assets",
+      "objectiveId": "g3-o-assets",
+      "scopeIds": [
+        "g3-s-basics-finance"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "代金12,000円を後日受け取る権利があり、12,000円全額が預金に入りました。変わる資産の二つの内訳と、資産合計の増減を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-liabilities-chapter-3",
+      "lessonId": "g3-l-liabilities",
+      "objectiveId": "g3-o-liabilities",
+      "scopeIds": [
+        "g3-s-basics-finance"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "商品11,000円を今日受け取り、代金は7日後に全額支払います。受取り直後に負債はいくら増えますか。増える時点も答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-liabilities-chapter-4",
+      "lessonId": "g3-l-liabilities",
+      "objectiveId": "g3-o-liabilities",
+      "scopeIds": [
+        "g3-s-basics-finance"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "普通預金80,000円、銀行に返す借入金60,000円の会社が、借入の元のお金20,000円を普通預金から返しました。利息は考えません。返済後の預金と借入残額を求めてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-equity-chapter-5",
+      "lessonId": "g3-l-equity",
+      "objectiveId": "g3-o-equity",
+      "scopeIds": [
+        "g3-s-basics-finance"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "資産190,000円、負債70,000円の会社が、銀行へ借入の元のお金20,000円を預金から返しました。利息やほかの取引はありません。返済後の純資産と、返済前からの増減を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-period-chapter-1",
+      "lessonId": "g3-l-period",
+      "objectiveId": "g3-o-period",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "6月の集計期間は6月1日から6月30日までです。6月30日に商品を渡し、7月1日に代金を入金しました。6月の期末と期間内の出来事を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-income-chapter-2",
+      "lessonId": "g3-l-income",
+      "objectiveId": "g3-o-income",
+      "scopeIds": [
+        "g3-s-basics-income"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "5月に銀行から50,000円を借り、商品を35,000円で販売しました。売れた分の仕入額は22,000円、5月分の家賃は6,000円です。ほかの収益・費用はありません。収益と利益を求めてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-income-chapter-3",
+      "lessonId": "g3-l-income",
+      "objectiveId": "g3-o-income",
+      "scopeIds": [
+        "g3-s-basics-income"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "6月に商品を12,000円で販売し、7月に入金されました。売った分の仕入額は8,000円で、6月のほかの収益・費用はありません。この販売による収益を数える月と、その月の利益を求めてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-statements-chapter-4",
+      "lessonId": "g3-l-statements",
+      "objectiveId": "g3-o-statements",
+      "scopeIds": [
+        "g3-s-basics-statements"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "店長が「8月末に残っている商品」と「8月中の商売で得た利益」を確認したいと言いました。それぞれ見る表を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-statements-chapter-5",
+      "lessonId": "g3-l-statements",
+      "objectiveId": "g3-o-statements",
+      "scopeIds": [
+        "g3-s-basics-statements"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "月初の純資産は200,000円で、当月の損失は3,000円でした。ほかに純資産を動かす出来事はありません。月末の純資産と、それを載せる表を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-equation-chapter-1",
+      "lessonId": "g3-l-equation",
+      "objectiveId": "g3-o-equation",
+      "scopeIds": [
+        "g3-s-elements"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "資産240,000円、負債70,000円、純資産170,000円の会社に、銀行借入30,000円が預金で入りました。借入後の資産と、負債と純資産の合計を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-transaction-chapter-2",
+      "lessonId": "g3-l-transaction",
+      "objectiveId": "g3-o-transaction",
+      "scopeIds": [
+        "g3-s-transaction"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "保険などによる補償がなく、販売用の商品9,000円分が火災で焼失しました。この出来事を記録するか、資産の変化とともに答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-elements-chapter-3",
+      "lessonId": "g3-l-elements",
+      "objectiveId": "g3-o-elements",
+      "scopeIds": [
+        "g3-s-elements"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "今月分の家賃7,000円を普通預金から払いました。左右の要素と金額を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-elements-chapter-4",
+      "lessonId": "g3-l-elements",
+      "objectiveId": "g3-o-elements",
+      "scopeIds": [
+        "g3-s-elements"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "会社は株主から60,000円の出資を普通預金で受け、全額を資本金としました。左右の要素と金額を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-elements-chapter-5",
+      "lessonId": "g3-l-elements",
+      "objectiveId": "g3-o-elements",
+      "scopeIds": [
+        "g3-s-elements"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "当月に収益9,000円を記録して預金で受け取ったサービスが取り消され、同月中に9,000円を預金から全額返しました。左右の変化と金額を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-accounts-chapter-1",
+      "lessonId": "g3-l-accounts",
+      "objectiveId": "g3-o-accounts",
+      "scopeIds": [
+        "g3-s-account"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "会社が株主の出資を受け、全額を資本金として記録しました。資本金と、入金を受けた普通預金は、それぞれ何に分類されますか。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-sides-chapter-2",
+      "lessonId": "g3-l-sides",
+      "objectiveId": "g3-o-sides",
+      "scopeIds": [
+        "g3-s-account-rule"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "借入金の元本を普通預金から返しました。借入金と普通預金の記入する側を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-sides-chapter-3",
+      "lessonId": "g3-l-sides",
+      "objectiveId": "g3-o-sides",
+      "scopeIds": [
+        "g3-s-account-rule"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "会社は取次の仕事を終え、手数料を普通預金で受け取りました。受取手数料と普通預金の記入する側を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-balance-chapter-4",
+      "lessonId": "g3-l-balance",
+      "objectiveId": "g3-o-balance",
+      "scopeIds": [
+        "g3-s-account-rule"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "普通預金のT勘定に借方50,000円と20,000円、貸方32,000円があります。両側の合計と残高を求めてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-balance-chapter-5",
+      "lessonId": "g3-l-balance",
+      "objectiveId": "g3-o-balance",
+      "scopeIds": [
+        "g3-s-account-rule"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "借入金のT勘定は借方合計90,000円、貸方合計90,000円でした。残高の金額と側を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-journal-chapter-1",
+      "lessonId": "g3-l-journal",
+      "objectiveId": "g3-o-journal",
+      "scopeIds": [
+        "g3-s-journal",
+        "g3-s-journal-balance"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "銀行借入の元本15,000円を普通預金から返しました。利息はありません。返済時の仕訳を示してください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-compound-chapter-2",
+      "lessonId": "g3-l-compound",
+      "objectiveId": "g3-o-compound",
+      "scopeIds": [
+        "g3-s-journal"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "備品45,000円を受け取り、普通預金から12,000円を払い、残りは後日払います。購入時の仕訳を示してください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-compound-chapter-3",
+      "lessonId": "g3-l-compound",
+      "objectiveId": "g3-o-compound",
+      "scopeIds": [
+        "g3-s-journal"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "借方の備品45,000円に対して、貸方には普通預金12,000円だけが記入されています。残りを後日払う条件です。足りない金額と科目を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-posting-chapter-4",
+      "lessonId": "g3-l-posting",
+      "objectiveId": "g3-o-posting",
+      "scopeIds": [
+        "g3-s-main-books"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "借方・備品45,000円、貸方・普通預金12,000円と未払金33,000円の仕訳を転記します。相手側が複数なら諸口と書く様式で、備品と普通預金の相手科目を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-posting-chapter-5",
+      "lessonId": "g3-l-posting",
+      "objectiveId": "g3-o-posting",
+      "scopeIds": [
+        "g3-s-main-books"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "普通預金の元帳に借方100,000円、貸方12,000円があります。翌週に普通預金で未払金33,000円を支払いました。普通預金の元帳に追加する側と、転記後の残高を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-cash-chapter-1",
+      "lessonId": "g3-l-cash",
+      "objectiveId": "g3-o-cash",
+      "scopeIds": [
+        "g3-s-cash"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "手元の現金8,000円を会社の普通預金口座に預けました。仕訳を示してください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-shortage-chapter-2",
+      "lessonId": "g3-l-shortage",
+      "objectiveId": "g3-o-shortage",
+      "scopeIds": [
+        "g3-s-cash-difference"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "帳簿の現金は10,000円で、実際は10,500円でした。原因はまだ不明です。発見時の仕訳を示してください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-shortage-chapter-3",
+      "lessonId": "g3-l-shortage",
+      "objectiveId": "g3-o-shortage",
+      "scopeIds": [
+        "g3-s-cash-difference"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "期末になっても現金過不足の貸方残高500円の原因が分かりませんでした。期末の仕訳を示してください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-petty-chapter-4",
+      "lessonId": "g3-l-petty",
+      "objectiveId": "g3-o-petty",
+      "scopeIds": [
+        "g3-s-petty"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "小口資金の定額は10,000円です。支払報告の記帳後、担当者の手元には7,200円あります。普通預金から定額まで補給する場合の仕訳を示してください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-petty-chapter-5",
+      "lessonId": "g3-l-petty",
+      "objectiveId": "g3-o-petty",
+      "scopeIds": [
+        "g3-s-petty"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "担当者は定額10,000円から郵送代700円を支払いました。会社は報告時にまとめて記帳する方法です。報告前の担当者の手元額と、報告時に小口現金を減らす額を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-deposits-chapter-1",
+      "lessonId": "g3-l-deposits",
+      "objectiveId": "g3-o-deposits",
+      "scopeIds": [
+        "g3-s-deposits"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "普通預金から当座預金に30,000円を振り替えました。手数料はありません。仕訳してください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-borrow-chapter-2",
+      "lessonId": "g3-l-borrow",
+      "objectiveId": "g3-o-borrow",
+      "scopeIds": [
+        "g3-s-loan",
+        "g3-s-interest"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "銀行から75,000円を借り、全額が会社の普通預金に入りました。借入時の仕訳を示してください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-borrow-chapter-3",
+      "lessonId": "g3-l-borrow",
+      "objectiveId": "g3-o-borrow",
+      "scopeIds": [
+        "g3-s-loan",
+        "g3-s-interest"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "元本60,000円を年利4%で6か月貸し、満期に元本と利息を普通預金で受け取りました。月割りとし、期をまたがず途中の利払いはありません。回収時の仕訳を示してください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-overdraft-chapter-4",
+      "lessonId": "g3-l-overdraft",
+      "objectiveId": "g3-o-overdraft",
+      "scopeIds": [
+        "g3-s-loan"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "当座預金に25,000円あり、契約限度内で備品の未払金38,000円が引き落とされました。二勘定制で仕訳してください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-overdraft-chapter-5",
+      "lessonId": "g3-l-overdraft",
+      "objectiveId": "g3-o-overdraft",
+      "scopeIds": [
+        "g3-s-loan"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "当座預金の借方残高が9,000円のとき、契約限度内で備品の未払金15,000円が口座から引き落とされました。一勘定制で仕訳し、当座預金の残高を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-three-chapter-1",
+      "lessonId": "g3-l-three",
+      "objectiveId": "g3-o-three",
+      "scopeIds": [
+        "g3-s-three"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "商品を4個、1個800円で仕入れ、代金は普通預金から払いました。三分法で仕訳してください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-three-chapter-2",
+      "lessonId": "g3-l-three",
+      "objectiveId": "g3-o-three",
+      "scopeIds": [
+        "g3-s-three"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "仕入単価800円の商品を3個、1個1,200円で売り、代金は現金で受け取りました。三分法で販売時の仕訳を示してください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-freight-chapter-3",
+      "lessonId": "g3-l-freight",
+      "objectiveId": "g3-o-freight",
+      "scopeIds": [
+        "g3-s-three"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "商品5,600円を仕入れ、自社負担の引取運賃400円と合わせて現金で支払いました。三分法で仕訳を示してください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-freight-chapter-4",
+      "lessonId": "g3-l-freight",
+      "objectiveId": "g3-o-freight",
+      "scopeIds": [
+        "g3-s-three"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "販売済みの商品を送るため、自社負担の発送費900円を普通預金から払いました。送料の仕訳を示してください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-returns-chapter-5",
+      "lessonId": "g3-l-returns",
+      "objectiveId": "g3-o-returns",
+      "scopeIds": [
+        "g3-s-returns"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "1個1,100円で現金仕入れした商品のうち2個を品違いで返品し、同時に現金で返金を受けました。三分法で仕訳を示してください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-trade-chapter-1",
+      "lessonId": "g3-l-trade",
+      "objectiveId": "g3-o-trade",
+      "scopeIds": [
+        "g3-s-trade",
+        "g3-s-returns"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "商品50,000円を掛けで販売しました。三分法で仕訳してください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-trade-chapter-2",
+      "lessonId": "g3-l-trade",
+      "objectiveId": "g3-o-trade",
+      "scopeIds": [
+        "g3-s-trade",
+        "g3-s-returns"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "買掛金40,000円のうち、10,000円を普通預金から支払いました。仕訳してください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-card-chapter-3",
+      "lessonId": "g3-l-card",
+      "objectiveId": "g3-o-card",
+      "scopeIds": [
+        "g3-s-card"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "カードで商品10,000円を売り、手数料4%を販売時に計上します。販売時の仕訳を示してください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-electronic-chapter-4",
+      "lessonId": "g3-l-electronic",
+      "objectiveId": "g3-o-electronic",
+      "scopeIds": [
+        "g3-s-electronic"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "買掛金38,000円を電子記録債務に切り替えました。発生記録時の仕訳を示してください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-electronic-chapter-5",
+      "lessonId": "g3-l-electronic",
+      "objectiveId": "g3-o-electronic",
+      "scopeIds": [
+        "g3-s-electronic"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "電子記録債権23,000円の期日が到来し、普通預金へ全額入金されました。仕訳してください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-other-chapter-1",
+      "lessonId": "g3-l-other",
+      "objectiveId": "g3-o-other",
+      "scopeIds": [
+        "g3-s-other"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "商品ではなく備品を7,000円で売却し代金を後日受け取るときの資産科目は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-advances-chapter-2",
+      "lessonId": "g3-l-advances",
+      "objectiveId": "g3-o-advances",
+      "scopeIds": [
+        "g3-s-advances"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "商品18,000円の注文時に3,000円を受領済みです。引渡時に受け取る残額は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-agency-chapter-3",
+      "lessonId": "g3-l-agency",
+      "objectiveId": "g3-o-agency",
+      "scopeIds": [
+        "g3-s-agency"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "取引先負担の運賃を立て替えた場合、回収までの勘定は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-unknown-chapter-4",
+      "lessonId": "g3-l-unknown",
+      "objectiveId": "g3-o-unknown",
+      "scopeIds": [
+        "g3-s-suspense"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "出張の仮払金12,000円について費用が9,000円と確定しました。残金はいくらですか。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-voucher-chapter-5",
+      "lessonId": "g3-l-voucher",
+      "objectiveId": "g3-o-voucher",
+      "scopeIds": [
+        "g3-s-voucher",
+        "g3-s-deposit-bond"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "返還される条件の保証金20,000円は、差入時に資産と費用のどちらですか。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-fixed-chapter-1",
+      "lessonId": "g3-l-fixed",
+      "objectiveId": "g3-o-fixed",
+      "scopeIds": [
+        "g3-s-fixed"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "事務用備品25,000円と設置費2,000円の取得原価は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-fixed-chapter-2",
+      "lessonId": "g3-l-fixed",
+      "objectiveId": "g3-o-fixed",
+      "scopeIds": [
+        "g3-s-fixed"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "事業に使う敷地を購入したときの科目は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-fixed-chapter-3",
+      "lessonId": "g3-l-fixed",
+      "objectiveId": "g3-o-fixed",
+      "scopeIds": [
+        "g3-s-fixed"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "購入代金55,000円の備品に、使用可能にするための運搬費5,000円がかかりました。取得原価はいくらですか。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-fixed-chapter-4",
+      "lessonId": "g3-l-fixed",
+      "objectiveId": "g3-o-fixed",
+      "scopeIds": [
+        "g3-s-fixed"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "備品取得額50,000円を現金で支払うと増える資産と減る資産は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-fixed-chapter-5",
+      "lessonId": "g3-l-fixed",
+      "objectiveId": "g3-o-fixed",
+      "scopeIds": [
+        "g3-s-fixed"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "建物100,000円の購入時に資産として使う科目は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-service-chapter-1",
+      "lessonId": "g3-l-service",
+      "objectiveId": "g3-o-service",
+      "scopeIds": [
+        "g3-s-service-income",
+        "g3-s-rent-expense"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "貸している建物の当月分家賃を受け取ったときの収益科目は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-payroll-chapter-2",
+      "lessonId": "g3-l-payroll",
+      "objectiveId": "g3-o-payroll",
+      "scopeIds": [
+        "g3-s-agency",
+        "g3-s-payroll"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "給料70,000円から10,000円を控除した手取額は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-operating-chapter-3",
+      "lessonId": "g3-l-operating",
+      "objectiveId": "g3-o-operating",
+      "scopeIds": [
+        "g3-s-ordinary-expense"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "広告代の費用科目は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-service-chapter-4",
+      "lessonId": "g3-l-service",
+      "objectiveId": "g3-o-service",
+      "scopeIds": [
+        "g3-s-service-income",
+        "g3-s-rent-expense"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "土地を借りるために支払った使用料の費用科目は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-operating-chapter-5",
+      "lessonId": "g3-l-operating",
+      "objectiveId": "g3-o-operating",
+      "scopeIds": [
+        "g3-s-ordinary-expense"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "業務の電気代を費用とする科目は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-capital-chapter-1",
+      "lessonId": "g3-l-capital",
+      "objectiveId": "g3-o-capital",
+      "scopeIds": [
+        "g3-s-capital"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "設立時に全額資本金とする出資50,000円を受けたとき増える純資産は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-capital-increase-chapter-2",
+      "lessonId": "g3-l-capital-increase",
+      "objectiveId": "g3-o-capital-increase",
+      "scopeIds": [
+        "g3-s-capital-increase"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "資本金100,000円の会社が払込み40,000円の全額を資本金にした後の額は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-tax-property-chapter-3",
+      "lessonId": "g3-l-tax-property",
+      "objectiveId": "g3-o-tax-property",
+      "scopeIds": [
+        "g3-s-property-tax"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "固定資産税を支払ったとき指定される一般的な費用科目は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-tax-sales-chapter-4",
+      "lessonId": "g3-l-tax-sales",
+      "objectiveId": "g3-o-tax-sales",
+      "scopeIds": [
+        "g3-s-consumption-tax"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "仮受消費税8,000円と仮払消費税3,000円の差の未払額は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-tax-profit-chapter-5",
+      "lessonId": "g3-l-tax-profit",
+      "objectiveId": "g3-o-tax-profit",
+      "scopeIds": [
+        "g3-s-income-tax"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "確定税額35,000円から中間納付10,000円を差し引いた未払額は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-books-chapter-1",
+      "lessonId": "g3-l-books",
+      "objectiveId": "g3-o-books",
+      "scopeIds": [
+        "g3-s-sub-books"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "甲社への掛売上18,000円があり、販売前の甲社の売掛金残高は0円でした。乙社の売掛金残高は12,000円で、ほかの得意先の残高はありません。取引先別の帳簿名と、総勘定元帳と照合する合計を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-cash-book-chapter-2",
+      "lessonId": "g3-l-cash-book",
+      "objectiveId": "g3-o-cash-book",
+      "scopeIds": [
+        "g3-s-sub-books",
+        "g3-s-cash-book",
+        "g3-s-bank-book"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "現金前残高25,000円、受入7,000円、支払9,000円です。出納帳の残高と、照合する総勘定元帳の勘定を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-petty-book-chapter-3",
+      "lessonId": "g3-l-petty-book",
+      "objectiveId": "g3-o-petty-book",
+      "scopeIds": [
+        "g3-s-sub-books",
+        "g3-s-petty-book"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "小口現金15,000円から通信費2,000円と交通費4,000円を支払いました。費目別金額と残高は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-books-chapter-4",
+      "lessonId": "g3-l-books",
+      "objectiveId": "g3-o-books",
+      "scopeIds": [
+        "g3-s-sub-books"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "当座預金の支払履歴と勘定別残高を調べます。使う補助簿と主要簿は何ですか。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-cash-book-chapter-5",
+      "lessonId": "g3-l-cash-book",
+      "objectiveId": "g3-o-cash-book",
+      "scopeIds": [
+        "g3-s-sub-books",
+        "g3-s-cash-book",
+        "g3-s-bank-book"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "当座預金40,000円から小切手10,000円を振り出した後、5,000円預け入れました。出納帳残高は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-trade-book-chapter-1",
+      "lessonId": "g3-l-trade-book",
+      "objectiveId": "g3-o-trade-book",
+      "scopeIds": [
+        "g3-s-sub-books",
+        "g3-s-trade-book"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "甲社売掛金24,000円から6,000円を回収し、乙社売掛金は8,000円です。取引先別の残高と合計は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-sales-book-chapter-2",
+      "lessonId": "g3-l-sales-book",
+      "objectiveId": "g3-o-sales-book",
+      "scopeIds": [
+        "g3-s-sub-books",
+        "g3-s-sales-book"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "現金売上20,000円、掛売上30,000円、売上返品4,000円です。純売上高と記入する帳簿は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-asset-book-chapter-3",
+      "lessonId": "g3-l-asset-book",
+      "objectiveId": "g3-o-asset-book",
+      "scopeIds": [
+        "g3-s-sub-books",
+        "g3-s-asset-book"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "備品Aは取得80,000円・償却累計20,000円、Bは取得50,000円・累計10,000円です。個別残高と合計は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-trade-book-chapter-4",
+      "lessonId": "g3-l-trade-book",
+      "objectiveId": "g3-o-trade-book",
+      "scopeIds": [
+        "g3-s-sub-books",
+        "g3-s-trade-book"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "仕入先丙社への買掛金30,000円から12,000円を支払い、丁社への買掛金は9,000円です。各残高と合計は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-sales-book-chapter-5",
+      "lessonId": "g3-l-sales-book",
+      "objectiveId": "g3-o-sales-book",
+      "scopeIds": [
+        "g3-s-sub-books",
+        "g3-s-sales-book"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "掛仕入50,000円のうち5,000円を返品しました。純仕入高と返品を記録する帳簿は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-inventory-chapter-1",
+      "lessonId": "g3-l-inventory",
+      "objectiveId": "g3-o-inventory",
+      "scopeIds": [
+        "g3-s-fifo",
+        "g3-s-moving"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "単価300円の商品8個のうち3個を単価500円で販売しました。売上、払出原価、残数を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-fifo-chapter-2",
+      "lessonId": "g3-l-fifo",
+      "objectiveId": "g3-o-fifo",
+      "scopeIds": [
+        "g3-s-fifo"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "100円で3個、140円で4個を順に仕入れ、5個を先入先出法で払出しました。払出原価と残高は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-moving-chapter-3",
+      "lessonId": "g3-l-moving",
+      "objectiveId": "g3-o-moving",
+      "scopeIds": [
+        "g3-s-moving"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "100円の商品4個と150円の商品4個を受け入れ、移動平均法で2個払出しました。平均単価と残高金額は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-inventory-chapter-4",
+      "lessonId": "g3-l-inventory",
+      "objectiveId": "g3-o-inventory",
+      "scopeIds": [
+        "g3-s-fifo",
+        "g3-s-moving"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "単価200円の商品を9個受け入れ、5個払い出しました。払出原価と残高金額は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-fifo-chapter-5",
+      "lessonId": "g3-l-fifo",
+      "objectiveId": "g3-o-fifo",
+      "scopeIds": [
+        "g3-s-fifo"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "200円で2個、250円で4個を順に仕入れ、3個払出しました。払出原価と残高は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-slip-total-chapter-1",
+      "lessonId": "g3-l-slip-total",
+      "objectiveId": "g3-o-slip-total",
+      "scopeIds": [
+        "g3-s-slip-total"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "領収書だけでなく取引内容を確認するのはなぜですか。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-slip-total-chapter-2",
+      "lessonId": "g3-l-slip-total",
+      "objectiveId": "g3-o-slip-total",
+      "scopeIds": [
+        "g3-s-slip-total"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "現金売上2,000円の入金伝票の相手科目は？",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-slip-total-chapter-3",
+      "lessonId": "g3-l-slip-total",
+      "objectiveId": "g3-o-slip-total",
+      "scopeIds": [
+        "g3-s-slip-total"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "掛け販売5,000円の振替伝票の借方と貸方は？",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-slip-total-chapter-4",
+      "lessonId": "g3-l-slip-total",
+      "objectiveId": "g3-o-slip-total",
+      "scopeIds": [
+        "g3-s-slip-total"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "現金売上2,000円と掛け売上5,000円の売上集計額は？",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-slip-total-chapter-5",
+      "lessonId": "g3-l-slip-total",
+      "objectiveId": "g3-o-slip-total",
+      "scopeIds": [
+        "g3-s-slip-total"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "両側の合計一致だけで漏れを防げますか。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-trial-audit-chapter-1",
+      "lessonId": "g3-l-trial-audit",
+      "objectiveId": "g3-o-trial-audit",
+      "scopeIds": [
+        "g3-s-trial"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "現金の借方合計9,000円、貸方合計2,000円の借方残高は？",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-trial-audit-chapter-2",
+      "lessonId": "g3-l-trial-audit",
+      "objectiveId": "g3-o-trial-audit",
+      "scopeIds": [
+        "g3-s-trial"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "売掛金の月初4,000円に掛け販売3,000円、回収2,000円がありました。月末は？",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-trial-audit-chapter-3",
+      "lessonId": "g3-l-trial-audit",
+      "objectiveId": "g3-o-trial-audit",
+      "scopeIds": [
+        "g3-s-trial"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "借方合計12,000円、貸方合計11,000円の差額は？",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-trial-audit-chapter-4",
+      "lessonId": "g3-l-trial-audit",
+      "objectiveId": "g3-o-trial-audit",
+      "scopeIds": [
+        "g3-s-trial"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "両側とも取引を漏らした場合、左右は必ず不一致になりますか。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-trial-audit-chapter-5",
+      "lessonId": "g3-l-trial-audit",
+      "objectiveId": "g3-o-trial-audit",
+      "scopeIds": [
+        "g3-s-trial"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "借方科目の分類間違いを調べるには何を照合しますか。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-monthly-chapter-1",
+      "lessonId": "g3-l-monthly",
+      "objectiveId": "g3-o-monthly",
+      "scopeIds": [
+        "g3-s-close-monthly"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "3月提供、4月入金で3月末決算の場合、収益の対象期間は？",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-monthly-chapter-2",
+      "lessonId": "g3-l-monthly",
+      "objectiveId": "g3-o-monthly",
+      "scopeIds": [
+        "g3-s-close-monthly"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "決算整理を行う目的は？",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-monthly-chapter-3",
+      "lessonId": "g3-l-monthly",
+      "objectiveId": "g3-o-monthly",
+      "scopeIds": [
+        "g3-s-close-monthly"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "損益計算書が示すものは？",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-monthly-chapter-4",
+      "lessonId": "g3-l-monthly",
+      "objectiveId": "g3-o-monthly",
+      "scopeIds": [
+        "g3-s-close-monthly"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "3月末年度末の会社の4月の月次対象期間は？",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-monthly-chapter-5",
+      "lessonId": "g3-l-monthly",
+      "objectiveId": "g3-o-monthly",
+      "scopeIds": [
+        "g3-s-close-monthly"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "4月入金で5月提供のサービスは、入金だけで4月の成果といえますか。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-stocktake-chapter-1",
+      "lessonId": "g3-l-stocktake",
+      "objectiveId": "g3-o-stocktake",
+      "scopeIds": [
+        "g3-s-close-stock"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "期首1,000円、仕入4,000円、期末2,000円。売上原価はいくらですか。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-cost-chapter-2",
+      "lessonId": "g3-l-cost",
+      "objectiveId": "g3-o-cost",
+      "scopeIds": [
+        "g3-s-close-stock"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "売れ残りの数量4個、単価300円。期末商品はいくらですか。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-supplies-chapter-3",
+      "lessonId": "g3-l-supplies",
+      "objectiveId": "g3-o-supplies",
+      "scopeIds": [
+        "g3-s-close-supplies"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "購入時に費用処理した消耗品の未使用額800円は期末にどの資産へ振り替えますか。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-cost-chapter-4",
+      "lessonId": "g3-l-cost",
+      "objectiveId": "g3-o-cost",
+      "scopeIds": [
+        "g3-s-close-stock"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "期首商品2,000円、仕入6,000円、期末商品1,000円。原価はいくらですか。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-supplies-chapter-5",
+      "lessonId": "g3-l-supplies",
+      "objectiveId": "g3-o-supplies",
+      "scopeIds": [
+        "g3-s-close-supplies"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "貯蔵品として購入した5,000円のうち未使用2,000円。使用額はいくらですか。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-bad-debt-chapter-1",
+      "lessonId": "g3-l-bad-debt",
+      "objectiveId": "g3-o-bad-debt",
+      "scopeIds": [
+        "g3-s-writeoff"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "過年度に償却した債権を現金で回収した際の収益科目は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-allowance-chapter-2",
+      "lessonId": "g3-l-allowance",
+      "objectiveId": "g3-o-allowance",
+      "scopeIds": [
+        "g3-s-allowance",
+        "g3-s-close-allowance"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "債権100,000円の1％の必要引当額はいくらですか。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-allow-use-chapter-3",
+      "lessonId": "g3-l-allow-use",
+      "objectiveId": "g3-o-allow-use",
+      "scopeIds": [
+        "g3-s-allowance",
+        "g3-s-writeoff"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "前期の債権3,000円が貸倒れ、引当金2,000円のとき損失はいくらですか。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-allowance-chapter-4",
+      "lessonId": "g3-l-allowance",
+      "objectiveId": "g3-o-allowance",
+      "scopeIds": [
+        "g3-s-allowance",
+        "g3-s-close-allowance"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "必要引当額1,500円、既存残高1,800円の戻入はいくらですか。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-bad-debt-chapter-5",
+      "lessonId": "g3-l-bad-debt",
+      "objectiveId": "g3-o-bad-debt",
+      "scopeIds": [
+        "g3-s-writeoff"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "当期の売掛金1,500円が貸倒れたときの費用科目は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-deferrals-chapter-1",
+      "lessonId": "g3-l-deferrals",
+      "objectiveId": "g3-o-deferrals",
+      "scopeIds": [
+        "g3-s-close-deferrals"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "年額12,000円の費用の翌期4か月分はいくらですか。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-accrued-chapter-2",
+      "lessonId": "g3-l-accrued",
+      "objectiveId": "g3-o-accrued",
+      "scopeIds": [
+        "g3-s-close-accruals"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "年額6,000円の利息の当期2か月分はいくらですか。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-reversal-chapter-3",
+      "lessonId": "g3-l-reversal",
+      "objectiveId": "g3-o-reversal",
+      "scopeIds": [
+        "g3-s-close-deferrals",
+        "g3-s-close-accruals"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "未払利息1,000円を期首に再振替するとき借方科目は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-deferrals-chapter-4",
+      "lessonId": "g3-l-deferrals",
+      "objectiveId": "g3-o-deferrals",
+      "scopeIds": [
+        "g3-s-close-deferrals"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "翌期に属する受取済みの収益を表す負債は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-accrued-chapter-5",
+      "lessonId": "g3-l-accrued",
+      "objectiveId": "g3-o-accrued",
+      "scopeIds": [
+        "g3-s-close-accruals"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "当期に発生し未収の利息を表す資産は。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-adjustments-chapter-1",
+      "lessonId": "g3-l-adjustments",
+      "objectiveId": "g3-o-adjustments",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "当座預金の期末貸方残高5,000円の一勘定制の振替仕訳は？",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-adjustments-chapter-2",
+      "lessonId": "g3-l-adjustments",
+      "objectiveId": "g3-o-adjustments",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "取得価額60,000円、耐用年数5年、残存価額0円、定額法、6か月分の償却額は？",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-adjustments-chapter-3",
+      "lessonId": "g3-l-adjustments",
+      "objectiveId": "g3-o-adjustments",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "期首商品10,000円、仕入50,000円、期末商品8,000円の売上原価は？",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-adjustments-chapter-4",
+      "lessonId": "g3-l-adjustments",
+      "objectiveId": "g3-o-adjustments",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "貸倒引当金の必要残高3,000円、既存残高1,000円の差額補充額は？",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-adjustments-chapter-5",
+      "lessonId": "g3-l-adjustments",
+      "objectiveId": "g3-o-adjustments",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "保険料12,000円のうち翌期分3,000円を整理すると当期費用は？",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-adjusted-trial-chapter-1",
+      "lessonId": "g3-l-adjusted-trial",
+      "objectiveId": "g3-o-adjusted-trial",
+      "scopeIds": [
+        "g3-s-adjusted-trial"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "保険料の借方残高12,000円から貸方修正4,000円を引いた整理後残高は？",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-adjusted-trial-chapter-2",
+      "lessonId": "g3-l-adjusted-trial",
+      "objectiveId": "g3-o-adjusted-trial",
+      "scopeIds": [
+        "g3-s-adjusted-trial"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "整理後残高の前払保険料4,000円は、精算表の損益計算書欄と貸借対照表欄のどちらの、どちら側に記入しますか。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-adjusted-trial-chapter-3",
+      "lessonId": "g3-l-adjusted-trial",
+      "objectiveId": "g3-o-adjusted-trial",
+      "scopeIds": [
+        "g3-s-adjusted-trial"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "売上60,000円、給料30,000円、保険料8,000円の利益は？",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-adjusted-trial-chapter-4",
+      "lessonId": "g3-l-adjusted-trial",
+      "objectiveId": "g3-o-adjusted-trial",
+      "scopeIds": [
+        "g3-s-adjusted-trial"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "精算表に純利益を記入する両欄の側は？",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-adjusted-trial-chapter-5",
+      "lessonId": "g3-l-adjusted-trial",
+      "objectiveId": "g3-o-adjusted-trial",
+      "scopeIds": [
+        "g3-s-adjusted-trial"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "整理後試算表が貸借一致しただけで科目分類の正しさを断定できますか。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-reading-chapter-1",
+      "lessonId": "g3-l-reading",
+      "objectiveId": "g3-o-reading",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "売上100,000円、費用85,000円の純利益は？",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-reading-chapter-2",
+      "lessonId": "g3-l-reading",
+      "objectiveId": "g3-o-reading",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "期首繰越利益剰余金50,000円に利益15,000円を加え、他の増減がない場合の期末は？",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-reading-chapter-3",
+      "lessonId": "g3-l-reading",
+      "objectiveId": "g3-o-reading",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "配当10,000円の決定後に預金から支払うとき、減らす負債は？",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-reading-chapter-4",
+      "lessonId": "g3-l-reading",
+      "objectiveId": "g3-o-reading",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "売掛金30,000円に対応する貸倒引当金が1,000円から1,500円へ増えました。売掛金の控除後表示額と、前回との差を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-reading-chapter-5",
+      "lessonId": "g3-l-reading",
+      "objectiveId": "g3-o-reading",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "同じ利益で現金が少ない会社について、売掛金以外に調べる対象を一つ挙げてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-subsidiary-close-chapter-1",
+      "lessonId": "g3-l-subsidiary-close",
+      "objectiveId": "g3-o-subsidiary-close",
+      "scopeIds": [
+        "g3-s-sub-close"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "売上38,000円と仕入21,000円のみを損益に振り替えたときの残高の側と金額を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-subsidiary-close-chapter-2",
+      "lessonId": "g3-l-subsidiary-close",
+      "objectiveId": "g3-o-subsidiary-close",
+      "scopeIds": [
+        "g3-s-sub-close"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "損益の貸方残高が6,000円です。これを消す仕訳の借方と貸方を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-subsidiary-close-chapter-3",
+      "lessonId": "g3-l-subsidiary-close",
+      "objectiveId": "g3-o-subsidiary-close",
+      "scopeIds": [
+        "g3-s-sub-close"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "借入金の貸方残高31,000円を繰り越します。期末と翌期首の元帳記入を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-subsidiary-close-chapter-4",
+      "lessonId": "g3-l-subsidiary-close",
+      "objectiveId": "g3-o-subsidiary-close",
+      "scopeIds": [
+        "g3-s-sub-close"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "仕入先別の買掛金が2社で11,000円と4,500円、総勘定元帳も15,500円です。照合結果と新年度に引き継ぐ明細を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-subsidiary-close-chapter-5",
+      "lessonId": "g3-l-subsidiary-close",
+      "objectiveId": "g3-o-subsidiary-close",
+      "scopeIds": [
+        "g3-s-sub-close"
+      ],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "翌期借方の現金24,000円と商品16,000円、貸方の買掛金10,000円と資本金30,000円だけが残りました。左右の合計と確認結果を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-time-chapter-1",
+      "lessonId": "g3-l-time",
+      "objectiveId": "g3-o-time",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "買掛金8,100円を普通預金から支払いました。借方と貸方を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-time-chapter-2",
+      "lessonId": "g3-l-time",
+      "objectiveId": "g3-o-time",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "取引先別残高が9,200円と6,800円、元帳残高が15,000円です。差額と差の向きを答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-time-chapter-3",
+      "lessonId": "g3-l-time",
+      "objectiveId": "g3-o-time",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "決算日に当期分の水道光熱費2,400円が未払いです。当期費用と当期負債の増減を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-time-chapter-4",
+      "lessonId": "g3-l-time",
+      "objectiveId": "g3-o-time",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "第1問15分・第2問15分・第3問25分で解いた場合、60分のうち確認に残る時間は何分ですか。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-time-chapter-5",
+      "lessonId": "g3-l-time",
+      "objectiveId": "g3-o-time",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "計算用紙の純利益が13,600円、解答欄には136,000円と記入しました。最初に確認すべき差と訂正後の値を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-mock-chapter-1",
+      "lessonId": "g3-l-mock",
+      "objectiveId": "g3-o-mock",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "当期に売上20,000円、売上原価12,000円、減価償却費3,000円が発生し、それ以外の損益がありません。利益と金額を一つ変えた場合の効果を答えてください。具体的には償却費が4,000円なら利益はいくらですか。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-mock-chapter-2",
+      "lessonId": "g3-l-mock",
+      "objectiveId": "g3-o-mock",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "普通預金で借入元本30,000円を返済し、同時に当期の利息600円を支払いました。この取引による預金と利益の減少額を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-mock-chapter-3",
+      "lessonId": "g3-l-mock",
+      "objectiveId": "g3-o-mock",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "決算で資産が50,000円、負債が20,000円でした。翌期首に引き継ぐ純資産の合計と検算式を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-mock-chapter-4",
+      "lessonId": "g3-l-mock",
+      "objectiveId": "g3-o-mock",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "模試で32点・16点・18点でした。合計と70点までの不足点を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    },
+    {
+      "id": "g3-e-mock-chapter-5",
+      "lessonId": "g3-l-mock",
+      "objectiveId": "g3-o-mock",
+      "scopeIds": [],
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "difficulty": "apply",
+      "assessment": "売掛金残高12,000円の全額を翌期に現金で回収しました。貸倒れや割引はありません。翌期の現金と翌期利益への影響を答えてください。",
+      "status": "written",
+      "verification": "reviewed"
+    }
+  ],
+  "mockExams": [
+    {
+      "id": "g3-m-1",
+      "title": "通期の基本取引",
+      "minutes": 60,
+      "totalPoints": 100,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "status": "written",
+      "verification": "reviewed",
+      "sections": [
+        {
+          "slot": "q1",
+          "points": 45,
+          "format": "独立した取引の仕訳"
+        },
+        {
+          "slot": "q2a",
+          "points": 10,
+          "format": "帳簿・勘定の記入"
+        },
+        {
+          "slot": "q2b",
+          "points": 10,
+          "format": "資料読解・集計"
+        },
+        {
+          "slot": "q3",
+          "points": 35,
+          "format": "勘定式財務諸表"
+        }
+      ],
+      "variants": {
+        "2026": [
+          {
+            "id": "g3-m-1-2026-q1-01",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-basics-finance"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-1-2026-q1-02",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-account-rule"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-1-2026-q1-03",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-paper-check"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-1-2026-q1-04",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-agency"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-1-2026-q1-05",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-note-loan"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-1-2026-q1-06",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-sale-fixed"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-1-2026-q1-07",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-interest"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-1-2026-q1-08",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-capital-increase"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-1-2026-q1-09",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-1-2026-q1-10",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-1-2026-q1-11",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-1-2026-q1-12",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-1-2026-q1-13",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-1-2026-q1-14",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-1-2026-q1-15",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-1-2026-q2a-01",
+            "section": "q2a",
+            "points": 10,
+            "scopeIds": [
+              "g3-s-main-books",
+              "g3-s-moving"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-1-2026-q2b-01",
+            "section": "q2b",
+            "points": 10,
+            "scopeIds": [
+              "g3-s-bank-book"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-1-2026-q3-01",
+            "section": "q3",
+            "points": 35,
+            "scopeIds": [
+              "g3-s-worksheet",
+              "g3-s-close-deferrals",
+              "g3-s-pl"
+            ],
+            "status": "written"
+          }
+        ],
+        "2027": [
+          {
+            "id": "g3-m-1-2027-q1-01",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-basics-finance"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-1-2027-q1-02",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-account-rule"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-1-2027-q1-03",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-petty"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-1-2027-q1-04",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-suspense"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-1-2027-q1-05",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-three"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-1-2027-q1-06",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-straight"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-1-2027-q1-07",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-interest"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-1-2027-q1-08",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-capital-increase"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-1-2027-q1-09",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-1-2027-q1-10",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-1-2027-q1-11",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-1-2027-q1-12",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-1-2027-q1-13",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-1-2027-q1-14",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-1-2027-q1-15",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-1-2027-q2a-01",
+            "section": "q2a",
+            "points": 10,
+            "scopeIds": [
+              "g3-s-main-books",
+              "g3-s-asset-book"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-1-2027-q2b-01",
+            "section": "q2b",
+            "points": 10,
+            "scopeIds": [
+              "g3-s-bank-book"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-1-2027-q3-01",
+            "section": "q3",
+            "points": 35,
+            "scopeIds": [
+              "g3-s-worksheet",
+              "g3-s-close-deferrals",
+              "g3-s-pl"
+            ],
+            "status": "planned"
+          }
+        ]
+      },
+      "publishedYears": [
+        2026
+      ]
+    },
+    {
+      "id": "g3-m-2",
+      "title": "証ひょう・補助簿",
+      "minutes": 60,
+      "totalPoints": 100,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "status": "written",
+      "verification": "reviewed",
+      "sections": [
+        {
+          "slot": "q1",
+          "points": 45,
+          "format": "独立した取引の仕訳"
+        },
+        {
+          "slot": "q2a",
+          "points": 10,
+          "format": "帳簿・勘定の記入"
+        },
+        {
+          "slot": "q2b",
+          "points": 10,
+          "format": "資料読解・集計"
+        },
+        {
+          "slot": "q3",
+          "points": 35,
+          "format": "精算表"
+        }
+      ],
+      "variants": {
+        "2026": [
+          {
+            "id": "g3-m-2-2026-q1-01",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-basics-income"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-2-2026-q1-02",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-journal"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-2-2026-q1-03",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-petty"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-2-2026-q1-04",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-suspense"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-2-2026-q1-05",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-card"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-2-2026-q1-06",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-straight"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-2-2026-q1-07",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-writeoff"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-2-2026-q1-08",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-reserve"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-2-2026-q1-09",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-2-2026-q1-10",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-2-2026-q1-11",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-2-2026-q1-12",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-2-2026-q1-13",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-2-2026-q1-14",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-2-2026-q1-15",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-2-2026-q2a-01",
+            "section": "q2a",
+            "points": 10,
+            "scopeIds": [
+              "g3-s-sub-books",
+              "g3-s-asset-book"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-2-2026-q2b-01",
+            "section": "q2b",
+            "points": 10,
+            "scopeIds": [
+              "g3-s-petty-book"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-2-2026-q3-01",
+            "section": "q3",
+            "points": 35,
+            "scopeIds": [
+              "g3-s-close-overdraft",
+              "g3-s-close-accruals",
+              "g3-s-bs"
+            ],
+            "status": "written"
+          }
+        ],
+        "2027": [
+          {
+            "id": "g3-m-2-2027-q1-01",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-basics-income"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-2-2027-q1-02",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-journal"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-2-2027-q1-03",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-trade"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-2-2027-q1-04",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-voucher"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-2-2027-q1-05",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-perpetual"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-2-2027-q1-06",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-declining"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-2-2027-q1-07",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-writeoff"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-2-2027-q1-08",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-reserve"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-2-2027-q1-09",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-2-2027-q1-10",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-2-2027-q1-11",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-2-2027-q1-12",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-2-2027-q1-13",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-2-2027-q1-14",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-2-2027-q1-15",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-2-2027-q2a-01",
+            "section": "q2a",
+            "points": 10,
+            "scopeIds": [
+              "g3-s-sub-books",
+              "g3-s-trial"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-2-2027-q2b-01",
+            "section": "q2b",
+            "points": 10,
+            "scopeIds": [
+              "g3-s-petty-book"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-2-2027-q3-01",
+            "section": "q3",
+            "points": 35,
+            "scopeIds": [
+              "g3-s-close-overdraft",
+              "g3-s-close-accruals",
+              "g3-s-bs"
+            ],
+            "status": "planned"
+          }
+        ]
+      },
+      "publishedYears": [
+        2026
+      ]
+    },
+    {
+      "id": "g3-m-3",
+      "title": "元帳と決算整理",
+      "minutes": 60,
+      "totalPoints": 100,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "status": "written",
+      "verification": "reviewed",
+      "sections": [
+        {
+          "slot": "q1",
+          "points": 45,
+          "format": "独立した取引の仕訳"
+        },
+        {
+          "slot": "q2a",
+          "points": 10,
+          "format": "帳簿・勘定の記入"
+        },
+        {
+          "slot": "q2b",
+          "points": 10,
+          "format": "資料読解・集計"
+        },
+        {
+          "slot": "q3",
+          "points": 35,
+          "format": "整理後残高試算表"
+        }
+      ],
+      "variants": {
+        "2026": [
+          {
+            "id": "g3-m-3-2026-q1-01",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-basics-statements"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-3-2026-q1-02",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-journal-balance"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-3-2026-q1-03",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-trade"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-3-2026-q1-04",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-voucher"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-3-2026-q1-05",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-allowance"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-3-2026-q1-06",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-service-income"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-3-2026-q1-07",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-property-tax"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-3-2026-q1-08",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-retained"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-3-2026-q1-09",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-3-2026-q1-10",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-3-2026-q1-11",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-3-2026-q1-12",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-3-2026-q1-13",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-3-2026-q1-14",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-3-2026-q1-15",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-3-2026-q2a-01",
+            "section": "q2a",
+            "points": 10,
+            "scopeIds": [
+              "g3-s-evidence",
+              "g3-s-trial"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-3-2026-q2b-01",
+            "section": "q2b",
+            "points": 10,
+            "scopeIds": [
+              "g3-s-trade-book"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-3-2026-q3-01",
+            "section": "q3",
+            "points": 35,
+            "scopeIds": [
+              "g3-s-close-stock",
+              "g3-s-close-monthly"
+            ],
+            "status": "written"
+          }
+        ],
+        "2027": [
+          {
+            "id": "g3-m-3-2027-q1-01",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-basics-statements"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-3-2027-q1-02",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-journal-balance"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-3-2027-q1-03",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-loan"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-3-2027-q1-04",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-deposit-bond"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-3-2027-q1-05",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-returns"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-3-2027-q1-06",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-service-income"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-3-2027-q1-07",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-property-tax"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-3-2027-q1-08",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-retained"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-3-2027-q1-09",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-3-2027-q1-10",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-3-2027-q1-11",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-3-2027-q1-12",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-3-2027-q1-13",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-3-2027-q1-14",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-3-2027-q1-15",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-3-2027-q2a-01",
+            "section": "q2a",
+            "points": 10,
+            "scopeIds": [
+              "g3-s-evidence",
+              "g3-s-main-close"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-3-2027-q2b-01",
+            "section": "q2b",
+            "points": 10,
+            "scopeIds": [
+              "g3-s-trade-book"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-3-2027-q3-01",
+            "section": "q3",
+            "points": 35,
+            "scopeIds": [
+              "g3-s-close-stock",
+              "g3-s-close-monthly"
+            ],
+            "status": "planned"
+          }
+        ]
+      },
+      "publishedYears": [
+        2026
+      ]
+    },
+    {
+      "id": "g3-m-4",
+      "title": "棚卸・期間配分",
+      "minutes": 60,
+      "totalPoints": 100,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "status": "written",
+      "verification": "reviewed",
+      "sections": [
+        {
+          "slot": "q1",
+          "points": 45,
+          "format": "独立した取引の仕訳"
+        },
+        {
+          "slot": "q2a",
+          "points": 10,
+          "format": "帳簿・勘定の記入"
+        },
+        {
+          "slot": "q2b",
+          "points": 10,
+          "format": "資料読解・集計"
+        },
+        {
+          "slot": "q3",
+          "points": 35,
+          "format": "勘定式財務諸表"
+        }
+      ],
+      "variants": {
+        "2026": [
+          {
+            "id": "g3-m-4-2026-q1-01",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-transaction"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-4-2026-q1-02",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-cash"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-4-2026-q1-03",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-loan"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-4-2026-q1-04",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-deposit-bond"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-4-2026-q1-05",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-three"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-4-2026-q1-06",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-rent-expense"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-4-2026-q1-07",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-income-tax"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-4-2026-q1-08",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-dividend"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-4-2026-q1-09",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-4-2026-q1-10",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-4-2026-q1-11",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-4-2026-q1-12",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-4-2026-q1-13",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-4-2026-q1-14",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-4-2026-q1-15",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-4-2026-q2a-01",
+            "section": "q2a",
+            "points": 10,
+            "scopeIds": [
+              "g3-s-slips",
+              "g3-s-main-close"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-4-2026-q2b-01",
+            "section": "q2b",
+            "points": 10,
+            "scopeIds": [
+              "g3-s-note-book"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-4-2026-q3-01",
+            "section": "q3",
+            "points": 35,
+            "scopeIds": [
+              "g3-s-close-allowance",
+              "g3-s-adjusted-trial"
+            ],
+            "status": "planned"
+          }
+        ],
+        "2027": [
+          {
+            "id": "g3-m-4-2027-q1-01",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-transaction"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-4-2027-q1-02",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-cash"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-4-2027-q1-03",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-other"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-4-2027-q1-04",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-electronic"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-4-2027-q1-05",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-fixed"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-4-2027-q1-06",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-rent-expense"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-4-2027-q1-07",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-income-tax"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-4-2027-q1-08",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-dividend"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-4-2027-q1-09",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-4-2027-q1-10",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-4-2027-q1-11",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-4-2027-q1-12",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-4-2027-q1-13",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-4-2027-q1-14",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-4-2027-q1-15",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-4-2027-q2a-01",
+            "section": "q2a",
+            "points": 10,
+            "scopeIds": [
+              "g3-s-slips",
+              "g3-s-sub-close"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-4-2027-q2b-01",
+            "section": "q2b",
+            "points": 10,
+            "scopeIds": [
+              "g3-s-sales-book"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-4-2027-q3-01",
+            "section": "q3",
+            "points": 35,
+            "scopeIds": [
+              "g3-s-close-allowance",
+              "g3-s-adjusted-trial"
+            ],
+            "status": "written"
+          }
+        ]
+      },
+      "publishedYears": [
+        2027
+      ]
+    },
+    {
+      "id": "g3-m-5",
+      "title": "固定資産・純資産",
+      "minutes": 60,
+      "totalPoints": 100,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "status": "written",
+      "verification": "reviewed",
+      "sections": [
+        {
+          "slot": "q1",
+          "points": 45,
+          "format": "独立した取引の仕訳"
+        },
+        {
+          "slot": "q2a",
+          "points": 10,
+          "format": "帳簿・勘定の記入"
+        },
+        {
+          "slot": "q2b",
+          "points": 10,
+          "format": "資料読解・集計"
+        },
+        {
+          "slot": "q3",
+          "points": 35,
+          "format": "精算表"
+        }
+      ],
+      "variants": {
+        "2026": [
+          {
+            "id": "g3-m-5-2026-q1-01",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-elements"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-5-2026-q1-02",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-cash-difference"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-5-2026-q1-03",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-other"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-5-2026-q1-04",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-paper-note"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-5-2026-q1-05",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-returns"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-5-2026-q1-06",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-payroll"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-5-2026-q1-07",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-consumption-tax"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-5-2026-q1-08",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-5-2026-q1-09",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-5-2026-q1-10",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-5-2026-q1-11",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-5-2026-q1-12",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-5-2026-q1-13",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-5-2026-q1-14",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-5-2026-q1-15",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-5-2026-q2a-01",
+            "section": "q2a",
+            "points": 10,
+            "scopeIds": [
+              "g3-s-slip-total",
+              "g3-s-sub-close"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-5-2026-q2b-01",
+            "section": "q2b",
+            "points": 10,
+            "scopeIds": [
+              "g3-s-sales-book"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-5-2026-q3-01",
+            "section": "q3",
+            "points": 35,
+            "scopeIds": [
+              "g3-s-close-depr",
+              "g3-s-income-transfer"
+            ],
+            "status": "planned"
+          }
+        ],
+        "2027": [
+          {
+            "id": "g3-m-5-2027-q1-01",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-elements"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-5-2027-q1-02",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-cash-difference"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-5-2027-q1-03",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-advances"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-5-2027-q1-04",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-card"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-5-2027-q1-05",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-sale-fixed"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-5-2027-q1-06",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-payroll"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-5-2027-q1-07",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-consumption-tax"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-5-2027-q1-08",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-5-2027-q1-09",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-5-2027-q1-10",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-5-2027-q1-11",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-5-2027-q1-12",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-5-2027-q1-13",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-5-2027-q1-14",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-5-2027-q1-15",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-5-2027-q2a-01",
+            "section": "q2a",
+            "points": 10,
+            "scopeIds": [
+              "g3-s-slip-total"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-5-2027-q2b-01",
+            "section": "q2b",
+            "points": 10,
+            "scopeIds": [
+              "g3-s-fifo"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-5-2027-q3-01",
+            "section": "q3",
+            "points": 35,
+            "scopeIds": [
+              "g3-s-close-depr",
+              "g3-s-income-transfer"
+            ],
+            "status": "written"
+          }
+        ]
+      },
+      "publishedYears": [
+        2027
+      ]
+    },
+    {
+      "id": "g3-m-6",
+      "title": "初見総合",
+      "minutes": 60,
+      "totalPoints": 100,
+      "applicableYears": [
+        2026,
+        2027
+      ],
+      "status": "written",
+      "verification": "reviewed",
+      "sections": [
+        {
+          "slot": "q1",
+          "points": 45,
+          "format": "独立した取引の仕訳"
+        },
+        {
+          "slot": "q2a",
+          "points": 10,
+          "format": "帳簿・勘定の記入"
+        },
+        {
+          "slot": "q2b",
+          "points": 10,
+          "format": "資料読解・集計"
+        },
+        {
+          "slot": "q3",
+          "points": 35,
+          "format": "整理後残高試算表"
+        }
+      ],
+      "variants": {
+        "2026": [
+          {
+            "id": "g3-m-6-2026-q1-01",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-account"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-6-2026-q1-02",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-deposits"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-6-2026-q1-03",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-advances"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-6-2026-q1-04",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-electronic"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-6-2026-q1-05",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-fixed"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-6-2026-q1-06",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-ordinary-expense"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-6-2026-q1-07",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-capital"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-6-2026-q1-08",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-6-2026-q1-09",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-6-2026-q1-10",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-6-2026-q1-11",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-6-2026-q1-12",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-6-2026-q1-13",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-6-2026-q1-14",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-6-2026-q1-15",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-6-2026-q2a-01",
+            "section": "q2a",
+            "points": 10,
+            "scopeIds": [
+              "g3-s-cash-book"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-6-2026-q2b-01",
+            "section": "q2b",
+            "points": 10,
+            "scopeIds": [
+              "g3-s-fifo"
+            ],
+            "status": "planned"
+          },
+          {
+            "id": "g3-m-6-2026-q3-01",
+            "section": "q3",
+            "points": 35,
+            "scopeIds": [
+              "g3-s-close-supplies",
+              "g3-s-retained-transfer"
+            ],
+            "status": "planned"
+          }
+        ],
+        "2027": [
+          {
+            "id": "g3-m-6-2027-q1-01",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-account"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-6-2027-q1-02",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-deposits"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-6-2027-q1-03",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-agency"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-6-2027-q1-04",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-allowance"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-6-2027-q1-05",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-discard"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-6-2027-q1-06",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-ordinary-expense"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-6-2027-q1-07",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [
+              "g3-s-capital"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-6-2027-q1-08",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-6-2027-q1-09",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-6-2027-q1-10",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-6-2027-q1-11",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-6-2027-q1-12",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-6-2027-q1-13",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-6-2027-q1-14",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-6-2027-q1-15",
+            "section": "q1",
+            "points": 3,
+            "scopeIds": [],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-6-2027-q2a-01",
+            "section": "q2a",
+            "points": 10,
+            "scopeIds": [
+              "g3-s-cash-book"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-6-2027-q2b-01",
+            "section": "q2b",
+            "points": 10,
+            "scopeIds": [
+              "g3-s-moving"
+            ],
+            "status": "written"
+          },
+          {
+            "id": "g3-m-6-2027-q3-01",
+            "section": "q3",
+            "points": 35,
+            "scopeIds": [
+              "g3-s-close-supplies",
+              "g3-s-retained-transfer"
+            ],
+            "status": "written"
+          }
+        ]
+      },
+      "publishedYears": [
+        2027
+      ]
+    }
+  ]
+}

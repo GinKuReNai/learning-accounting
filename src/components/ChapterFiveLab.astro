@@ -1,0 +1,80 @@
+---
+import { accountExamples, bankAccount } from '../lib/chapter-five';
+interface Props { mode: 'accounts' | 'sides' | 'balance' }
+const { mode } = Astro.props;
+const yen = (value: number) => `${value.toLocaleString('ja-JP')}円`;
+const initial = bankAccount(10_000);
+---
+<section class="accounting-lab" data-chapter-five={mode} aria-labelledby="chapter-five-title">
+  <h2 id="chapter-five-title">{mode === 'accounts' ? '出来事を科目に結び付ける' : mode === 'sides' ? '増減と記入する側を比べる' : '返済額を変えて預金残高を見る'}</h2>
+  {mode === 'balance' ? <>
+    <p>普通預金は0円から始めます。家賃は4,000円で固定し、借入元本の返済額だけを変えます。</p>
+    <label for="repayment-five">借入元本の返済額（円）</label>
+    <input id="repayment-five" type="range" min="0" max="100000" step="1000" value="10000" />
+    <output for="repayment-five">10,000円</output>
+    <div class="table-scroll" role="region" aria-label="普通預金のT勘定" tabindex="0">
+      <table class="t-account">
+        <caption>普通預金のT勘定</caption>
+        <thead><tr><th scope="col">借方（左）</th><th scope="col">貸方（右）</th></tr></thead>
+        <tbody>
+          {initial.debit.map(([label, amount], index) => <tr>
+            <td>{label}<br />{yen(amount)}</td>
+            <td>{initial.credit[index]?.[0]}<br />{index === 1 ? <span data-repayment>{yen(initial.credit[1][1])}</span> : initial.credit[index] && yen(initial.credit[index][1])}</td>
+          </tr>)}
+        </tbody>
+        <tfoot><tr><td>合計 {yen(initial.debitTotal)}</td><td>合計 <span data-credit-total>{yen(initial.creditTotal)}</span></td></tr></tfoot>
+      </table>
+    </div>
+    <p aria-live="polite" data-bank-balance>借方残高 402,000円</p>
+  </> : <>
+    <label for="account-example-five">{mode === 'accounts' ? '会社で確認した内容' : '勘定科目'}</label>
+    <select id="account-example-five">
+      {accountExamples.map(({ account, evidence }, index) => <option value={index}>{mode === 'accounts' ? evidence : account}</option>)}
+    </select>
+    {mode === 'sides' && <label class="scenario-option"><input type="checkbox" data-decrease /> 減少・取消しの場合を見る</label>}
+    <p aria-live="polite"><strong data-category>{accountExamples[0].category}</strong>の <strong data-account>{accountExamples[0].account}</strong>{mode === 'sides' && <> ／ 記入する側 <strong data-side>借方</strong></>}</p>
+    {mode === 'sides' && <p>収益と費用の減少は、この例では元の発生を取り消す場合です。</p>}
+  </>}
+  <noscript><p>初期状態を表示しています。条件の切替にはJavaScriptが必要です。</p></noscript>
+</section>
+
+<script>
+  import { accountExamples, bankAccount, postingSide } from '../lib/chapter-five';
+  const lab = document.querySelector<HTMLElement>('[data-chapter-five]');
+  if (lab) {
+    const yen = (value: number) => `${value.toLocaleString('ja-JP')}円`;
+    const select = lab.querySelector('select');
+    const decrease = lab.querySelector<HTMLInputElement>('[data-decrease]');
+    const range = lab.querySelector<HTMLInputElement>('input[type=range]');
+    if (select) {
+      const update = () => {
+        const example = accountExamples[Number(select.value)];
+        lab.querySelector('[data-category]')!.textContent = example.category;
+        lab.querySelector('[data-account]')!.textContent = example.account;
+        const side = lab.querySelector('[data-side]');
+        if (side) side.textContent = postingSide(example, !decrease?.checked);
+      };
+      select.addEventListener('change', update);
+      decrease?.addEventListener('change', update);
+      update();
+    } else if (range) {
+      const update = () => {
+        const { creditTotal, balance } = bankAccount(range.valueAsNumber);
+        const value = yen(range.valueAsNumber);
+        lab.querySelector('output')!.value = value;
+        lab.querySelector('[data-repayment]')!.textContent = value;
+        lab.querySelector('[data-credit-total]')!.textContent = yen(creditTotal);
+        lab.querySelector('[data-bank-balance]')!.textContent = `${balance.side}残高 ${yen(balance.amount)}`;
+      };
+      range.addEventListener('input', update);
+      update();
+    }
+  }
+</script>
+<style>
+  select { display: block; width: 100%; font: inherit; }
+  .t-account td, .t-account th { min-width: 7rem; }
+  .t-account tr > :first-child { border-inline-end: 2px solid var(--sl-color-gray-4); }
+  .t-account caption { border-block-end: 2px solid var(--sl-color-gray-4); }
+  [data-bank-balance] { font-weight: 700; }
+</style>

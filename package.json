@@ -1,0 +1,26 @@
+{
+  "name": "learning-accounting",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.22.3"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "validate": "node scripts/validate-design.mjs && node scripts/validate-chapter-one.mjs && node scripts/validate-chapter-two.mjs && node scripts/validate-chapter-three.mjs && node scripts/validate-chapter-four.mjs && node scripts/validate-chapter-five.mjs && node scripts/validate-chapter-six.mjs && node scripts/validate-chapter-seven.mjs && node scripts/validate-chapter-eight.mjs && node scripts/validate-chapter-nine.mjs && node scripts/validate-chapter-ten.mjs && node scripts/validate-chapters-eleven-to-twenty-nine.mjs && node scripts/validate-mocks.mjs",
+    "validate:links": "node scripts/validate-site.mjs",
+    "ci": "npm run validate && npm run check && npm run build && npm run validate:links",
+    "tasks": "node scripts/list-ready-tasks.mjs"
+  },
+  "dependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@astrojs/mdx": "^8.2.0",
+    "@astrojs/starlight": "^0.43.3",
+    "astro": "^7.5.1",
+    "cheerio": "^1.2.0",
+    "typescript": "^6.0.3"
+  }
+}

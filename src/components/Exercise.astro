@@ -1,0 +1,21 @@
+---
+import { getExercise } from '../lib/curriculum';
+import JournalEntry from './JournalEntry.astro';
+
+interface Props { id: string; label?: string }
+const exercise = getExercise(Astro.props.id);
+---
+<section id={exercise.id} class="study-panel" aria-label="演習問題">
+  <p><strong>{Astro.props.label ?? (exercise.difficulty === 'basic' ? '基本' : '応用')}</strong></p>
+  <p>{exercise.prompt}</p>
+  <details>
+    <summary>解答と解説を表示</summary>
+    {typeof exercise.answer === 'string' ? <p><strong>{exercise.answer}</strong></p> : <JournalEntry caption="解答の仕訳（円）" lines={exercise.answer} />}
+    {exercise.answerNote && <p><strong>{exercise.answerNote}</strong></p>}
+    <p>{exercise.explanation}</p>
+    <p>よくある誤り　{exercise.commonError}</p>
+    <ul>
+      {exercise.scoring.map(({ criterion, points }) => <li>{criterion}（{points}点）</li>)}
+    </ul>
+  </details>
+</section>

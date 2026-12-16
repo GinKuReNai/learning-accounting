@@ -1,0 +1,122 @@
+---
+import JournalEntry from './JournalEntry.astro';
+import { editionPath, getCoverage, getLesson, getMockScopeIds } from '../lib/curriculum';
+import type { MockExam } from '../lib/mock-grading';
+
+interface Props { exam: MockExam }
+const { exam } = Astro.props;
+const edition = String(exam.year);
+const groups = [
+  { id: 'q1', title: '第1問　仕訳', points: 45 },
+  { id: 'q2a', title: '第2問（1）', points: 10 },
+  { id: 'q2b', title: '第2問（2）', points: 10 },
+  { id: 'q3', title: '第3問　決算', points: 35 },
+] as const;
+const scopeTitles = new Map(getCoverage(edition).map(({ id, title }) => [id, title]));
+const reviewLinks = (lessonId: string) => {
+  const lesson = getLesson(lessonId);
+  return { href: editionPath(edition, lesson.id), title: lesson.title, exercise: lesson.exerciseIds[0] };
+};
+---
+<div data-mock={JSON.stringify(exam)}>
+  <p>制限時間60分、100点満点です。開始後は再読み込みしても同じタブで続きから再開できます。時間切れになると自動で採点します。</p>
+  <p>仕訳は勘定科目を教材の表記で入力し、借方・貸方・金額のすべてが正しければ3点です。使わない行は空欄にします。第2問・第3問は欄ごとの配点で採点します。</p>
+  <noscript><p>模試の開始と採点にはJavaScriptが必要です。</p></noscript>
+  <div class="mock-controls">
+    <button type="button" data-start disabled>60分の模試を開始</button>
+    <span data-clock hidden><span>残り時間 </span><output role="timer" aria-live="off">60:00</output></span>
+  </div>
+  <p data-storage-warning hidden>このブラウザ設定では再読み込み時に答案を復元できません。</p>
+  <section class="mock-result accounting-lab" data-result hidden tabindex="-1" aria-labelledby="mock-result-title">
+    <h2 id="mock-result-title">採点結果</h2>
+    <p data-score></p>
+    <ul data-section-scores></ul>
+    <h3>誤答・未記入の振り返り</h3>
+    <ul data-errors></ul>
+    <p data-perfect hidden>すべて正解です。各問の解説を下で確認できます。</p>
+    <button type="button" data-reset>答案を消して解き直す</button>
+  </section>
+  <form data-mock-form hidden autocomplete="off">
+    <nav aria-label="大問へ移動">
+      {groups.map((group) => <a href={`#${group.id}`}>{group.title}</a>)}
+    </nav>
+    {groups.map((group) => (
+      <section aria-labelledby={group.id}>
+        <h2 id={group.id}>{group.title}（{group.points}点）</h2>
+        {exam.questions.filter((question) => question.section === group.id).map((question, index) => {
+          const review = reviewLinks(question.lessonId);
+          const scopes = getMockScopeIds(question);
+          return (
+            <article id={question.id} class="mock-question">
+              <h3>{group.id === 'q1' ? `仕訳 ${index + 1}` : '資料と解答欄'}</h3>
+              <p class="mock-prompt">{question.prompt}</p>
+              <fieldset>
+                <legend>答案</legend>
+                {question.journal ? (
+                  <div class="mock-journal">
+                    {(['debit', 'credit'] as const).map((side) => (
+                      <div>
+                        <h4>{side === 'debit' ? '借方' : '貸方'}</h4>
+                        {Array.from({ length: 3 }, (_, row) => (
+                          <div class="journal-row">
+                            <label>科目 {row + 1}<input type="text" name={`${question.id}-${side}-${row}-account`} /></label>
+                            <label>金額 {row + 1}<input type="text" inputmode="numeric" name={`${question.id}-${side}-${row}-amount`} /></label>
+                          </div>
+                        ))}
+                      </div>
+                    ))}
+                  </div>
+                ) : (
+                  <div class="mock-fields">
+                    {question.fields.map((field, row) => (
+                      <label>{field.label}（{field.points}点）
+                        <input type="text" name={`${question.id}-${row}`} inputmode={typeof field.answer === 'number' ? 'numeric' : 'text'} />
+                      </label>
+                    ))}
+                  </div>
+                )}
+              </fieldset>
+              <details data-explanation hidden data-review-title={review.title}>
+                <summary>正答と解説 <span data-question-score></span></summary>
+                {question.journal ? <JournalEntry caption="標準解答" lines={question.journal} /> :
+                  <ul>{question.fields.map((field) => (
+                    <li>
+                      {field.label} ／ {field.answer}{field.aliases?.length ? `（許容表記 ${field.aliases.join('、')}）` : ''}
+                      <span data-field-result></span>
+                      {field.lessonId && <span> ／ <a href={reviewLinks(field.lessonId).href}>{reviewLinks(field.lessonId).title}</a></span>}
+                    </li>
+                  ))}</ul>}
+                <p>{question.explanation}</p>
+                <p>よくある誤り　{question.commonError}</p>
+                <p><a data-review href={review.href}>復習する　{review.title}</a>{review.exercise && <> ／ <a href={`${review.href}#${review.exercise}`}>類題を解く</a></>}</p>
+                {scopes.length > 0 && <ul class="mock-scopes" aria-label="出題範囲">{scopes.map((id) => (
+                  <li><a href={`${editionPath(edition, 'coverage')}#${id}`}>{scopeTitles.get(id)}</a></li>
+                ))}</ul>}
+              </details>
+            </article>
+          );
+        })}
+      </section>
+    ))}
+    <button type="button" data-submit>提出して採点</button>
+  </form>
+</div>
+<script>
+  import '../lib/mock-runner';
+</script>
+<style>
+  [hidden] { display: none !important; }
+  .mock-controls { position: sticky; z-index: 2; top: var(--sl-nav-height); background: var(--sl-color-bg); padding-block: 0.5rem; }
+  button { font: inherit; padding: .45rem .8rem; color: var(--sl-color-text-accent); background: var(--sl-color-bg); border: 1px solid currentColor; border-radius: .3rem; cursor: pointer; }
+  output { font-variant-numeric: tabular-nums; font-size: 1.2rem; font-weight: bold; }
+  .mock-question { border-top: 1px solid var(--sl-color-hairline); padding-block: .75rem; }
+  .mock-prompt { white-space: pre-line; overflow-wrap: anywhere; }
+  fieldset { min-inline-size: 0; border: 1px solid var(--sl-color-hairline); padding: .65rem; }
+  .mock-journal, .mock-fields, .journal-row { display: grid; gap: .5rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); }
+  .journal-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  input { display: block; box-sizing: border-box; width: 100%; min-width: 0; padding: .3rem; font: inherit; background: var(--sl-color-bg); color: var(--sl-color-text); border: 1px solid var(--sl-color-gray-3); }
+  nav { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+  nav a { margin: 0; }
+  [id] { scroll-margin-top: calc(var(--sl-nav-height) + 3rem); }
+  .mock-scopes { overflow-wrap: anywhere; }
+</style>

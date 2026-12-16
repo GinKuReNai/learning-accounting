@@ -1,0 +1,64 @@
+---
+import { settlementSteps, type Mode } from '../lib/chapter-ten';
+interface Props { mode: Mode }
+const {mode} = Astro.props;
+const choices = mode === 'card' ? ['販売時に手数料を計上', '入金時に手数料を計上'] : mode === 'note-loan' ? ['貸した側', '借りた側'] : ['売った側', '買った側'];
+const steps = settlementSteps(mode,false);
+const initialRows = [['借方', steps[0].debit], ['貸方', steps[0].credit]] as const;
+const yen = (value: number) => `${value.toLocaleString('ja-JP')}円`;
+---
+<section class="accounting-lab" data-chapter-ten={mode} aria-labelledby="chapter-ten-title">
+  <h2 id="chapter-ten-title">取引の段階と仕訳を見比べる</h2>
+  <p>条件と段階を切り替えると、その時点で記録する科目と金額が変わります。</p>
+  <label for="ten-choice">この例の条件</label>
+  <select id="ten-choice">{choices.map((label,index)=><option value={index}>{label}</option>)}</select>
+  <label for="ten-step">仕訳する段階</label>
+  <select id="ten-step">{steps.map(({title},index)=><option value={index}>{title}</option>)}</select>
+  <ol class="lab-flow" data-ten-timeline>{steps.map(({title})=><li>{title}</li>)}</ol>
+  <div class="table-scroll" role="region" aria-label="操作例の仕訳" tabindex="0">
+    <table>
+      <caption data-ten-title>{steps[0].title}</caption>
+      <thead><tr><th scope="col">側</th><th scope="col">科目</th><th scope="col">金額</th></tr></thead>
+      <tbody data-ten-rows>{initialRows.map(([side,lines])=>lines.map(([account,amount])=><tr><td>{side}</td><td>{account}</td><td>{yen(amount)}</td></tr>))}</tbody>
+    </table>
+  </div>
+</section>
+<script>
+  import { settlementSteps, type Mode } from '../lib/chapter-ten';
+  for (const lab of document.querySelectorAll<HTMLElement>('[data-chapter-ten]')) {
+    const mode = lab.dataset.chapterTen as Mode;
+    const choice = lab.querySelector<HTMLSelectElement>('#ten-choice')!;
+    const select = lab.querySelector<HTMLSelectElement>('#ten-step')!;
+    const body = lab.querySelector('tbody')!;
+    const timeline = lab.querySelector('[data-ten-timeline]')!;
+    const render = () => {
+      const steps = settlementSteps(mode, choice.value === '1');
+      const index = select.selectedIndex;
+      select.replaceChildren(...steps.map(({title})=>new Option(title)));
+      select.selectedIndex = index;
+      timeline.replaceChildren(...steps.map(({title}, i)=>{
+        const item = document.createElement('li');
+        item.textContent = title;
+        if (i === index) item.setAttribute('aria-current','step');
+        return item;
+      }));
+      const step = steps[index];
+      lab.querySelector('[data-ten-title]')!.textContent = step.title;
+      body.replaceChildren();
+      for (const [side,lines] of [['借方',step.debit],['貸方',step.credit]] as const) {
+        for (const [account,amount] of lines) {
+          const row = body.insertRow();
+          for (const value of [side,account,`${amount.toLocaleString('ja-JP')}円`]) row.insertCell().textContent = value;
+        }
+      }
+    };
+    choice.addEventListener('change',render);
+    select.addEventListener('change',render);
+    render();
+  }
+</script>
+<style>
+  select { display: block; width: 100%; font: inherit; }
+  th, td { white-space: nowrap; }
+  [aria-current="step"] { font-weight: 700; text-decoration: underline; }
+</style>

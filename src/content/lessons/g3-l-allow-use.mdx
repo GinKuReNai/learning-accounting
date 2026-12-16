@@ -1,0 +1,40 @@
+---
+title: 貸倒引当金を使うとき
+description: 貸倒引当金を使うときの判断と金額を例で確認します。
+lessonId: g3-l-allow-use
+---
+
+import Exercise from '../../components/Exercise.astro';
+import ChapterCases from '../../components/ChapterCases.astro';
+
+[貸倒引当金](../g3-l-allowance/)がある場合、貸倒額全額を新たな損失にするのでしょうか。
+
+## 意味と仕組み
+
+前期以前に生じた債権の貸倒れは、既存の引当金をまず充当し、不足分を貸倒損失とします。当期発生の債権の貸倒れはこの例では貸倒損失として処理します。
+
+## 例題
+
+前期の売掛金5,000円が貸倒れ、引当金残高3,000円があるとき、借方貸倒引当金3,000円・貸倒損失2,000円／貸方売掛金5,000円です。当期発生分については引当金を使わず貸倒損失を記録します。
+
+貸倒額5,000円を引当金だけで処理すると残高を2,000円超えて使います。
+
+<ChapterCases title="金額の変化" cases={[{label:'引当金', rows:[['金額','3,000円']]}, {label:'貸倒5,000円', rows:[['金額','不足2,000円を損失']]}]} />
+
+実務では資料や取引の時期を確認します。試験では与えられた条件と科目の指定を読み、金額と左右を照合します。
+
+## 理解度チェック
+
+<Exercise id="g3-e-allow-use-basic" />
+
+<Exercise id="g3-e-allow-use-apply" />
+
+## 章末の確認問題
+
+全5問・10点です。
+
+<Exercise id="g3-e-bad-debt-chapter-1" label="確認 1" />
+<Exercise id="g3-e-allowance-chapter-2" label="確認 2" />
+<Exercise id="g3-e-allow-use-chapter-3" label="確認 3" />
+<Exercise id="g3-e-allowance-chapter-4" label="確認 4" />
+<Exercise id="g3-e-bad-debt-chapter-5" label="確認 5" />

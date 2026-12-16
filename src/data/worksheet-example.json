@@ -1,0 +1,9 @@
+[
+  {"account":"普通預金","group":"position","balance":88000,"adjustment":0},
+  {"account":"前払保険料","group":"position","balance":0,"adjustment":6000},
+  {"account":"借入金","group":"position","balance":-20000,"adjustment":0},
+  {"account":"資本金","group":"position","balance":-50000,"adjustment":0},
+  {"account":"売上","group":"result","balance":-60000,"adjustment":0},
+  {"account":"給料","group":"result","balance":30000,"adjustment":0},
+  {"account":"保険料","group":"result","balance":12000,"adjustment":-6000}
+]

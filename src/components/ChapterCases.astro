@@ -1,0 +1,55 @@
+---
+interface Props {
+  title: string;
+  cases: { label: string; rows: [string, string][] }[];
+}
+const { title, cases } = Astro.props;
+const [initial] = cases;
+if (cases.length < 2 || cases.some(({ rows }) => rows.length === 0)) {
+  throw new Error(`比較例には2つ以上の状態と表示する項目が必要です: ${title}`);
+}
+---
+<section class="accounting-lab" data-chapter-cases={JSON.stringify(cases)}>
+  <h2>{title}</h2>
+  <label>確認する条件・段階
+    <select>
+      {cases.map(({ label }, index) => <option value={index}>{label}</option>)}
+    </select>
+  </label>
+  <dl class="comparison-values" aria-live="polite">
+    {initial.rows.map(([label, value]) => <div><dt>{label}</dt><dd>{value}</dd></div>)}
+  </dl>
+</section>
+<script>
+  for (const widget of document.querySelectorAll<HTMLElement>('[data-chapter-cases]')) {
+    const states = JSON.parse(widget.dataset.chapterCases!) as { rows: [string, string][] }[];
+    const select = widget.querySelector('select')!;
+    const values = widget.querySelector('dl')!;
+    const render = () => {
+      const state = states[select.selectedIndex];
+      if (!state) return;
+      values.replaceChildren(...state.rows.map(([label, value]) => {
+        const row = document.createElement('div');
+        const term = document.createElement('dt');
+        const definition = document.createElement('dd');
+        term.textContent = label;
+        definition.textContent = value;
+        row.append(term, definition);
+        return row;
+      }));
+    };
+    select.addEventListener('change', render);
+    window.addEventListener('pageshow', render);
+    render();
+  }
+</script>
+<style>
+  select { display: block; width: 100%; font: inherit; }
+  .comparison-values {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+    gap: 0.65rem;
+  }
+  .comparison-values > div { padding: 0.65rem; background: var(--sl-color-black); border-inline-start: 0.2rem solid var(--sl-color-accent); }
+  .comparison-values dd { margin-inline-start: 0; overflow-wrap: anywhere; font-weight: 700; }
+</style>

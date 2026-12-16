@@ -1,0 +1,13 @@
+---
+import { getLesson } from '../lib/curriculum';
+
+interface Props { lessonId: string }
+const lesson = getLesson(Astro.props.lessonId);
+---
+<section class="study-panel" aria-labelledby="learning-objectives">
+  <h2 id="learning-objectives">学習目標</h2>
+  <p>学習時間の目安は{lesson.minutes}分です。</p>
+  <ul>
+    {lesson.objectives.map((objective) => <li>{objective.text}</li>)}
+  </ul>
+</section>

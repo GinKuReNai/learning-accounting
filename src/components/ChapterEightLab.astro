@@ -1,0 +1,101 @@
+---
+import { checkCases, depositTransfer, loanAtMaturity, overdraftPayment } from '../lib/chapter-eight';
+interface Props { mode: 'deposits' | 'checks' | 'borrow' | 'overdraft' }
+const { mode } = Astro.props;
+const titles = { deposits:'銀行間で動かしたお金を追う', checks:'小切手を受け取る側と渡す側を比べる', borrow:'期間と立場で利息の仕訳を比べる', overdraft:'支払額と記帳方法で借越を比べる' };
+const slider = mode === 'deposits' ? {label:'A銀行からB銀行に移す額（円）', min:0, max:60000, step:1000, start:25000}
+  : mode === 'borrow' ? {label:'貸し借りの期間（か月）',min:1,max:12,step:1,start:3}
+  : {label:'支払額（円）',min:1000,max:70000,step:1000,start:35000};
+const descriptions = {
+  deposits:'開始時はA銀行60,000円、B銀行10,000円です。振替手数料は考えません。',
+  checks:'受取と預入は同じ小切手の例です。自己振出の支払いは別の例です。2026年度の教材です。',
+  borrow:'元本120,000円・年利6%とします。月割りで計算し、期をまたがず、途中の利払いはありません。',
+  overdraft:'当座預金は20,000円、借越限度額は40,000円です。銀行が備品の未払代金を口座から引き落とします。枠を超えた指図は実行されない設定です。',
+};
+const initial = mode === 'deposits' ? depositTransfer(25000).entry : mode === 'checks' ? checkCases[0].entry : mode === 'borrow' ? loanAtMaturity(3,false).entry : overdraftPayment(35000,false).entry;
+const yen = (n:number) => `${n.toLocaleString('ja-JP')}円`;
+const initialStatus = {deposits:'A銀行35,000円 ／ B銀行35,000円 ／ 合計70,000円', checks:checkCases[0].title, borrow:'元本120,000円 ／ 利息1,800円 ／ 合計121,800円', overdraft:'借越額15,000円 ／ 当座預金の貸方残高15,000円'};
+---
+<section class="accounting-lab" data-chapter-eight={mode} aria-labelledby="chapter-eight-title">
+  <h2 id="chapter-eight-title">{titles[mode]}</h2>
+  <p>{descriptions[mode]}</p>
+  {mode === 'checks' ? <>
+    <label for="eight-case">小切手を使う場面</label>
+    <select id="eight-case">{checkCases.map(({title}, index)=><option value={index}>{title}</option>)}</select>
+  </> : <>
+    <label for="eight-range">{slider.label}</label>
+    <input id="eight-range" type="range" min={slider.min} max={slider.max} step={slider.step} value={slider.start} />
+    <output for="eight-range">{mode === 'borrow' ? '3か月' : yen(slider.start)}</output>
+    {mode === 'borrow' && <label class="scenario-option"><input type="checkbox" data-eight-option /> 貸した会社の仕訳を見る</label>}
+    {mode === 'overdraft' && <label class="scenario-option"><input type="checkbox" data-eight-option /> 当座借越を別の科目にする（二勘定制）</label>}
+  </>}
+  <div class="table-scroll" role="region" aria-label="操作例の仕訳" tabindex="0">
+    <table>
+      <caption>{mode === 'borrow' ? '満期に返済・回収するときの仕訳' : 'この場面の仕訳'}</caption>
+      <thead><tr><th scope="col">側</th><th scope="col">科目</th><th scope="col">金額</th></tr></thead>
+      <tbody data-eight-rows>{initial.map(({side,account,amount})=><tr><td>{side==='debit'?'借方':'貸方'}</td><td>{account}</td><td>{yen(amount)}</td></tr>)}</tbody>
+    </table>
+  </div>
+  <p data-eight-result aria-live="polite">{initialStatus[mode]}</p>
+</section>
+<script>
+  import { checkCases, depositTransfer, loanAtMaturity, overdraftPayment, type Line } from '../lib/chapter-eight';
+
+  const lab = document.querySelector<HTMLElement>('[data-chapter-eight]');
+  if (lab) {
+    const mode = lab.dataset.chapterEight;
+    const slider = lab.querySelector<HTMLInputElement>('input[type=range]');
+    const check = lab.querySelector<HTMLInputElement>('[data-eight-option]');
+    const select = lab.querySelector('select');
+    const output = lab.querySelector('output');
+    const body = lab.querySelector('tbody')!;
+    const status = lab.querySelector('[data-eight-result]')!;
+    const yen = (n:number) => `${n.toLocaleString('ja-JP')}円`;
+    const render = () => {
+      const choice = slider?.valueAsNumber ?? 0;
+      let entry: Line[];
+      let summary: string;
+      if (mode === 'deposits') {
+        const result = depositTransfer(choice);
+        entry = result.entry;
+        summary = `A銀行${yen(result.a)} ／ B銀行${yen(result.b)} ／ 合計${yen(result.a + result.b)}`;
+      } else if (mode === 'checks') {
+        const result = checkCases[Number(select?.value ?? 0)];
+        entry = result.entry;
+        summary = result.title;
+      } else if (mode === 'borrow') {
+        const result = loanAtMaturity(choice, check?.checked ?? false);
+        entry = result.entry;
+        summary = `元本${yen(result.principal)} ／ 利息${yen(result.interest)} ／ 合計${yen(result.total)}`;
+      } else {
+        const separate = check?.checked ?? false;
+        const result = overdraftPayment(choice, separate);
+        entry = result.entry;
+        const side = result.depositBalance < 0 ? '貸方' : result.depositBalance > 0 ? '借方' : '';
+        summary = result.processed
+          ? `借越額${yen(result.borrowed)} ／ 当座預金の${side}残高${yen(Math.abs(result.depositBalance))}${separate && result.borrowed ? ` ／ 当座借越の貸方残高${yen(result.borrowed)}` : ''}`
+          : '借越限度額を超えるため、支払いは実行されません。';
+      }
+      if (output) output.value = mode === 'borrow' ? `${choice}か月` : yen(choice);
+      status.textContent = summary;
+      body.replaceChildren();
+      if (!entry.length) {
+        const cell = body.insertRow().insertCell();
+        cell.colSpan = 3;
+        cell.textContent = '仕訳はありません。';
+      }
+      for (const {side,account,amount} of entry) {
+        const row = body.insertRow();
+        for (const text of [side==='debit'?'借方':'貸方',account,yen(amount)]) row.insertCell().textContent = text;
+      }
+    };
+    slider?.addEventListener('input', render);
+    check?.addEventListener('change', render);
+    select?.addEventListener('change', render);
+    render();
+  }
+</script>
+<style>
+  select { display: block; width: 100%; font: inherit; }
+  th, td:not([colspan]) { white-space: nowrap; }
+</style>

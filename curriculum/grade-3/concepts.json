@@ -1,0 +1,2237 @@
+[
+  {
+    "id": "g3-c-business",
+    "name": "会社は何をして利益を得るのか",
+    "definition": "商品やサービスを提供し、対価を得る活動です。",
+    "prerequisiteConceptIds": [],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-business",
+    "scopeIds": [],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-funding",
+      "g3-c-records"
+    ]
+  },
+  {
+    "id": "g3-c-funding",
+    "name": "出資と借入",
+    "definition": "事業に必要な資金を株主や貸し手から得る方法です。",
+    "prerequisiteConceptIds": [
+      "g3-c-business"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-funding",
+    "scopeIds": [],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-assets",
+      "g3-c-equity",
+      "g3-c-capital"
+    ]
+  },
+  {
+    "id": "g3-c-records",
+    "name": "記録する理由",
+    "definition": "取引の根拠と結果を後からたどれるように残すことです。",
+    "prerequisiteConceptIds": [
+      "g3-c-business"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-records",
+    "scopeIds": [],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-period",
+      "g3-c-transaction"
+    ]
+  },
+  {
+    "id": "g3-c-assets",
+    "name": "資産",
+    "definition": "現金、商品、代金を受け取る権利など、事業に役立つ経済的な資源です。",
+    "prerequisiteConceptIds": [
+      "g3-c-funding"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-assets",
+    "scopeIds": [
+      "g3-s-basics-finance"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-liabilities"
+    ]
+  },
+  {
+    "id": "g3-c-liabilities",
+    "name": "負債",
+    "definition": "借入の返済や代金の支払いなど、会社が果たすべき経済的な義務です。",
+    "prerequisiteConceptIds": [
+      "g3-c-assets"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-liabilities",
+    "scopeIds": [
+      "g3-s-basics-finance"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-equity"
+    ]
+  },
+  {
+    "id": "g3-c-equity",
+    "name": "純資産と資本",
+    "definition": "純資産は資産から負債を差し引いた残りです。",
+    "prerequisiteConceptIds": [
+      "g3-c-liabilities",
+      "g3-c-funding"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-equity",
+    "scopeIds": [
+      "g3-s-basics-finance"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-income"
+    ]
+  },
+  {
+    "id": "g3-c-period",
+    "name": "会計期間",
+    "definition": "会社の活動を報告するために区切った期間です。",
+    "prerequisiteConceptIds": [
+      "g3-c-records"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-period",
+    "scopeIds": [],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-income",
+      "g3-c-depreciation",
+      "g3-c-closing"
+    ]
+  },
+  {
+    "id": "g3-c-income",
+    "name": "収益・費用と利益",
+    "definition": "収益は期間の利益を増やす要因、費用は減らす要因です。",
+    "prerequisiteConceptIds": [
+      "g3-c-equity",
+      "g3-c-period"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-income",
+    "scopeIds": [
+      "g3-s-basics-income"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-statements",
+      "g3-c-elements",
+      "g3-c-borrow",
+      "g3-c-service",
+      "g3-c-tax-profit",
+      "g3-c-accrual",
+      "g3-c-bad-debt"
+    ]
+  },
+  {
+    "id": "g3-c-statements",
+    "name": "貸借対照表と損益計算書",
+    "definition": "貸借対照表は期末の財産と資金の源泉、損益計算書は期間の業績を示します。",
+    "prerequisiteConceptIds": [
+      "g3-c-income"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-statements",
+    "scopeIds": [
+      "g3-s-basics-statements"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-equation",
+      "g3-c-closing"
+    ]
+  },
+  {
+    "id": "g3-c-equation",
+    "name": "会計等式",
+    "definition": "資産の合計は負債と純資産の合計に等しくなります。",
+    "prerequisiteConceptIds": [
+      "g3-c-statements"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-equation",
+    "scopeIds": [
+      "g3-s-elements"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-transaction"
+    ]
+  },
+  {
+    "id": "g3-c-transaction",
+    "name": "簿記上の取引",
+    "definition": "財産や利益の状態を金額で変化させ、帳簿に記録する出来事です。",
+    "prerequisiteConceptIds": [
+      "g3-c-equation",
+      "g3-c-records"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-transaction",
+    "scopeIds": [
+      "g3-s-transaction"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-elements",
+      "g3-c-journal"
+    ]
+  },
+  {
+    "id": "g3-c-elements",
+    "name": "取引の8要素",
+    "definition": "資産・負債・資本の増減と、収益・費用の発生を組み合わせて取引を捉えます。",
+    "prerequisiteConceptIds": [
+      "g3-c-transaction",
+      "g3-c-income"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-elements",
+    "scopeIds": [
+      "g3-s-elements"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-accounts"
+    ]
+  },
+  {
+    "id": "g3-c-accounts",
+    "name": "勘定と科目",
+    "definition": "勘定は科目ごとに増減を集める記録の枠です。",
+    "prerequisiteConceptIds": [
+      "g3-c-elements"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-accounts",
+    "scopeIds": [
+      "g3-s-account"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-sides"
+    ]
+  },
+  {
+    "id": "g3-c-sides",
+    "name": "借方と貸方",
+    "definition": "勘定の左側を借方、右側を貸方と呼びます。",
+    "prerequisiteConceptIds": [
+      "g3-c-accounts"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-sides",
+    "scopeIds": [
+      "g3-s-account-rule"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-balance"
+    ]
+  },
+  {
+    "id": "g3-c-balance",
+    "name": "T勘定と残高",
+    "definition": "残高は勘定の借方合計と貸方合計の差です。",
+    "prerequisiteConceptIds": [
+      "g3-c-sides"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-balance",
+    "scopeIds": [
+      "g3-s-account-rule"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-journal",
+      "g3-c-trial-balance"
+    ]
+  },
+  {
+    "id": "g3-c-journal",
+    "name": "基本仕訳と貸借平均",
+    "definition": "仕訳は一つの取引を借方・貸方の科目と金額で記録します。",
+    "prerequisiteConceptIds": [
+      "g3-c-balance",
+      "g3-c-transaction"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-journal",
+    "scopeIds": [
+      "g3-s-journal",
+      "g3-s-journal-balance"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-compound",
+      "g3-c-cash",
+      "g3-c-three",
+      "g3-c-service",
+      "g3-c-operating",
+      "g3-c-capital"
+    ]
+  },
+  {
+    "id": "g3-c-compound",
+    "name": "複合仕訳",
+    "definition": "一方または両方に複数の科目が並ぶ仕訳です。",
+    "prerequisiteConceptIds": [
+      "g3-c-journal"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-compound",
+    "scopeIds": [
+      "g3-s-journal"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-posting",
+      "g3-c-card",
+      "g3-c-tax-sales",
+      "g3-c-slips",
+      "g3-c-dividends"
+    ]
+  },
+  {
+    "id": "g3-c-posting",
+    "name": "仕訳帳と総勘定元帳",
+    "definition": "仕訳帳は日付順、総勘定元帳は科目別に取引を記録します。",
+    "prerequisiteConceptIds": [
+      "g3-c-compound"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-posting",
+    "scopeIds": [
+      "g3-s-main-books"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-petty",
+      "g3-c-books",
+      "g3-c-evidence",
+      "g3-c-slip-total",
+      "g3-c-trial-total",
+      "g3-c-income-close"
+    ]
+  },
+  {
+    "id": "g3-c-cash",
+    "name": "現金として扱うもの",
+    "definition": "現金勘定は通貨と現金として扱う支払手段を記録します。",
+    "prerequisiteConceptIds": [
+      "g3-c-journal"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-cash",
+    "scopeIds": [
+      "g3-s-cash"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-shortage",
+      "g3-c-petty",
+      "g3-c-deposits",
+      "g3-c-cash-book"
+    ]
+  },
+  {
+    "id": "g3-c-shortage",
+    "name": "現金過不足",
+    "definition": "実際の現金と帳簿残高の差の原因を調べる間に使う勘定です。",
+    "prerequisiteConceptIds": [
+      "g3-c-cash"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-shortage",
+    "scopeIds": [
+      "g3-s-cash-difference"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-adjustments"
+    ]
+  },
+  {
+    "id": "g3-c-petty",
+    "name": "小口現金",
+    "definition": "少額の支払いに備え、担当者に渡して管理する現金です。",
+    "prerequisiteConceptIds": [
+      "g3-c-cash",
+      "g3-c-posting"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-petty",
+    "scopeIds": [
+      "g3-s-petty"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-petty-book"
+    ]
+  },
+  {
+    "id": "g3-c-deposits",
+    "name": "預金と複数口座",
+    "definition": "銀行に預けた資金を口座の性質や銀行別に管理します。",
+    "prerequisiteConceptIds": [
+      "g3-c-cash"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-deposits",
+    "scopeIds": [
+      "g3-s-deposits"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-checks",
+      "g3-c-borrow",
+      "g3-c-overdraft",
+      "g3-c-three",
+      "g3-c-electronic",
+      "g3-c-notes",
+      "g3-c-capital",
+      "g3-c-cash-book"
+    ]
+  },
+  {
+    "id": "g3-c-checks",
+    "name": "小切手による受取と支払",
+    "definition": "小切手は銀行への支払指図を記した証券です。",
+    "prerequisiteConceptIds": [
+      "g3-c-deposits"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-checks",
+    "scopeIds": [
+      "g3-s-paper-check"
+    ],
+    "applicableYears": [
+      2026
+    ],
+    "relatedConceptIds": []
+  },
+  {
+    "id": "g3-c-borrow",
+    "name": "借入・貸付と利息",
+    "definition": "金銭を借りたり貸したりすると元本の返済義務や回収権が生じます。",
+    "prerequisiteConceptIds": [
+      "g3-c-deposits",
+      "g3-c-income"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-borrow",
+    "scopeIds": [
+      "g3-s-loan",
+      "g3-s-interest"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-overdraft",
+      "g3-c-note-loan",
+      "g3-c-accrued"
+    ]
+  },
+  {
+    "id": "g3-c-overdraft",
+    "name": "当座借越",
+    "definition": "契約枠内で当座預金残高を超えて支払うことで生じる銀行借入です。",
+    "prerequisiteConceptIds": [
+      "g3-c-deposits",
+      "g3-c-borrow"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-overdraft",
+    "scopeIds": [
+      "g3-s-loan"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-overdraft-close"
+    ]
+  },
+  {
+    "id": "g3-c-three",
+    "name": "仕入と売上の三分法",
+    "definition": "商品の取引を仕入・売上・繰越商品の勘定で管理する方法です。",
+    "prerequisiteConceptIds": [
+      "g3-c-deposits",
+      "g3-c-journal"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-three",
+    "scopeIds": [
+      "g3-s-three"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-freight",
+      "g3-c-returns",
+      "g3-c-trade",
+      "g3-c-perpetual",
+      "g3-c-cost"
+    ]
+  },
+  {
+    "id": "g3-c-freight",
+    "name": "仕入・販売に伴う送料",
+    "definition": "商品を届ける費用の負担者と取引上の役割により記録が変わります。",
+    "prerequisiteConceptIds": [
+      "g3-c-three"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-freight",
+    "scopeIds": [
+      "g3-s-three"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-fixed",
+      "g3-c-inventory"
+    ]
+  },
+  {
+    "id": "g3-c-returns",
+    "name": "仕入返品と売上返品",
+    "definition": "返品は商品を返し、元の仕入または売上の一部を取り消す処理です。",
+    "prerequisiteConceptIds": [
+      "g3-c-three"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-returns",
+    "scopeIds": [
+      "g3-s-returns"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-sales-book",
+      "g3-c-perpetual",
+      "g3-c-q1"
+    ]
+  },
+  {
+    "id": "g3-c-trade",
+    "name": "売掛金と買掛金",
+    "definition": "掛取引は商品を先に引き渡し、代金を後で決済します。",
+    "prerequisiteConceptIds": [
+      "g3-c-three"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-trade",
+    "scopeIds": [
+      "g3-s-trade",
+      "g3-s-returns"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-card",
+      "g3-c-electronic",
+      "g3-c-notes",
+      "g3-c-other",
+      "g3-c-advances",
+      "g3-c-voucher",
+      "g3-c-tax-sales",
+      "g3-c-trade-book",
+      "g3-c-sales-book",
+      "g3-c-evidence",
+      "g3-c-bad-debt"
+    ]
+  },
+  {
+    "id": "g3-c-card",
+    "name": "クレジット売掛金",
+    "definition": "決済事業者を通じて回収する販売代金の受取権です。",
+    "prerequisiteConceptIds": [
+      "g3-c-trade",
+      "g3-c-compound"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-card",
+    "scopeIds": [
+      "g3-s-card"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-q1"
+    ]
+  },
+  {
+    "id": "g3-c-electronic",
+    "name": "電子記録債権・債務",
+    "definition": "電子記録により発生する金銭債権・債務です。",
+    "prerequisiteConceptIds": [
+      "g3-c-trade",
+      "g3-c-deposits"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-electronic",
+    "scopeIds": [
+      "g3-s-electronic"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-q1"
+    ]
+  },
+  {
+    "id": "g3-c-notes",
+    "name": "約束手形",
+    "definition": "期日に一定額を支払う約束を書いた証券です。",
+    "prerequisiteConceptIds": [
+      "g3-c-trade",
+      "g3-c-deposits"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-notes",
+    "scopeIds": [
+      "g3-s-paper-note"
+    ],
+    "applicableYears": [
+      2026
+    ],
+    "relatedConceptIds": [
+      "g3-c-note-loan",
+      "g3-c-note-book"
+    ]
+  },
+  {
+    "id": "g3-c-note-loan",
+    "name": "手形貸付金と手形借入金",
+    "definition": "融資に伴う手形で金銭債権・債務を記録する場合の勘定です。",
+    "prerequisiteConceptIds": [
+      "g3-c-borrow",
+      "g3-c-notes"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-note-loan",
+    "scopeIds": [
+      "g3-s-note-loan"
+    ],
+    "applicableYears": [
+      2026
+    ],
+    "relatedConceptIds": []
+  },
+  {
+    "id": "g3-c-other",
+    "name": "未収入金と未払金",
+    "definition": "商品売買以外の取引に伴う未回収額・未払額を区別する科目です。",
+    "prerequisiteConceptIds": [
+      "g3-c-trade"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-other",
+    "scopeIds": [
+      "g3-s-other"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-agency",
+      "g3-c-unknown",
+      "g3-c-voucher",
+      "g3-c-fixed",
+      "g3-c-sale-fixed"
+    ]
+  },
+  {
+    "id": "g3-c-advances",
+    "name": "前払金と前受金",
+    "definition": "商品などの引渡しより前に支払った、または受け取った代金です。",
+    "prerequisiteConceptIds": [
+      "g3-c-trade"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-advances",
+    "scopeIds": [
+      "g3-s-advances"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-q1"
+    ]
+  },
+  {
+    "id": "g3-c-agency",
+    "name": "立替金と預り金",
+    "definition": "相手の負担額を一時的に払ったり、相手へ渡す金額を預かったりした記録です。",
+    "prerequisiteConceptIds": [
+      "g3-c-other"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-agency",
+    "scopeIds": [
+      "g3-s-agency"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-payroll",
+      "g3-c-q1"
+    ]
+  },
+  {
+    "id": "g3-c-unknown",
+    "name": "仮払金と仮受金",
+    "definition": "使途や内容が確定するまで一時的に用いる勘定です。",
+    "prerequisiteConceptIds": [
+      "g3-c-other"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-unknown",
+    "scopeIds": [
+      "g3-s-suspense"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-q1"
+    ]
+  },
+  {
+    "id": "g3-c-voucher",
+    "name": "受取商品券と差入保証金",
+    "definition": "他社発行の商品券は回収できる権利、保証金は契約終了などで返還され得る支出です。",
+    "prerequisiteConceptIds": [
+      "g3-c-trade",
+      "g3-c-other"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-voucher",
+    "scopeIds": [
+      "g3-s-voucher",
+      "g3-s-deposit-bond"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-q1"
+    ]
+  },
+  {
+    "id": "g3-c-fixed",
+    "name": "有形固定資産と取得原価",
+    "definition": "長期にわたり使う形のある資産を、使用可能にするまでの取得原価で記録します。",
+    "prerequisiteConceptIds": [
+      "g3-c-other",
+      "g3-c-freight"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-fixed",
+    "scopeIds": [
+      "g3-s-fixed"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-depreciation",
+      "g3-c-tax-property"
+    ]
+  },
+  {
+    "id": "g3-c-depreciation",
+    "name": "定額法と間接法",
+    "definition": "減価償却は取得原価のうち使用に対応する額を各期間の費用に配分します。",
+    "prerequisiteConceptIds": [
+      "g3-c-fixed",
+      "g3-c-period"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-depreciation",
+    "scopeIds": [
+      "g3-s-straight"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-sale-fixed",
+      "g3-c-declining",
+      "g3-c-depr-close"
+    ]
+  },
+  {
+    "id": "g3-c-sale-fixed",
+    "name": "固定資産の売却",
+    "definition": "売却時に資産と累計額を帳簿から除き、対価との差を損益にします。",
+    "prerequisiteConceptIds": [
+      "g3-c-depreciation",
+      "g3-c-other"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-sale-fixed",
+    "scopeIds": [
+      "g3-s-sale-fixed"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-discard",
+      "g3-c-asset-book"
+    ]
+  },
+  {
+    "id": "g3-c-declining",
+    "name": "定率法の基本",
+    "definition": "期首帳簿価額を基礎として、指定の率で償却費を計算します。",
+    "prerequisiteConceptIds": [
+      "g3-c-depreciation"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-declining",
+    "scopeIds": [
+      "g3-s-declining"
+    ],
+    "applicableYears": [
+      2027
+    ],
+    "relatedConceptIds": []
+  },
+  {
+    "id": "g3-c-discard",
+    "name": "固定資産の除却と廃棄",
+    "definition": "使用をやめた固定資産を帳簿から除く処理です。",
+    "prerequisiteConceptIds": [
+      "g3-c-sale-fixed"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-discard",
+    "scopeIds": [
+      "g3-s-discard"
+    ],
+    "applicableYears": [
+      2027
+    ],
+    "relatedConceptIds": []
+  },
+  {
+    "id": "g3-c-service",
+    "name": "手数料・家賃・地代",
+    "definition": "商品の販売以外にも、仲介の対価や施設の使用料が収益・費用になります。",
+    "prerequisiteConceptIds": [
+      "g3-c-journal",
+      "g3-c-income"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-service",
+    "scopeIds": [
+      "g3-s-service-income",
+      "g3-s-rent-expense"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-deferrals"
+    ]
+  },
+  {
+    "id": "g3-c-payroll",
+    "name": "給料と法定福利費",
+    "definition": "給料の総額と手取り額の差には、会社が一時的に預かる金額があります。",
+    "prerequisiteConceptIds": [
+      "g3-c-agency"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-payroll",
+    "scopeIds": [
+      "g3-s-agency",
+      "g3-s-payroll"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-q1"
+    ]
+  },
+  {
+    "id": "g3-c-operating",
+    "name": "営業活動に伴う支出",
+    "definition": "広告・移動・通信・消耗品など事業の維持に必要な支出です。",
+    "prerequisiteConceptIds": [
+      "g3-c-journal"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-operating",
+    "scopeIds": [
+      "g3-s-ordinary-expense"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-tax-property",
+      "g3-c-supplies",
+      "g3-c-q1"
+    ]
+  },
+  {
+    "id": "g3-c-capital",
+    "name": "設立時の資本金",
+    "definition": "株式発行で受けた払込を会社の資本金として記録します。",
+    "prerequisiteConceptIds": [
+      "g3-c-journal",
+      "g3-c-funding",
+      "g3-c-deposits"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-capital",
+    "scopeIds": [
+      "g3-s-capital"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-capital-increase",
+      "g3-c-retained",
+      "g3-c-q1"
+    ]
+  },
+  {
+    "id": "g3-c-capital-increase",
+    "name": "現金払込による増資",
+    "definition": "会社の設立後に株式を発行し、払込を受けて資本金を増やします。",
+    "prerequisiteConceptIds": [
+      "g3-c-capital"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-capital-increase",
+    "scopeIds": [
+      "g3-s-capital-increase"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-case"
+    ]
+  },
+  {
+    "id": "g3-c-tax-property",
+    "name": "固定資産税など",
+    "definition": "事業活動に伴う税のうち、費用として記録するものがあります。",
+    "prerequisiteConceptIds": [
+      "g3-c-operating",
+      "g3-c-fixed"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-tax-property",
+    "scopeIds": [
+      "g3-s-property-tax"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-tax-profit"
+    ]
+  },
+  {
+    "id": "g3-c-tax-sales",
+    "name": "消費税の税抜方式",
+    "definition": "本体の取引額と消費税額を分けて記録する方式です。",
+    "prerequisiteConceptIds": [
+      "g3-c-trade",
+      "g3-c-compound"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-tax-sales",
+    "scopeIds": [
+      "g3-s-consumption-tax"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-adjustments"
+    ]
+  },
+  {
+    "id": "g3-c-tax-profit",
+    "name": "法人税・住民税・事業税",
+    "definition": "会社に課される法人税等を中間納付と期末確定に分けて記録します。",
+    "prerequisiteConceptIds": [
+      "g3-c-income",
+      "g3-c-tax-property"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-tax-profit",
+    "scopeIds": [
+      "g3-s-income-tax"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-adjustments"
+    ]
+  },
+  {
+    "id": "g3-c-books",
+    "name": "主要簿と補助簿の役割",
+    "definition": "補助簿は主要簿に集約される取引の詳しい内訳を残します。",
+    "prerequisiteConceptIds": [
+      "g3-c-posting"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-books",
+    "scopeIds": [
+      "g3-s-sub-books"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-cash-book",
+      "g3-c-petty-book",
+      "g3-c-trade-book",
+      "g3-c-sales-book",
+      "g3-c-note-book",
+      "g3-c-asset-book"
+    ]
+  },
+  {
+    "id": "g3-c-cash-book",
+    "name": "現金出納帳と当座預金出納帳",
+    "definition": "現金や当座預金の動きを日付順に記した補助簿です。",
+    "prerequisiteConceptIds": [
+      "g3-c-books",
+      "g3-c-cash",
+      "g3-c-deposits"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-cash-book",
+    "scopeIds": [
+      "g3-s-sub-books",
+      "g3-s-cash-book",
+      "g3-s-bank-book"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-subsidiary-close"
+    ]
+  },
+  {
+    "id": "g3-c-petty-book",
+    "name": "小口現金出納帳",
+    "definition": "小口現金の支払いを費目ごとに集計する補助簿です。",
+    "prerequisiteConceptIds": [
+      "g3-c-books",
+      "g3-c-petty"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-petty-book",
+    "scopeIds": [
+      "g3-s-sub-books",
+      "g3-s-petty-book"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-subsidiary-close"
+    ]
+  },
+  {
+    "id": "g3-c-trade-book",
+    "name": "売掛金元帳と買掛金元帳",
+    "definition": "取引先別の掛代金の増減を記した補助元帳です。",
+    "prerequisiteConceptIds": [
+      "g3-c-books",
+      "g3-c-trade"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-trade-book",
+    "scopeIds": [
+      "g3-s-sub-books",
+      "g3-s-trade-book"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-subsidiary-close"
+    ]
+  },
+  {
+    "id": "g3-c-sales-book",
+    "name": "仕入帳と売上帳",
+    "definition": "仕入・売上の明細と返品などを記した補助記入帳です。",
+    "prerequisiteConceptIds": [
+      "g3-c-books",
+      "g3-c-returns",
+      "g3-c-trade"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-sales-book",
+    "scopeIds": [
+      "g3-s-sub-books",
+      "g3-s-sales-book"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-inventory",
+      "g3-c-subsidiary-close"
+    ]
+  },
+  {
+    "id": "g3-c-note-book",
+    "name": "受取・支払手形記入帳",
+    "definition": "証券単位で相手・額面・期日・決済状況を管理する帳簿です。",
+    "prerequisiteConceptIds": [
+      "g3-c-books",
+      "g3-c-notes"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-note-book",
+    "scopeIds": [
+      "g3-s-note-book"
+    ],
+    "applicableYears": [
+      2026
+    ],
+    "relatedConceptIds": []
+  },
+  {
+    "id": "g3-c-asset-book",
+    "name": "固定資産台帳",
+    "definition": "資産ごとの取得額や償却、売却などを管理する補助簿です。",
+    "prerequisiteConceptIds": [
+      "g3-c-books",
+      "g3-c-sale-fixed"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-asset-book",
+    "scopeIds": [
+      "g3-s-sub-books",
+      "g3-s-asset-book"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-depr-close"
+    ]
+  },
+  {
+    "id": "g3-c-inventory",
+    "name": "商品有高帳",
+    "definition": "商品ごとに入庫・出庫・在庫の数量と原価を管理する帳簿です。",
+    "prerequisiteConceptIds": [
+      "g3-c-sales-book",
+      "g3-c-freight"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-inventory",
+    "scopeIds": [
+      "g3-s-fifo",
+      "g3-s-moving"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-fifo",
+      "g3-c-moving",
+      "g3-c-q2"
+    ]
+  },
+  {
+    "id": "g3-c-fifo",
+    "name": "先入先出法",
+    "definition": "先に受け入れた分の原価から順に払い出すと仮定します。",
+    "prerequisiteConceptIds": [
+      "g3-c-inventory"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-fifo",
+    "scopeIds": [
+      "g3-s-fifo"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-perpetual",
+      "g3-c-stocktake"
+    ]
+  },
+  {
+    "id": "g3-c-moving",
+    "name": "移動平均法",
+    "definition": "入庫ごとに在庫総額を総数量で割り、平均原価を更新します。",
+    "prerequisiteConceptIds": [
+      "g3-c-inventory"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-moving",
+    "scopeIds": [
+      "g3-s-moving"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-stocktake"
+    ]
+  },
+  {
+    "id": "g3-c-perpetual",
+    "name": "販売の都度に売上原価を振り替える方法",
+    "definition": "販売時に商品勘定から売上原価へ払出原価を振り替えます。",
+    "prerequisiteConceptIds": [
+      "g3-c-fifo",
+      "g3-c-three",
+      "g3-c-returns"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-perpetual",
+    "scopeIds": [
+      "g3-s-perpetual"
+    ],
+    "applicableYears": [
+      2027
+    ],
+    "relatedConceptIds": []
+  },
+  {
+    "id": "g3-c-evidence",
+    "name": "証ひょうから取引を読む",
+    "definition": "請求書や領収書など、取引の根拠となる書類やデータです。",
+    "prerequisiteConceptIds": [
+      "g3-c-posting",
+      "g3-c-trade",
+      "g3-c-tax-sales"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-evidence",
+    "scopeIds": [
+      "g3-s-evidence"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-slips",
+      "g3-c-trial-change"
+    ]
+  },
+  {
+    "id": "g3-c-slips",
+    "name": "入金・出金・振替伝票",
+    "definition": "現金の受取・支払・その他に分けて取引を記録する用紙です。",
+    "prerequisiteConceptIds": [
+      "g3-c-evidence",
+      "g3-c-compound"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-slips",
+    "scopeIds": [
+      "g3-s-slips"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-slip-total"
+    ]
+  },
+  {
+    "id": "g3-c-slip-total",
+    "name": "伝票の集計と管理",
+    "definition": "伝票の情報をまとめ、科目別合計を元帳に転記します。",
+    "prerequisiteConceptIds": [
+      "g3-c-slips",
+      "g3-c-posting"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-slip-total",
+    "scopeIds": [
+      "g3-s-slip-total"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-trial-total",
+      "g3-c-q2"
+    ]
+  },
+  {
+    "id": "g3-c-trial-total",
+    "name": "合計試算表",
+    "definition": "元帳の各科目の借方・貸方合計を集めた表です。",
+    "prerequisiteConceptIds": [
+      "g3-c-posting",
+      "g3-c-slip-total"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-trial-total",
+    "scopeIds": [
+      "g3-s-trial"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-trial-balance"
+    ]
+  },
+  {
+    "id": "g3-c-trial-balance",
+    "name": "残高試算表と合計残高試算表",
+    "definition": "残高試算表は科目別残高を、合計残高試算表は合計と残高を並べます。",
+    "prerequisiteConceptIds": [
+      "g3-c-trial-total",
+      "g3-c-balance"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-trial-balance",
+    "scopeIds": [
+      "g3-s-trial"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-trial-change",
+      "g3-c-adjusted-trial"
+    ]
+  },
+  {
+    "id": "g3-c-trial-change",
+    "name": "取引資料から試算表を更新",
+    "definition": "期中の増減を既存の集計に反映して指定時点の試算表を作ります。",
+    "prerequisiteConceptIds": [
+      "g3-c-trial-balance",
+      "g3-c-evidence"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-trial-change",
+    "scopeIds": [
+      "g3-s-trial"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-trial-audit",
+      "g3-c-q2"
+    ]
+  },
+  {
+    "id": "g3-c-trial-audit",
+    "name": "試算表の不一致を調べる",
+    "definition": "記録もれや片側だけの転記などを帳簿に戻って調べます。",
+    "prerequisiteConceptIds": [
+      "g3-c-trial-change"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-trial-audit",
+    "scopeIds": [
+      "g3-s-trial"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-closing"
+    ]
+  },
+  {
+    "id": "g3-c-closing",
+    "name": "決算の全体像",
+    "definition": "一定期間の記録を集計・調整して、業績と期末の財産を確定します。",
+    "prerequisiteConceptIds": [
+      "g3-c-trial-audit",
+      "g3-c-period",
+      "g3-c-statements"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-closing",
+    "scopeIds": [],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-accrual",
+      "g3-c-monthly",
+      "g3-c-stocktake",
+      "g3-c-allowance",
+      "g3-c-overdraft-close",
+      "g3-c-depr-close"
+    ]
+  },
+  {
+    "id": "g3-c-accrual",
+    "name": "発生主義と現金の時間差",
+    "definition": "収益や費用は、入出金との前後関係を確認して該当期間に配分します。",
+    "prerequisiteConceptIds": [
+      "g3-c-closing",
+      "g3-c-income"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-accrual",
+    "scopeIds": [],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-monthly",
+      "g3-c-deferrals",
+      "g3-c-accrued"
+    ]
+  },
+  {
+    "id": "g3-c-monthly",
+    "name": "月次決算",
+    "definition": "月ごとに取引を集計・調整し、月の業績を把握する手続です。",
+    "prerequisiteConceptIds": [
+      "g3-c-closing",
+      "g3-c-accrual"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-monthly",
+    "scopeIds": [
+      "g3-s-close-monthly"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-adjustments"
+    ]
+  },
+  {
+    "id": "g3-c-stocktake",
+    "name": "商品棚卸と期末商品",
+    "definition": "決算時に残っている商品の数量と原価を確かめる手続です。",
+    "prerequisiteConceptIds": [
+      "g3-c-fifo",
+      "g3-c-moving",
+      "g3-c-closing"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-stocktake",
+    "scopeIds": [
+      "g3-s-close-stock"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-cost",
+      "g3-c-supplies"
+    ]
+  },
+  {
+    "id": "g3-c-cost",
+    "name": "三分法の売上原価",
+    "definition": "期首商品と純仕入の合計から期末商品を差し引いて求めます。",
+    "prerequisiteConceptIds": [
+      "g3-c-stocktake",
+      "g3-c-three"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-cost",
+    "scopeIds": [
+      "g3-s-close-stock"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-adjustments"
+    ]
+  },
+  {
+    "id": "g3-c-supplies",
+    "name": "消耗品と貯蔵品の棚卸",
+    "definition": "期末未使用分を資産として把握し、使用済み分を費用にします。",
+    "prerequisiteConceptIds": [
+      "g3-c-stocktake",
+      "g3-c-operating"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-supplies",
+    "scopeIds": [
+      "g3-s-close-supplies"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-adjustments"
+    ]
+  },
+  {
+    "id": "g3-c-bad-debt",
+    "name": "貸倒損失と償却債権取立益",
+    "definition": "回収不能が確定した債権は除き、過去に除いた債権の回収は収益にします。",
+    "prerequisiteConceptIds": [
+      "g3-c-trade",
+      "g3-c-income"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-bad-debt",
+    "scopeIds": [
+      "g3-s-writeoff"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-allowance"
+    ]
+  },
+  {
+    "id": "g3-c-allowance",
+    "name": "貸倒引当金と差額補充法",
+    "definition": "期末債権の回収不能見積額を、引当金として記録します。",
+    "prerequisiteConceptIds": [
+      "g3-c-bad-debt",
+      "g3-c-closing"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-allowance",
+    "scopeIds": [
+      "g3-s-allowance",
+      "g3-s-close-allowance"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-allow-use"
+    ]
+  },
+  {
+    "id": "g3-c-allow-use",
+    "name": "貸倒引当金を使うとき",
+    "definition": "前期以前の債権の貸倒れに対し、利用できる引当金を充当します。",
+    "prerequisiteConceptIds": [
+      "g3-c-allowance"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-allow-use",
+    "scopeIds": [
+      "g3-s-allowance",
+      "g3-s-writeoff"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-adjustments"
+    ]
+  },
+  {
+    "id": "g3-c-deferrals",
+    "name": "費用・収益の繰延べ",
+    "definition": "先に記録した費用・収益のうち翌期分を資産・負債へ移す調整です。",
+    "prerequisiteConceptIds": [
+      "g3-c-accrual",
+      "g3-c-service"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-deferrals",
+    "scopeIds": [
+      "g3-s-close-deferrals"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-reversal"
+    ]
+  },
+  {
+    "id": "g3-c-accrued",
+    "name": "費用・収益の見越し",
+    "definition": "未入出金の当期分を追加し、支払義務または受取権も計上します。",
+    "prerequisiteConceptIds": [
+      "g3-c-accrual",
+      "g3-c-borrow"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-accrued",
+    "scopeIds": [
+      "g3-s-close-accruals"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-reversal"
+    ]
+  },
+  {
+    "id": "g3-c-reversal",
+    "name": "翌期首の再振替",
+    "definition": "決算整理の見越し・繰延べを翌期首に反対仕訳で戻す処理です。",
+    "prerequisiteConceptIds": [
+      "g3-c-deferrals",
+      "g3-c-accrued"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-reversal",
+    "scopeIds": [
+      "g3-s-close-deferrals",
+      "g3-s-close-accruals"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-adjustments",
+      "g3-c-ledger-close"
+    ]
+  },
+  {
+    "id": "g3-c-overdraft-close",
+    "name": "当座借越の決算振替",
+    "definition": "当座預金の貸方残高などを、指定に従い借入の科目へ振り替えます。",
+    "prerequisiteConceptIds": [
+      "g3-c-overdraft",
+      "g3-c-closing"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-overdraft-close",
+    "scopeIds": [
+      "g3-s-close-overdraft"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-adjustments"
+    ]
+  },
+  {
+    "id": "g3-c-depr-close",
+    "name": "固定資産の期末調整",
+    "definition": "期末までの使用期間分の償却を記録し、台帳の残高を確認します。",
+    "prerequisiteConceptIds": [
+      "g3-c-depreciation",
+      "g3-c-closing",
+      "g3-c-asset-book"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-depr-close",
+    "scopeIds": [
+      "g3-s-straight",
+      "g3-s-close-depr"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-adjustments"
+    ]
+  },
+  {
+    "id": "g3-c-adjustments",
+    "name": "複数の決算整理を検算",
+    "definition": "整理事項を順に処理し、調整の根拠を期末残高まで追跡します。",
+    "prerequisiteConceptIds": [
+      "g3-c-depr-close",
+      "g3-c-overdraft-close",
+      "g3-c-supplies",
+      "g3-c-cost",
+      "g3-c-allow-use",
+      "g3-c-reversal",
+      "g3-c-tax-sales",
+      "g3-c-tax-profit",
+      "g3-c-monthly",
+      "g3-c-shortage"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-adjustments",
+    "scopeIds": [],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-worksheet",
+      "g3-c-adjusted-trial",
+      "g3-c-q1"
+    ]
+  },
+  {
+    "id": "g3-c-worksheet",
+    "name": "8桁精算表",
+    "definition": "試算表・修正記入・損益計算書・貸借対照表の各借貸欄を並べた作業表です。",
+    "prerequisiteConceptIds": [
+      "g3-c-adjustments"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-worksheet",
+    "scopeIds": [
+      "g3-s-worksheet"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-profit-loss",
+      "g3-c-q3"
+    ]
+  },
+  {
+    "id": "g3-c-adjusted-trial",
+    "name": "決算整理後残高試算表",
+    "definition": "決算整理を元帳に反映した後の各科目の残高の一覧です。",
+    "prerequisiteConceptIds": [
+      "g3-c-adjustments",
+      "g3-c-trial-balance"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-adjusted-trial",
+    "scopeIds": [
+      "g3-s-adjusted-trial"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-profit-loss",
+      "g3-c-balance-sheet",
+      "g3-c-q3"
+    ]
+  },
+  {
+    "id": "g3-c-profit-loss",
+    "name": "勘定式損益計算書",
+    "definition": "勘定式で期間の収益と費用とその差額を示します。",
+    "prerequisiteConceptIds": [
+      "g3-c-worksheet",
+      "g3-c-adjusted-trial"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-profit-loss",
+    "scopeIds": [
+      "g3-s-pl"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-retained",
+      "g3-c-reading",
+      "g3-c-income-close"
+    ]
+  },
+  {
+    "id": "g3-c-retained",
+    "name": "繰越利益剰余金",
+    "definition": "過年度から繰り越された利益剰余金に当期純損益などを反映する科目です。",
+    "prerequisiteConceptIds": [
+      "g3-c-profit-loss",
+      "g3-c-capital"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-retained",
+    "scopeIds": [
+      "g3-s-retained-transfer",
+      "g3-s-retained"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-reserve",
+      "g3-c-balance-sheet",
+      "g3-c-retained-close"
+    ]
+  },
+  {
+    "id": "g3-c-reserve",
+    "name": "利益準備金と繰越利益剰余金",
+    "definition": "利益準備金は利益剰余金に属し、繰越利益剰余金と区別して表示します。",
+    "prerequisiteConceptIds": [
+      "g3-c-retained"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-reserve",
+    "scopeIds": [
+      "g3-s-reserve",
+      "g3-s-retained"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-dividends",
+      "g3-c-case"
+    ]
+  },
+  {
+    "id": "g3-c-dividends",
+    "name": "配当の決定と支払い",
+    "definition": "配当は株主への分配で、決定と支払いで会社の記録が変わります。",
+    "prerequisiteConceptIds": [
+      "g3-c-reserve",
+      "g3-c-compound"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-dividends",
+    "scopeIds": [
+      "g3-s-dividend"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-case"
+    ]
+  },
+  {
+    "id": "g3-c-balance-sheet",
+    "name": "勘定式貸借対照表",
+    "definition": "期末の資産・負債・純資産を勘定式で示します。",
+    "prerequisiteConceptIds": [
+      "g3-c-retained",
+      "g3-c-adjusted-trial"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-balance-sheet",
+    "scopeIds": [
+      "g3-s-bs"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-reading",
+      "g3-c-ledger-close",
+      "g3-c-q3"
+    ]
+  },
+  {
+    "id": "g3-c-reading",
+    "name": "決算書から経営を読み解く",
+    "definition": "利益、手許資金、債権・在庫などを合わせて資金の状態を捉えます。",
+    "prerequisiteConceptIds": [
+      "g3-c-balance-sheet",
+      "g3-c-profit-loss"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-reading",
+    "scopeIds": [],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-case"
+    ]
+  },
+  {
+    "id": "g3-c-income-close",
+    "name": "収益・費用の損益振替",
+    "definition": "当期の収益・費用の残高を損益勘定に集約する手続です。",
+    "prerequisiteConceptIds": [
+      "g3-c-profit-loss",
+      "g3-c-posting"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-income-close",
+    "scopeIds": [
+      "g3-s-income-transfer"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-retained-close"
+    ]
+  },
+  {
+    "id": "g3-c-retained-close",
+    "name": "当期純損益の振替",
+    "definition": "損益勘定の残高を繰越利益剰余金へ移す処理です。",
+    "prerequisiteConceptIds": [
+      "g3-c-income-close",
+      "g3-c-retained"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-retained-close",
+    "scopeIds": [
+      "g3-s-retained-transfer"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-ledger-close",
+      "g3-c-q3"
+    ]
+  },
+  {
+    "id": "g3-c-ledger-close",
+    "name": "英米式決算法による主要簿締切",
+    "definition": "主要簿を締め、資産・負債・純資産の残高を翌期へ繰り越します。",
+    "prerequisiteConceptIds": [
+      "g3-c-retained-close",
+      "g3-c-balance-sheet",
+      "g3-c-reversal"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-ledger-close",
+    "scopeIds": [
+      "g3-s-main-close"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-subsidiary-close"
+    ]
+  },
+  {
+    "id": "g3-c-subsidiary-close",
+    "name": "補助簿の締切",
+    "definition": "補助簿の性質に応じて残高を引き継ぐか期間合計を締めます。",
+    "prerequisiteConceptIds": [
+      "g3-c-ledger-close",
+      "g3-c-trade-book",
+      "g3-c-cash-book",
+      "g3-c-petty-book",
+      "g3-c-sales-book"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-subsidiary-close",
+    "scopeIds": [
+      "g3-s-sub-close"
+    ],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-q2"
+    ]
+  },
+  {
+    "id": "g3-c-q1",
+    "name": "第1問 仕訳を解く",
+    "definition": "複数の独立した取引を読み、指定科目と金額で仕訳します。",
+    "prerequisiteConceptIds": [
+      "g3-c-adjustments",
+      "g3-c-capital",
+      "g3-c-payroll",
+      "g3-c-unknown",
+      "g3-c-advances",
+      "g3-c-voucher",
+      "g3-c-electronic",
+      "g3-c-card",
+      "g3-c-agency",
+      "g3-c-returns",
+      "g3-c-operating"
+    ],
+    "annualPrerequisites": {
+      "2026": [
+        "g3-c-checks",
+        "g3-c-notes",
+        "g3-c-note-loan"
+      ],
+      "2027": [
+        "g3-c-perpetual",
+        "g3-c-discard"
+      ]
+    },
+    "introducedByLessonId": "g3-l-q1",
+    "scopeIds": [],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-time"
+    ]
+  },
+  {
+    "id": "g3-c-q2",
+    "name": "第2問 帳簿・勘定を解く",
+    "definition": "帳簿相互のつながりを使って空欄を特定します。",
+    "prerequisiteConceptIds": [
+      "g3-c-subsidiary-close",
+      "g3-c-inventory",
+      "g3-c-slip-total",
+      "g3-c-trial-change"
+    ],
+    "annualPrerequisites": {
+      "2026": [
+        "g3-c-note-book"
+      ]
+    },
+    "introducedByLessonId": "g3-l-q2",
+    "scopeIds": [],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-time"
+    ]
+  },
+  {
+    "id": "g3-c-q3",
+    "name": "第3問 決算問題を解く",
+    "definition": "複数の整理事項を期末の答案形式に反映します。",
+    "prerequisiteConceptIds": [
+      "g3-c-worksheet",
+      "g3-c-balance-sheet",
+      "g3-c-retained-close",
+      "g3-c-adjusted-trial"
+    ],
+    "annualPrerequisites": {
+      "2027": [
+        "g3-c-declining"
+      ]
+    },
+    "introducedByLessonId": "g3-l-q3",
+    "scopeIds": [],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-time"
+    ]
+  },
+  {
+    "id": "g3-c-time",
+    "name": "60分の解答順と見直し",
+    "definition": "問題ごとの時間枠を決め、解ける欄から取り組みます。",
+    "prerequisiteConceptIds": [
+      "g3-c-q1",
+      "g3-c-q2",
+      "g3-c-q3"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-time",
+    "scopeIds": [],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-case"
+    ]
+  },
+  {
+    "id": "g3-c-case",
+    "name": "会社設立から翌期首まで",
+    "definition": "同じ会社について、証ひょうから決算書と翌期帳簿までを追います。",
+    "prerequisiteConceptIds": [
+      "g3-c-time",
+      "g3-c-reading",
+      "g3-c-capital-increase",
+      "g3-c-reserve",
+      "g3-c-dividends"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-case",
+    "scopeIds": [],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": [
+      "g3-c-mock"
+    ]
+  },
+  {
+    "id": "g3-c-mock",
+    "name": "60分模試と誤答分析",
+    "definition": "制限時間付きで解き、失点の原因を分類して復習に結び付けます。",
+    "prerequisiteConceptIds": [
+      "g3-c-case"
+    ],
+    "annualPrerequisites": {},
+    "introducedByLessonId": "g3-l-mock",
+    "scopeIds": [],
+    "applicableYears": [
+      2026,
+      2027
+    ],
+    "relatedConceptIds": []
+  }
+]

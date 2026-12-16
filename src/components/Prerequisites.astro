@@ -1,0 +1,51 @@
+---
+import { editionPath, getLesson, getPrerequisites } from '../lib/curriculum';
+
+interface Props {
+  lessonId: string;
+  edition: string;
+  availableLessonIds: string[];
+}
+const { lessonId, edition, availableLessonIds } = Astro.props;
+const prerequisites = getPrerequisites(lessonId, edition);
+const available = new Set(availableLessonIds);
+const linked = new Set(prerequisites.filter((concept) => available.has(concept.introducedByLessonId))
+  .map((concept) => concept.introducedByLessonId));
+const visited = new Set(linked);
+const review = new Set<string>();
+function findPublishedPrerequisites(id: string) {
+  if (visited.has(id)) return;
+  visited.add(id);
+  if (available.has(id)) {
+    review.add(id);
+    return;
+  }
+  for (const concept of getPrerequisites(id, edition)) {
+    findPublishedPrerequisites(concept.introducedByLessonId);
+  }
+}
+for (const concept of prerequisites) findPublishedPrerequisites(concept.introducedByLessonId);
+const reviewLessons = [...review].map(getLesson).sort((a, b) => a.order - b.order);
+---
+<section class="study-panel" aria-labelledby="prerequisites">
+  <h2 id="prerequisites">前提知識</h2>
+  {prerequisites.length ? (
+    <ul>
+      {prerequisites.map((concept) => (
+        <li>
+          {availableLessonIds.includes(concept.introducedByLessonId) ? (
+            <a href={editionPath(edition, concept.introducedByLessonId)}>{concept.name}</a>
+          ) : (
+            <span>{concept.name}（教材準備中）</span>
+          )}
+          <p>{concept.definition}</p>
+        </li>
+      ))}
+    </ul>
+  ) : <p>このページから始められます。</p>}
+  {reviewLessons.length > 0 && (
+    <p>基礎を復習するには、{reviewLessons.map((lesson, index) => (
+      <>{index > 0 && '、'}<a href={editionPath(edition, lesson.id)}>{lesson.title}</a></>
+    ))}を参照してください。</p>
+  )}
+</section>

@@ -1,0 +1,40 @@
+---
+title: 翌期首の再振替
+description: 翌期首の再振替の判断と金額を例で確認します。
+lessonId: g3-l-reversal
+---
+
+import Exercise from '../../components/Exercise.astro';
+import ChapterCases from '../../components/ChapterCases.astro';
+
+期末に見越した利息を翌期に支払うとき、費用を二重に数えないためにどうするでしょうか。
+
+## 意味と仕組み
+
+**再振替**は、期末の繰延べ・見越しの仕訳を翌期首に反対向きに戻す処理です。その後の入出金を全額費用・収益として記録するとき、翌期に対応する額だけが残ります。
+
+## 例題
+
+期末に借方支払利息3,000円／貸方未払利息3,000円と見越しました。翌期首に借方未払利息3,000円／貸方支払利息3,000円と再振替し、翌期に6,000円全額を普通預金で払うと借方支払利息6,000円／貸方普通預金6,000円です。翌期の費用は6,000円−3,000円＝3,000円です。
+
+再振替を忘れて全額を費用にすると、前期分まで翌期に含めます。
+
+<ChapterCases title="金額の変化" cases={[{label:'翌期首', rows:[['金額','費用を貸方3,000円']]}, {label:'支払後', rows:[['金額','翌期費用3,000円']]}]} />
+
+実務では資料や取引の時期を確認します。試験では与えられた条件と科目の指定を読み、金額と左右を照合します。
+
+## 理解度チェック
+
+<Exercise id="g3-e-reversal-basic" />
+
+<Exercise id="g3-e-reversal-apply" />
+
+## 章末の確認問題
+
+全5問・10点です。
+
+<Exercise id="g3-e-deferrals-chapter-1" label="確認 1" />
+<Exercise id="g3-e-accrued-chapter-2" label="確認 2" />
+<Exercise id="g3-e-reversal-chapter-3" label="確認 3" />
+<Exercise id="g3-e-deferrals-chapter-4" label="確認 4" />
+<Exercise id="g3-e-accrued-chapter-5" label="確認 5" />

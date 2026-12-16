@@ -1,0 +1,46 @@
+---
+import { availableUnits, inventoryComparison, lots } from '../lib/inventory-comparison';
+const initial = inventoryComparison(6);
+const methods = [['先入先出法', 'fifo'], ['移動平均法', 'moving']] as const;
+---
+<section class="accounting-lab" data-inventory-comparison aria-labelledby="inventory-comparison-title">
+  <h2 id="inventory-comparison-title">売る個数を変えて原価を比べる</h2>
+  <p>{lots[0].units}個を1個{lots[0].unitCost}円、追加の{lots[1].units}個を1個{lots[1].unitCost}円で仕入れた後に販売します。移動平均法では、この販売より前の入庫時に平均単価を120円へ更新済みです。</p>
+  <label for="inventory-quantity">売る個数</label>
+  <input type="range" min="0" max={availableUnits} value="6" id="inventory-quantity" />
+  <output for="inventory-quantity">6個</output>
+  <p>残る数量 <strong data-stock="unitsRemaining">{initial.unitsRemaining}個</strong></p>
+  <div class="table-scroll" role="region" aria-label="原価計算の比較" tabindex="0">
+    <table>
+      <caption>売った分の原価と残った商品の原価</caption>
+      <thead><tr><th scope="col">方法</th><th scope="col">払出原価</th><th scope="col">期末在庫額</th></tr></thead>
+      <tbody>{methods.map(([label, method]) => (
+        <tr><th scope="row">{label}</th><td data-stock={`${method}-issued`}>{initial[method].issued}円</td><td data-stock={`${method}-ending`}>{initial[method].ending}円</td></tr>
+      ))}</tbody>
+    </table>
+  </div>
+</section>
+<script>
+  import { inventoryComparison } from '../lib/inventory-comparison';
+  for (const lab of document.querySelectorAll<HTMLElement>('[data-inventory-comparison]')) {
+    const slider = lab.querySelector('input')!;
+    const output = lab.querySelector('output')!;
+    const show = (key: string, value: string) => { lab.querySelector(`[data-stock="${key}"]`)!.textContent = value; };
+    const update = () => {
+      const sold = slider.valueAsNumber;
+      const result = inventoryComparison(sold);
+      output.value = `${sold}個`;
+      show('unitsRemaining', `${result.unitsRemaining}個`);
+      for (const method of ['fifo','moving'] as const) {
+        for (const field of ['issued','ending'] as const) {
+          show(`${method}-${field}`, `${result[method][field].toLocaleString('ja-JP')}円`);
+        }
+      }
+    };
+    slider.addEventListener('input', update);
+    update();
+  }
+</script>
+<style>
+  th, td { white-space: nowrap; }
+</style>

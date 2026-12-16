@@ -1,0 +1,78 @@
+---
+import { classifyTransaction, elements, transactions } from '../lib/chapter-four';
+const initial = transactions[0];
+const initialResult = classifyTransaction(initial);
+const yen = (value: number) => `${value.toLocaleString('ja-JP')}円`;
+---
+<section class="accounting-lab" data-chapter-four-lab aria-labelledby="chapter-four-lab-title">
+  <h2 id="chapter-four-lab-title">取引の組み合わせを確かめる</h2>
+  <p>取引と金額を選び、何がどちらの組に入るかを確認します。二つの組の合計は同じ金額です。</p>
+  <label for="chapter-four-transaction">取引</label>
+  <select id="chapter-four-transaction">
+    {transactions.map(({ id, title }) => <option value={id}>{title}</option>)}
+  </select>
+  <p data-transaction-title>{initial.title}</p>
+  <label for="chapter-four-amount">この例の金額（円）</label>
+  <input type="range" id="chapter-four-amount" min="1000" max="50000" step="1000" value={initial.amount} />
+  <output for="chapter-four-amount" data-transaction-amount>{yen(initial.amount)}</output>
+  <div class="element-lanes">
+    {(['left', 'right'] as const).map((lane) => (
+      <div>
+        <h3>{lane === 'left' ? '左の組（借方）' : '右の組（貸方）'}</h3>
+        <ul aria-label={lane === 'left' ? '左の組の要素' : '右の組の要素'}>
+          {elements.filter((element) => element.lane === lane).map(({ id, label }) => <li data-element={id} data-active={initialResult.parts.some((part) => part.element === id) ? "" : undefined}>{label}</li>)}
+        </ul>
+        <p data-result={lane}>{initialResult.parts.filter((part) => part.lane === lane)
+          .map(({ label, subject }) => `${label}（${subject}） ${yen(initial.amount)}`).join('、')}</p>
+      </div>
+    ))}
+  </div>
+  <p data-cancellation hidden>取消しは、もとの発生と反対の組に置いて相殺します。</p>
+  <p aria-live="polite">変化額　資産 <strong data-delta="assets">{yen(initialResult.assets)}</strong> ／ 負債 <strong data-delta="liabilities">{yen(initialResult.liabilities)}</strong> ／ 純資産 <strong data-delta="equity">{yen(initialResult.equity)}</strong></p>
+  <noscript><p>取引の組み合わせは本文の表でも確認できます。図を操作するにはJavaScriptを有効にしてください。</p></noscript>
+</section>
+
+<script>
+  import { classifyTransaction, transactions } from '../lib/chapter-four';
+  const lab = document.querySelector<HTMLElement>('[data-chapter-four-lab]');
+  if (lab) {
+    const select = lab.querySelector('select')!;
+    const amount = lab.querySelector<HTMLInputElement>('input')!;
+    const format = (value: number) => `${value.toLocaleString('ja-JP')}円`;
+    const render = () => {
+      const selected = transactions.find(({ id }) => id === select.value) ?? transactions[0];
+      const result = classifyTransaction(selected, amount.valueAsNumber);
+      lab.querySelector('[data-transaction-title]')!.textContent = selected.title;
+      lab.querySelector('output')!.value = format(result.amount);
+      for (const item of lab.querySelectorAll<HTMLElement>('[data-element]')) {
+        item.toggleAttribute('data-active', result.parts.some((part) => part.element === item.dataset.element && !part.reversed));
+      }
+      for (const lane of ['left', 'right']) {
+        const entries = result.parts.filter((part) => part.lane === lane);
+        lab.querySelector(`[data-result="${lane}"]`)!.textContent = entries
+          .map(({ label, subject }) => `${label}（${subject}） ${format(result.amount)}`).join('、');
+      }
+      for (const field of ['assets', 'liabilities', 'equity'] as const) {
+        const number = result[field];
+        lab.querySelector(`[data-delta="${field}"]`)!.textContent = `${number > 0 ? '+' : ''}${format(number)}`;
+      }
+      lab.querySelector<HTMLElement>('[data-cancellation]')!.hidden = !selected.id.endsWith('-refund');
+    };
+    select.addEventListener('change', () => {
+      const selected = transactions.find(({ id }) => id === select.value);
+      if (selected) amount.value = String(selected.amount);
+      render();
+    });
+    amount.addEventListener('input', render);
+    render();
+  }
+</script>
+<style>
+  select { display: block; width: 100%; font: inherit; }
+  .element-lanes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: .75rem; }
+  .element-lanes > div { padding: .65rem; background: var(--sl-color-black); border: 1px solid var(--sl-color-gray-5); }
+  .element-lanes h3 { margin-top: 0; font-size: var(--sl-text-lg); }
+  .element-lanes ul { padding-inline-start: 1.35rem; }
+  [data-active] { font-weight: 700; text-decoration: underline; color: var(--sl-color-accent-high); }
+  [data-result] { font-weight: 700; }
+</style>

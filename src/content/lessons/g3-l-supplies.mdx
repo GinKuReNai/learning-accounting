@@ -1,0 +1,40 @@
+---
+title: 消耗品と貯蔵品の棚卸
+description: 消耗品と貯蔵品の棚卸の判断と金額を例で確認します。
+lessonId: g3-l-supplies
+---
+
+import Exercise from '../../components/Exercise.astro';
+import ChapterCases from '../../components/ChapterCases.astro';
+
+事務用品を購入したときの記録方法により、期末の調整は変わります。
+
+## 意味と仕組み
+
+使用する事務用品などを消耗品といいます。未使用分を資産の貯蔵品として残し、使った分だけを消耗品費にします。
+
+## 例題
+
+当期に9,000円分を購入し、期末の未使用額は2,000円です。購入時に全額消耗品費とした場合、借方貯蔵品2,000円／貸方消耗品費2,000円です。購入時に全額貯蔵品とした場合、使用額7,000円について借方消耗品費7,000円／貸方貯蔵品7,000円です。
+
+最初の記録を確かめず同じ調整を行うと、費用と資産がずれます。
+
+<ChapterCases title="金額の変化" cases={[{label:'購入額', rows:[['金額','9,000円']]}, {label:'使用・残り', rows:[['金額','費用7,000円・資産2,000円']]}]} />
+
+実務では資料や取引の時期を確認します。試験では与えられた条件と科目の指定を読み、金額と左右を照合します。
+
+## 理解度チェック
+
+<Exercise id="g3-e-supplies-basic" />
+
+<Exercise id="g3-e-supplies-apply" />
+
+## 章末の確認問題
+
+全5問・10点です。
+
+<Exercise id="g3-e-stocktake-chapter-1" label="確認 1" />
+<Exercise id="g3-e-cost-chapter-2" label="確認 2" />
+<Exercise id="g3-e-supplies-chapter-3" label="確認 3" />
+<Exercise id="g3-e-cost-chapter-4" label="確認 4" />
+<Exercise id="g3-e-supplies-chapter-5" label="確認 5" />

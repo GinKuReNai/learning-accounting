@@ -1,0 +1,39 @@
+---
+title: 決算整理後残高試算表
+description: 決算整理後残高試算表を例と資料で理解します。
+lessonId: g3-l-adjusted-trial
+---
+
+import Exercise from '../../components/Exercise.astro';
+import ChapterCases from '../../components/ChapterCases.astro';
+
+[精算表](../g3-l-worksheet/)の修正を反映した後、各勘定はいくら残るでしょうか。整理仕訳を元帳に転記して残高を求め、表の修正欄と照合します。
+
+整理前の保険料は借方12,000円、前払保険料は0円です。翌期分4,000円について、借方前払保険料4,000円、貸方保険料4,000円と修正します。
+
+| 科目 | 整理前 | 修正 | 整理後 |
+| --- | --- | --- | --- |
+| 保険料 | 借方12,000円 | 貸方4,000円 | 借方8,000円 |
+| 前払保険料 | 0円 | 借方4,000円 | 借方4,000円 |
+
+決算整理後残高試算表は、整理仕訳を反映した各勘定の残高を一覧にしたものです。修正額4,000円だけを保険料の残高とすると、当期費用を4,000円少なくします。残高の借方合計と貸方合計の一致に加え、科目と元帳の転記を確認します。
+
+<ChapterCases title="保険料の整理前後" cases={[{label:'整理前',rows:[['保険料','借方12,000円'],['前払保険料','0円']]},{label:'整理後',rows:[['保険料','借方8,000円'],['前払保険料','借方4,000円']]}]} />
+
+## 理解度チェック
+
+<Exercise id="g3-e-adjusted-trial-basic" />
+
+<Exercise id="g3-e-adjusted-trial-apply" />
+
+## 章末問題
+
+<Exercise id="g3-e-adjusted-trial-chapter-1" />
+
+<Exercise id="g3-e-adjusted-trial-chapter-2" />
+
+<Exercise id="g3-e-adjusted-trial-chapter-3" />
+
+<Exercise id="g3-e-adjusted-trial-chapter-4" />
+
+<Exercise id="g3-e-adjusted-trial-chapter-5" />
