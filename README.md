@@ -2,7 +2,7 @@
 
 [公開サイト](https://ginkurenai.github.io/learning-accounting/)
 
-公開サイトは GitHub Pages で配信します。`main` への更新時に GitHub Actions がビルド・検証し、通過した静的ファイルをデプロイします。進捗と付箋は、サイトを開いた端末・ブラウザに保存されます。
+公開サイトは GitHub Pages で配信しています。`main` を更新すると、GitHub Actions が `npm run ci` で検証・ビルドし、成功した成果物を公開します。設定は `.github/workflows/pages.yml` にあります。進捗と付箋は、サイトを開いた端末・ブラウザに保存されます。
 
 Phase 0〜5の設計資料と、Phase 6の全29章とPhase 7の年度別模試6回を収録した学習サイトです。公式出題範囲を年度別に管理し、初心者が企業活動から財務諸表の作成まで順に学べるようにしました。
 
